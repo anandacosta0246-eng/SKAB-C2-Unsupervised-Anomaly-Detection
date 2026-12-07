@@ -1,0 +1,561 @@
+Modelo,Regime,Sensor,Condicao,experiment,Evento_detectado,TP_evento,Atraso_s,Alarme_ja_ativo_CP1,Episodios_falsos,Exposicao_normal_s,Evento_detectado_ref,Atraso_s_ref,TP_evento_ref,Mudanca_evento,Delta_atraso_s
+Isolation_Forest,Normal,Accelerometer1RMS,Ablacao_efetiva,other/13.csv,True,134,3.0,False,32,658,True,0.0,137,Sem mudanca,3.0
+Isolation_Forest,Normal,Accelerometer1RMS,Ablacao_efetiva,other/6.csv,True,270,4.0,False,11,745,True,1.0,365,Sem mudanca,3.0
+Isolation_Forest,Normal,Accelerometer1RMS,Ablacao_efetiva,other/9.csv,True,310,0.0,True,49,743,True,0.0,369,Sem mudanca,0.0
+Isolation_Forest,Normal,Accelerometer1RMS,Ablacao_efetiva,valve1/15.csv,False,0,,False,6,746,False,,0,Sem mudanca,
+Isolation_Forest,Normal,Accelerometer1RMS,Ablacao_efetiva,valve1/3.csv,False,0,,False,1,744,False,,0,Sem mudanca,
+Isolation_Forest,Normal,Accelerometer1RMS,Ablacao_efetiva,valve1/5.csv,False,0,,False,6,751,False,,0,Sem mudanca,
+Isolation_Forest,Normal,Accelerometer1RMS,Ablacao_efetiva,valve2/3.csv,False,0,,False,6,600,False,,0,Sem mudanca,
+Isolation_Forest,Normal,Accelerometer2RMS,Ablacao_efetiva,other/13.csv,True,121,3.0,False,34,658,True,0.0,137,Sem mudanca,3.0
+Isolation_Forest,Normal,Accelerometer2RMS,Ablacao_efetiva,other/6.csv,True,244,2.0,False,11,745,True,1.0,365,Sem mudanca,1.0
+Isolation_Forest,Normal,Accelerometer2RMS,Ablacao_efetiva,other/9.csv,True,294,0.0,True,48,743,True,0.0,369,Sem mudanca,0.0
+Isolation_Forest,Normal,Accelerometer2RMS,Ablacao_efetiva,valve1/15.csv,False,0,,False,6,746,False,,0,Sem mudanca,
+Isolation_Forest,Normal,Accelerometer2RMS,Ablacao_efetiva,valve1/3.csv,False,0,,False,10,744,False,,0,Sem mudanca,
+Isolation_Forest,Normal,Accelerometer2RMS,Ablacao_efetiva,valve1/5.csv,False,0,,False,6,751,False,,0,Sem mudanca,
+Isolation_Forest,Normal,Accelerometer2RMS,Ablacao_efetiva,valve2/3.csv,False,0,,False,5,600,False,,0,Sem mudanca,
+Isolation_Forest,Normal,Current,Ablacao_efetiva,other/13.csv,True,121,0.0,False,31,658,True,0.0,137,Sem mudanca,0.0
+Isolation_Forest,Normal,Current,Ablacao_efetiva,other/6.csv,True,347,1.0,False,2,745,True,1.0,365,Sem mudanca,0.0
+Isolation_Forest,Normal,Current,Ablacao_efetiva,other/9.csv,True,377,2.0,False,21,743,True,0.0,369,Sem mudanca,2.0
+Isolation_Forest,Normal,Current,Ablacao_efetiva,valve1/15.csv,False,0,,False,3,746,False,,0,Sem mudanca,
+Isolation_Forest,Normal,Current,Ablacao_efetiva,valve1/3.csv,False,0,,False,0,744,False,,0,Sem mudanca,
+Isolation_Forest,Normal,Current,Ablacao_efetiva,valve1/5.csv,False,0,,False,5,751,False,,0,Sem mudanca,
+Isolation_Forest,Normal,Current,Ablacao_efetiva,valve2/3.csv,False,0,,False,3,600,False,,0,Sem mudanca,
+Isolation_Forest,Normal,Pressure,Ablacao_efetiva,other/13.csv,True,143,0.0,True,46,658,True,0.0,137,Sem mudanca,0.0
+Isolation_Forest,Normal,Pressure,Ablacao_efetiva,other/6.csv,True,378,1.0,False,5,745,True,1.0,365,Sem mudanca,0.0
+Isolation_Forest,Normal,Pressure,Ablacao_efetiva,other/9.csv,True,386,0.0,True,36,743,True,0.0,369,Sem mudanca,0.0
+Isolation_Forest,Normal,Pressure,Ablacao_efetiva,valve1/15.csv,False,0,,False,2,746,False,,0,Sem mudanca,
+Isolation_Forest,Normal,Pressure,Ablacao_efetiva,valve1/3.csv,False,0,,False,3,744,False,,0,Sem mudanca,
+Isolation_Forest,Normal,Pressure,Ablacao_efetiva,valve1/5.csv,False,0,,False,6,751,False,,0,Sem mudanca,
+Isolation_Forest,Normal,Pressure,Ablacao_efetiva,valve2/3.csv,False,0,,False,4,600,False,,0,Sem mudanca,
+Isolation_Forest,Normal,Temperature,Ablacao_efetiva,other/13.csv,True,144,0.0,True,44,658,True,0.0,137,Sem mudanca,0.0
+Isolation_Forest,Normal,Temperature,Ablacao_efetiva,other/6.csv,True,395,1.0,False,13,745,True,1.0,365,Sem mudanca,0.0
+Isolation_Forest,Normal,Temperature,Ablacao_efetiva,other/9.csv,True,393,0.0,True,46,743,True,0.0,369,Sem mudanca,0.0
+Isolation_Forest,Normal,Temperature,Ablacao_efetiva,valve1/15.csv,False,0,,False,1,746,False,,0,Sem mudanca,
+Isolation_Forest,Normal,Temperature,Ablacao_efetiva,valve1/3.csv,False,0,,False,0,744,False,,0,Sem mudanca,
+Isolation_Forest,Normal,Temperature,Ablacao_efetiva,valve1/5.csv,False,0,,False,6,751,False,,0,Sem mudanca,
+Isolation_Forest,Normal,Temperature,Ablacao_efetiva,valve2/3.csv,False,0,,False,3,600,False,,0,Sem mudanca,
+Isolation_Forest,Normal,Thermocouple,Ablacao_efetiva,other/13.csv,True,144,0.0,True,53,658,True,0.0,137,Sem mudanca,0.0
+Isolation_Forest,Normal,Thermocouple,Ablacao_efetiva,other/6.csv,True,401,1.0,False,8,745,True,1.0,365,Sem mudanca,0.0
+Isolation_Forest,Normal,Thermocouple,Ablacao_efetiva,other/9.csv,True,398,0.0,True,29,743,True,0.0,369,Sem mudanca,0.0
+Isolation_Forest,Normal,Thermocouple,Ablacao_efetiva,valve1/15.csv,False,0,,False,4,746,False,,0,Sem mudanca,
+Isolation_Forest,Normal,Thermocouple,Ablacao_efetiva,valve1/3.csv,False,0,,False,2,744,False,,0,Sem mudanca,
+Isolation_Forest,Normal,Thermocouple,Ablacao_efetiva,valve1/5.csv,False,0,,False,1,751,False,,0,Sem mudanca,
+Isolation_Forest,Normal,Thermocouple,Ablacao_efetiva,valve2/3.csv,False,0,,False,6,600,False,,0,Sem mudanca,
+Isolation_Forest,Normal,Voltage,Ablacao_efetiva,other/13.csv,True,142,0.0,False,42,658,True,0.0,137,Sem mudanca,0.0
+Isolation_Forest,Normal,Voltage,Ablacao_efetiva,other/6.csv,True,394,1.0,False,3,745,True,1.0,365,Sem mudanca,0.0
+Isolation_Forest,Normal,Voltage,Ablacao_efetiva,other/9.csv,True,394,2.0,False,19,743,True,0.0,369,Sem mudanca,2.0
+Isolation_Forest,Normal,Voltage,Ablacao_efetiva,valve1/15.csv,False,0,,False,1,746,False,,0,Sem mudanca,
+Isolation_Forest,Normal,Voltage,Ablacao_efetiva,valve1/3.csv,False,0,,False,0,744,False,,0,Sem mudanca,
+Isolation_Forest,Normal,Voltage,Ablacao_efetiva,valve1/5.csv,False,0,,False,0,751,False,,0,Sem mudanca,
+Isolation_Forest,Normal,Voltage,Ablacao_efetiva,valve2/3.csv,False,0,,False,0,600,False,,0,Sem mudanca,
+Isolation_Forest,Normal,Volume Flow RateRMS,Ablacao_efetiva,other/13.csv,True,83,4.0,False,44,658,True,0.0,137,Sem mudanca,4.0
+Isolation_Forest,Normal,Volume Flow RateRMS,Ablacao_efetiva,other/6.csv,True,388,1.0,False,5,745,True,1.0,365,Sem mudanca,0.0
+Isolation_Forest,Normal,Volume Flow RateRMS,Ablacao_efetiva,other/9.csv,True,373,0.0,True,46,743,True,0.0,369,Sem mudanca,0.0
+Isolation_Forest,Normal,Volume Flow RateRMS,Ablacao_efetiva,valve1/15.csv,False,0,,False,2,746,False,,0,Sem mudanca,
+Isolation_Forest,Normal,Volume Flow RateRMS,Ablacao_efetiva,valve1/3.csv,False,0,,False,1,744,False,,0,Sem mudanca,
+Isolation_Forest,Normal,Volume Flow RateRMS,Ablacao_efetiva,valve1/5.csv,False,0,,False,2,751,False,,0,Sem mudanca,
+Isolation_Forest,Normal,Volume Flow RateRMS,Ablacao_efetiva,valve2/3.csv,False,0,,False,0,600,False,,0,Sem mudanca,
+Isolation_Forest,Original,Accelerometer1RMS,Ablacao_efetiva,other/13.csv,True,98,3.0,False,23,658,True,4.0,78,Sem mudanca,-1.0
+Isolation_Forest,Original,Accelerometer1RMS,Ablacao_efetiva,other/6.csv,True,335,28.0,False,6,745,True,28.0,368,Sem mudanca,0.0
+Isolation_Forest,Original,Accelerometer1RMS,Ablacao_efetiva,other/9.csv,True,360,6.0,False,13,743,True,16.0,374,Sem mudanca,-10.0
+Isolation_Forest,Original,Accelerometer1RMS,Ablacao_efetiva,valve1/15.csv,False,0,,False,5,746,False,,0,Sem mudanca,
+Isolation_Forest,Original,Accelerometer1RMS,Ablacao_efetiva,valve1/3.csv,False,0,,False,2,744,False,,0,Sem mudanca,
+Isolation_Forest,Original,Accelerometer1RMS,Ablacao_efetiva,valve1/5.csv,False,0,,False,7,751,False,,0,Sem mudanca,
+Isolation_Forest,Original,Accelerometer1RMS,Ablacao_efetiva,valve2/3.csv,False,0,,False,5,600,False,,0,Sem mudanca,
+Isolation_Forest,Original,Accelerometer2RMS,Ablacao_efetiva,other/13.csv,True,86,3.0,False,24,658,True,4.0,78,Sem mudanca,-1.0
+Isolation_Forest,Original,Accelerometer2RMS,Ablacao_efetiva,other/6.csv,True,338,28.0,False,8,745,True,28.0,368,Sem mudanca,0.0
+Isolation_Forest,Original,Accelerometer2RMS,Ablacao_efetiva,other/9.csv,True,340,9.0,False,11,743,True,16.0,374,Sem mudanca,-7.0
+Isolation_Forest,Original,Accelerometer2RMS,Ablacao_efetiva,valve1/15.csv,False,0,,False,0,746,False,,0,Sem mudanca,
+Isolation_Forest,Original,Accelerometer2RMS,Ablacao_efetiva,valve1/3.csv,False,0,,False,5,744,False,,0,Sem mudanca,
+Isolation_Forest,Original,Accelerometer2RMS,Ablacao_efetiva,valve1/5.csv,False,0,,False,5,751,False,,0,Sem mudanca,
+Isolation_Forest,Original,Accelerometer2RMS,Ablacao_efetiva,valve2/3.csv,False,0,,False,2,600,False,,0,Sem mudanca,
+Isolation_Forest,Original,Current,Ablacao_efetiva,other/13.csv,True,75,4.0,False,5,658,True,4.0,78,Sem mudanca,0.0
+Isolation_Forest,Original,Current,Ablacao_efetiva,other/6.csv,True,376,26.0,False,4,745,True,28.0,368,Sem mudanca,-2.0
+Isolation_Forest,Original,Current,Ablacao_efetiva,other/9.csv,True,382,16.0,False,5,743,True,16.0,374,Sem mudanca,0.0
+Isolation_Forest,Original,Current,Ablacao_efetiva,valve1/15.csv,False,0,,False,0,746,False,,0,Sem mudanca,
+Isolation_Forest,Original,Current,Ablacao_efetiva,valve1/3.csv,False,0,,False,0,744,False,,0,Sem mudanca,
+Isolation_Forest,Original,Current,Ablacao_efetiva,valve1/5.csv,False,0,,False,0,751,False,,0,Sem mudanca,
+Isolation_Forest,Original,Current,Ablacao_efetiva,valve2/3.csv,False,0,,False,1,600,False,,0,Sem mudanca,
+Isolation_Forest,Original,Pressure,Ablacao_efetiva,other/13.csv,True,82,3.0,False,15,658,True,4.0,78,Sem mudanca,-1.0
+Isolation_Forest,Original,Pressure,Ablacao_efetiva,other/6.csv,True,376,27.0,False,4,745,True,28.0,368,Sem mudanca,-1.0
+Isolation_Forest,Original,Pressure,Ablacao_efetiva,other/9.csv,True,392,6.0,False,2,743,True,16.0,374,Sem mudanca,-10.0
+Isolation_Forest,Original,Pressure,Ablacao_efetiva,valve1/15.csv,False,0,,False,0,746,False,,0,Sem mudanca,
+Isolation_Forest,Original,Pressure,Ablacao_efetiva,valve1/3.csv,False,0,,False,0,744,False,,0,Sem mudanca,
+Isolation_Forest,Original,Pressure,Ablacao_efetiva,valve1/5.csv,False,0,,False,0,751,False,,0,Sem mudanca,
+Isolation_Forest,Original,Pressure,Ablacao_efetiva,valve2/3.csv,False,0,,False,0,600,False,,0,Sem mudanca,
+Isolation_Forest,Original,Temperature,Ablacao_efetiva,other/13.csv,True,72,9.0,False,5,658,True,4.0,78,Sem mudanca,5.0
+Isolation_Forest,Original,Temperature,Ablacao_efetiva,other/6.csv,True,377,26.0,False,5,745,True,28.0,368,Sem mudanca,-2.0
+Isolation_Forest,Original,Temperature,Ablacao_efetiva,other/9.csv,True,385,16.0,False,2,743,True,16.0,374,Sem mudanca,0.0
+Isolation_Forest,Original,Temperature,Ablacao_efetiva,valve1/15.csv,False,0,,False,0,746,False,,0,Sem mudanca,
+Isolation_Forest,Original,Temperature,Ablacao_efetiva,valve1/3.csv,False,0,,False,0,744,False,,0,Sem mudanca,
+Isolation_Forest,Original,Temperature,Ablacao_efetiva,valve1/5.csv,False,0,,False,0,751,False,,0,Sem mudanca,
+Isolation_Forest,Original,Temperature,Ablacao_efetiva,valve2/3.csv,False,0,,False,0,600,False,,0,Sem mudanca,
+Isolation_Forest,Original,Thermocouple,Ablacao_efetiva,other/13.csv,True,83,4.0,False,17,658,True,4.0,78,Sem mudanca,0.0
+Isolation_Forest,Original,Thermocouple,Ablacao_efetiva,other/6.csv,True,379,23.0,False,5,745,True,28.0,368,Sem mudanca,-5.0
+Isolation_Forest,Original,Thermocouple,Ablacao_efetiva,other/9.csv,True,390,9.0,False,5,743,True,16.0,374,Sem mudanca,-7.0
+Isolation_Forest,Original,Thermocouple,Ablacao_efetiva,valve1/15.csv,False,0,,False,3,746,False,,0,Sem mudanca,
+Isolation_Forest,Original,Thermocouple,Ablacao_efetiva,valve1/3.csv,False,0,,False,0,744,False,,0,Sem mudanca,
+Isolation_Forest,Original,Thermocouple,Ablacao_efetiva,valve1/5.csv,False,0,,False,3,751,False,,0,Sem mudanca,
+Isolation_Forest,Original,Thermocouple,Ablacao_efetiva,valve2/3.csv,False,0,,False,3,600,False,,0,Sem mudanca,
+Isolation_Forest,Original,Voltage,Ablacao_efetiva,other/13.csv,True,80,4.0,False,9,658,True,4.0,78,Sem mudanca,0.0
+Isolation_Forest,Original,Voltage,Ablacao_efetiva,other/6.csv,True,378,24.0,False,5,745,True,28.0,368,Sem mudanca,-4.0
+Isolation_Forest,Original,Voltage,Ablacao_efetiva,other/9.csv,True,372,21.0,False,3,743,True,16.0,374,Sem mudanca,5.0
+Isolation_Forest,Original,Voltage,Ablacao_efetiva,valve1/15.csv,False,0,,False,0,746,False,,0,Sem mudanca,
+Isolation_Forest,Original,Voltage,Ablacao_efetiva,valve1/3.csv,False,0,,False,0,744,False,,0,Sem mudanca,
+Isolation_Forest,Original,Voltage,Ablacao_efetiva,valve1/5.csv,False,0,,False,0,751,False,,0,Sem mudanca,
+Isolation_Forest,Original,Voltage,Ablacao_efetiva,valve2/3.csv,False,0,,False,0,600,False,,0,Sem mudanca,
+Isolation_Forest,Original,Volume Flow RateRMS,Ablacao_efetiva,other/13.csv,True,65,9.0,False,8,658,True,4.0,78,Sem mudanca,5.0
+Isolation_Forest,Original,Volume Flow RateRMS,Ablacao_efetiva,other/6.csv,True,375,26.0,False,4,745,True,28.0,368,Sem mudanca,-2.0
+Isolation_Forest,Original,Volume Flow RateRMS,Ablacao_efetiva,other/9.csv,True,378,16.0,False,4,743,True,16.0,374,Sem mudanca,0.0
+Isolation_Forest,Original,Volume Flow RateRMS,Ablacao_efetiva,valve1/15.csv,False,0,,False,0,746,False,,0,Sem mudanca,
+Isolation_Forest,Original,Volume Flow RateRMS,Ablacao_efetiva,valve1/3.csv,False,0,,False,0,744,False,,0,Sem mudanca,
+Isolation_Forest,Original,Volume Flow RateRMS,Ablacao_efetiva,valve1/5.csv,False,0,,False,0,751,False,,0,Sem mudanca,
+Isolation_Forest,Original,Volume Flow RateRMS,Ablacao_efetiva,valve2/3.csv,False,0,,False,0,600,False,,0,Sem mudanca,
+One_Class_SVM,Normal,Accelerometer1RMS,Ablacao_efetiva,other/13.csv,True,135,3.0,False,16,658,True,3.0,139,Sem mudanca,0.0
+One_Class_SVM,Normal,Accelerometer1RMS,Ablacao_efetiva,other/6.csv,True,401,1.0,False,32,745,True,0.0,402,Sem mudanca,1.0
+One_Class_SVM,Normal,Accelerometer1RMS,Ablacao_efetiva,other/9.csv,True,401,0.0,True,50,743,True,0.0,401,Sem mudanca,0.0
+One_Class_SVM,Normal,Accelerometer1RMS,Ablacao_efetiva,valve1/15.csv,True,148,0.0,False,9,746,True,0.0,142,Sem mudanca,0.0
+One_Class_SVM,Normal,Accelerometer1RMS,Ablacao_efetiva,valve1/3.csv,True,11,38.0,False,14,744,True,38.0,8,Sem mudanca,0.0
+One_Class_SVM,Normal,Accelerometer1RMS,Ablacao_efetiva,valve1/5.csv,True,90,60.0,False,25,751,True,60.0,87,Sem mudanca,0.0
+One_Class_SVM,Normal,Accelerometer1RMS,Ablacao_efetiva,valve2/3.csv,True,109,29.0,False,21,600,True,29.0,107,Sem mudanca,0.0
+One_Class_SVM,Normal,Accelerometer2RMS,Ablacao_efetiva,other/13.csv,True,132,3.0,False,9,658,True,3.0,139,Sem mudanca,0.0
+One_Class_SVM,Normal,Accelerometer2RMS,Ablacao_efetiva,other/6.csv,True,402,0.0,False,29,745,True,0.0,402,Sem mudanca,0.0
+One_Class_SVM,Normal,Accelerometer2RMS,Ablacao_efetiva,other/9.csv,True,401,0.0,False,37,743,True,0.0,401,Sem mudanca,0.0
+One_Class_SVM,Normal,Accelerometer2RMS,Ablacao_efetiva,valve1/15.csv,True,145,0.0,False,8,746,True,0.0,142,Sem mudanca,0.0
+One_Class_SVM,Normal,Accelerometer2RMS,Ablacao_efetiva,valve1/3.csv,True,9,38.0,False,15,744,True,38.0,8,Sem mudanca,0.0
+One_Class_SVM,Normal,Accelerometer2RMS,Ablacao_efetiva,valve1/5.csv,True,88,60.0,False,23,751,True,60.0,87,Sem mudanca,0.0
+One_Class_SVM,Normal,Accelerometer2RMS,Ablacao_efetiva,valve2/3.csv,True,108,29.0,False,20,600,True,29.0,107,Sem mudanca,0.0
+One_Class_SVM,Normal,Current,Ablacao_efetiva,other/13.csv,True,139,3.0,False,13,658,True,3.0,139,Sem mudanca,0.0
+One_Class_SVM,Normal,Current,Ablacao_efetiva,other/6.csv,True,402,0.0,False,24,745,True,0.0,402,Sem mudanca,0.0
+One_Class_SVM,Normal,Current,Ablacao_efetiva,other/9.csv,True,401,0.0,True,54,743,True,0.0,401,Sem mudanca,0.0
+One_Class_SVM,Normal,Current,Ablacao_efetiva,valve1/15.csv,True,147,0.0,False,6,746,True,0.0,142,Sem mudanca,0.0
+One_Class_SVM,Normal,Current,Ablacao_efetiva,valve1/3.csv,True,5,38.0,False,13,744,True,38.0,8,Sem mudanca,0.0
+One_Class_SVM,Normal,Current,Ablacao_efetiva,valve1/5.csv,True,87,60.0,False,24,751,True,60.0,87,Sem mudanca,0.0
+One_Class_SVM,Normal,Current,Ablacao_efetiva,valve2/3.csv,True,109,29.0,False,21,600,True,29.0,107,Sem mudanca,0.0
+One_Class_SVM,Normal,Pressure,Ablacao_efetiva,other/13.csv,True,144,2.0,False,29,658,True,3.0,139,Sem mudanca,-1.0
+One_Class_SVM,Normal,Pressure,Ablacao_efetiva,other/6.csv,True,402,0.0,False,23,745,True,0.0,402,Sem mudanca,0.0
+One_Class_SVM,Normal,Pressure,Ablacao_efetiva,other/9.csv,True,401,0.0,True,55,743,True,0.0,401,Sem mudanca,0.0
+One_Class_SVM,Normal,Pressure,Ablacao_efetiva,valve1/15.csv,True,131,6.0,False,8,746,True,0.0,142,Sem mudanca,6.0
+One_Class_SVM,Normal,Pressure,Ablacao_efetiva,valve1/3.csv,True,17,38.0,False,11,744,True,38.0,8,Sem mudanca,0.0
+One_Class_SVM,Normal,Pressure,Ablacao_efetiva,valve1/5.csv,True,92,60.0,False,24,751,True,60.0,87,Sem mudanca,0.0
+One_Class_SVM,Normal,Pressure,Ablacao_efetiva,valve2/3.csv,True,111,58.0,False,16,600,True,29.0,107,Sem mudanca,29.0
+One_Class_SVM,Normal,Temperature,Ablacao_efetiva,other/13.csv,True,140,3.0,False,21,658,True,3.0,139,Sem mudanca,0.0
+One_Class_SVM,Normal,Temperature,Ablacao_efetiva,other/6.csv,True,402,0.0,False,35,745,True,0.0,402,Sem mudanca,0.0
+One_Class_SVM,Normal,Temperature,Ablacao_efetiva,other/9.csv,True,401,0.0,True,60,743,True,0.0,401,Sem mudanca,0.0
+One_Class_SVM,Normal,Temperature,Ablacao_efetiva,valve1/15.csv,True,141,51.0,False,4,746,True,0.0,142,Sem mudanca,51.0
+One_Class_SVM,Normal,Temperature,Ablacao_efetiva,valve1/3.csv,True,10,1.0,False,16,744,True,38.0,8,Sem mudanca,-37.0
+One_Class_SVM,Normal,Temperature,Ablacao_efetiva,valve1/5.csv,True,92,60.0,False,25,751,True,60.0,87,Sem mudanca,0.0
+One_Class_SVM,Normal,Temperature,Ablacao_efetiva,valve2/3.csv,True,111,29.0,False,16,600,True,29.0,107,Sem mudanca,0.0
+One_Class_SVM,Normal,Thermocouple,Ablacao_efetiva,other/13.csv,True,142,3.0,False,25,658,True,3.0,139,Sem mudanca,0.0
+One_Class_SVM,Normal,Thermocouple,Ablacao_efetiva,other/6.csv,True,402,0.0,False,23,745,True,0.0,402,Sem mudanca,0.0
+One_Class_SVM,Normal,Thermocouple,Ablacao_efetiva,other/9.csv,True,401,0.0,True,60,743,True,0.0,401,Sem mudanca,0.0
+One_Class_SVM,Normal,Thermocouple,Ablacao_efetiva,valve1/15.csv,True,129,55.0,False,8,746,True,0.0,142,Sem mudanca,55.0
+One_Class_SVM,Normal,Thermocouple,Ablacao_efetiva,valve1/3.csv,True,12,1.0,False,15,744,True,38.0,8,Sem mudanca,-37.0
+One_Class_SVM,Normal,Thermocouple,Ablacao_efetiva,valve1/5.csv,True,90,60.0,False,25,751,True,60.0,87,Sem mudanca,0.0
+One_Class_SVM,Normal,Thermocouple,Ablacao_efetiva,valve2/3.csv,True,106,29.0,False,11,600,True,29.0,107,Sem mudanca,0.0
+One_Class_SVM,Normal,Voltage,Ablacao_efetiva,other/13.csv,True,142,3.0,False,20,658,True,3.0,139,Sem mudanca,0.0
+One_Class_SVM,Normal,Voltage,Ablacao_efetiva,other/6.csv,True,402,0.0,False,19,745,True,0.0,402,Sem mudanca,0.0
+One_Class_SVM,Normal,Voltage,Ablacao_efetiva,other/9.csv,True,399,2.0,False,43,743,True,0.0,401,Sem mudanca,2.0
+One_Class_SVM,Normal,Voltage,Ablacao_efetiva,valve1/15.csv,True,178,3.0,False,10,746,True,0.0,142,Sem mudanca,3.0
+One_Class_SVM,Normal,Voltage,Ablacao_efetiva,valve1/3.csv,True,31,5.0,False,13,744,True,38.0,8,Sem mudanca,-33.0
+One_Class_SVM,Normal,Voltage,Ablacao_efetiva,valve1/5.csv,True,97,56.0,False,12,751,True,60.0,87,Sem mudanca,-4.0
+One_Class_SVM,Normal,Voltage,Ablacao_efetiva,valve2/3.csv,True,114,29.0,False,19,600,True,29.0,107,Sem mudanca,0.0
+One_Class_SVM,Normal,Volume Flow RateRMS,Ablacao_efetiva,other/13.csv,True,92,3.0,False,45,658,True,3.0,139,Sem mudanca,0.0
+One_Class_SVM,Normal,Volume Flow RateRMS,Ablacao_efetiva,other/6.csv,True,402,0.0,False,39,745,True,0.0,402,Sem mudanca,0.0
+One_Class_SVM,Normal,Volume Flow RateRMS,Ablacao_efetiva,other/9.csv,True,401,0.0,True,59,743,True,0.0,401,Sem mudanca,0.0
+One_Class_SVM,Normal,Volume Flow RateRMS,Ablacao_efetiva,valve1/15.csv,True,25,0.0,False,8,746,True,0.0,142,Sem mudanca,0.0
+One_Class_SVM,Normal,Volume Flow RateRMS,Ablacao_efetiva,valve1/3.csv,True,1,123.0,False,11,744,True,38.0,8,Sem mudanca,85.0
+One_Class_SVM,Normal,Volume Flow RateRMS,Ablacao_efetiva,valve1/5.csv,True,2,92.0,False,20,751,True,60.0,87,Sem mudanca,32.0
+One_Class_SVM,Normal,Volume Flow RateRMS,Ablacao_efetiva,valve2/3.csv,True,6,29.0,False,17,600,True,29.0,107,Sem mudanca,0.0
+One_Class_SVM,Original,Accelerometer1RMS,Ablacao_efetiva,other/13.csv,True,124,3.0,False,16,658,True,3.0,124,Sem mudanca,0.0
+One_Class_SVM,Original,Accelerometer1RMS,Ablacao_efetiva,other/6.csv,True,273,26.0,False,14,745,True,14.0,339,Sem mudanca,12.0
+One_Class_SVM,Original,Accelerometer1RMS,Ablacao_efetiva,other/9.csv,True,187,0.0,False,24,743,True,0.0,222,Sem mudanca,0.0
+One_Class_SVM,Original,Accelerometer1RMS,Ablacao_efetiva,valve1/15.csv,True,121,60.0,False,6,746,True,60.0,120,Sem mudanca,0.0
+One_Class_SVM,Original,Accelerometer1RMS,Ablacao_efetiva,valve1/3.csv,False,0,,False,15,744,False,,0,Sem mudanca,
+One_Class_SVM,Original,Accelerometer1RMS,Ablacao_efetiva,valve1/5.csv,True,1,299.0,False,18,751,False,,0,Ganho,
+One_Class_SVM,Original,Accelerometer1RMS,Ablacao_efetiva,valve2/3.csv,True,3,29.0,False,7,600,True,29.0,3,Sem mudanca,0.0
+One_Class_SVM,Original,Accelerometer2RMS,Ablacao_efetiva,other/13.csv,True,124,3.0,False,16,658,True,3.0,124,Sem mudanca,0.0
+One_Class_SVM,Original,Accelerometer2RMS,Ablacao_efetiva,other/6.csv,True,316,26.0,False,13,745,True,14.0,339,Sem mudanca,12.0
+One_Class_SVM,Original,Accelerometer2RMS,Ablacao_efetiva,other/9.csv,True,202,9.0,False,22,743,True,0.0,222,Sem mudanca,9.0
+One_Class_SVM,Original,Accelerometer2RMS,Ablacao_efetiva,valve1/15.csv,True,121,60.0,False,6,746,True,60.0,120,Sem mudanca,0.0
+One_Class_SVM,Original,Accelerometer2RMS,Ablacao_efetiva,valve1/3.csv,False,0,,False,15,744,False,,0,Sem mudanca,
+One_Class_SVM,Original,Accelerometer2RMS,Ablacao_efetiva,valve1/5.csv,True,1,299.0,False,18,751,False,,0,Ganho,
+One_Class_SVM,Original,Accelerometer2RMS,Ablacao_efetiva,valve2/3.csv,True,3,29.0,False,7,600,True,29.0,3,Sem mudanca,0.0
+One_Class_SVM,Original,Current,Ablacao_efetiva,other/13.csv,True,122,3.0,False,11,658,True,3.0,124,Sem mudanca,0.0
+One_Class_SVM,Original,Current,Ablacao_efetiva,other/6.csv,True,353,14.0,False,10,745,True,14.0,339,Sem mudanca,0.0
+One_Class_SVM,Original,Current,Ablacao_efetiva,other/9.csv,True,217,6.0,False,10,743,True,0.0,222,Sem mudanca,6.0
+One_Class_SVM,Original,Current,Ablacao_efetiva,valve1/15.csv,True,120,60.0,False,6,746,True,60.0,120,Sem mudanca,0.0
+One_Class_SVM,Original,Current,Ablacao_efetiva,valve1/3.csv,False,0,,False,12,744,False,,0,Sem mudanca,
+One_Class_SVM,Original,Current,Ablacao_efetiva,valve1/5.csv,False,0,,False,12,751,False,,0,Sem mudanca,
+One_Class_SVM,Original,Current,Ablacao_efetiva,valve2/3.csv,True,4,29.0,False,8,600,True,29.0,3,Sem mudanca,0.0
+One_Class_SVM,Original,Pressure,Ablacao_efetiva,other/13.csv,True,124,3.0,False,21,658,True,3.0,124,Sem mudanca,0.0
+One_Class_SVM,Original,Pressure,Ablacao_efetiva,other/6.csv,True,337,14.0,False,8,745,True,14.0,339,Sem mudanca,0.0
+One_Class_SVM,Original,Pressure,Ablacao_efetiva,other/9.csv,True,221,0.0,False,14,743,True,0.0,222,Sem mudanca,0.0
+One_Class_SVM,Original,Pressure,Ablacao_efetiva,valve1/15.csv,True,115,60.0,False,5,746,True,60.0,120,Sem mudanca,0.0
+One_Class_SVM,Original,Pressure,Ablacao_efetiva,valve1/3.csv,False,0,,False,6,744,False,,0,Sem mudanca,
+One_Class_SVM,Original,Pressure,Ablacao_efetiva,valve1/5.csv,True,4,92.0,False,18,751,False,,0,Ganho,
+One_Class_SVM,Original,Pressure,Ablacao_efetiva,valve2/3.csv,True,2,395.0,False,4,600,True,29.0,3,Sem mudanca,366.0
+One_Class_SVM,Original,Temperature,Ablacao_efetiva,other/13.csv,True,124,3.0,False,17,658,True,3.0,124,Sem mudanca,0.0
+One_Class_SVM,Original,Temperature,Ablacao_efetiva,other/6.csv,True,345,14.0,False,16,745,True,14.0,339,Sem mudanca,0.0
+One_Class_SVM,Original,Temperature,Ablacao_efetiva,other/9.csv,True,231,0.0,False,23,743,True,0.0,222,Sem mudanca,0.0
+One_Class_SVM,Original,Temperature,Ablacao_efetiva,valve1/15.csv,True,118,60.0,False,5,746,True,60.0,120,Sem mudanca,0.0
+One_Class_SVM,Original,Temperature,Ablacao_efetiva,valve1/3.csv,True,1,1.0,False,12,744,False,,0,Ganho,
+One_Class_SVM,Original,Temperature,Ablacao_efetiva,valve1/5.csv,True,2,192.0,False,18,751,False,,0,Ganho,
+One_Class_SVM,Original,Temperature,Ablacao_efetiva,valve2/3.csv,True,3,29.0,False,6,600,True,29.0,3,Sem mudanca,0.0
+One_Class_SVM,Original,Thermocouple,Ablacao_efetiva,other/13.csv,True,123,3.0,False,20,658,True,3.0,124,Sem mudanca,0.0
+One_Class_SVM,Original,Thermocouple,Ablacao_efetiva,other/6.csv,True,347,14.0,False,19,745,True,14.0,339,Sem mudanca,0.0
+One_Class_SVM,Original,Thermocouple,Ablacao_efetiva,other/9.csv,True,227,0.0,False,23,743,True,0.0,222,Sem mudanca,0.0
+One_Class_SVM,Original,Thermocouple,Ablacao_efetiva,valve1/15.csv,True,121,60.0,False,6,746,True,60.0,120,Sem mudanca,0.0
+One_Class_SVM,Original,Thermocouple,Ablacao_efetiva,valve1/3.csv,False,0,,False,16,744,False,,0,Sem mudanca,
+One_Class_SVM,Original,Thermocouple,Ablacao_efetiva,valve1/5.csv,True,1,299.0,False,18,751,False,,0,Ganho,
+One_Class_SVM,Original,Thermocouple,Ablacao_efetiva,valve2/3.csv,True,4,29.0,False,7,600,True,29.0,3,Sem mudanca,0.0
+One_Class_SVM,Original,Voltage,Ablacao_efetiva,other/13.csv,True,123,3.0,False,12,658,True,3.0,124,Sem mudanca,0.0
+One_Class_SVM,Original,Voltage,Ablacao_efetiva,other/6.csv,True,211,14.0,False,14,745,True,14.0,339,Sem mudanca,0.0
+One_Class_SVM,Original,Voltage,Ablacao_efetiva,other/9.csv,True,187,18.0,False,14,743,True,0.0,222,Sem mudanca,18.0
+One_Class_SVM,Original,Voltage,Ablacao_efetiva,valve1/15.csv,True,125,59.0,False,6,746,True,60.0,120,Sem mudanca,-1.0
+One_Class_SVM,Original,Voltage,Ablacao_efetiva,valve1/3.csv,True,1,123.0,False,10,744,False,,0,Ganho,
+One_Class_SVM,Original,Voltage,Ablacao_efetiva,valve1/5.csv,True,6,186.0,False,8,751,False,,0,Ganho,
+One_Class_SVM,Original,Voltage,Ablacao_efetiva,valve2/3.csv,True,3,29.0,False,3,600,True,29.0,3,Sem mudanca,0.0
+One_Class_SVM,Original,Volume Flow RateRMS,Ablacao_efetiva,other/13.csv,True,75,9.0,False,7,658,True,3.0,124,Sem mudanca,6.0
+One_Class_SVM,Original,Volume Flow RateRMS,Ablacao_efetiva,other/6.csv,True,347,14.0,False,17,745,True,14.0,339,Sem mudanca,0.0
+One_Class_SVM,Original,Volume Flow RateRMS,Ablacao_efetiva,other/9.csv,True,217,0.0,False,25,743,True,0.0,222,Sem mudanca,0.0
+One_Class_SVM,Original,Volume Flow RateRMS,Ablacao_efetiva,valve1/15.csv,True,9,125.0,False,4,746,True,60.0,120,Sem mudanca,65.0
+One_Class_SVM,Original,Volume Flow RateRMS,Ablacao_efetiva,valve1/3.csv,True,1,123.0,False,11,744,False,,0,Ganho,
+One_Class_SVM,Original,Volume Flow RateRMS,Ablacao_efetiva,valve1/5.csv,True,2,92.0,False,17,751,False,,0,Ganho,
+One_Class_SVM,Original,Volume Flow RateRMS,Ablacao_efetiva,valve2/3.csv,True,2,29.0,False,7,600,True,29.0,3,Sem mudanca,0.0
+PCA_SPE,Normal,Accelerometer1RMS,Ablacao_efetiva,other/13.csv,True,55,3.0,False,62,658,True,3.0,58,Sem mudanca,0.0
+PCA_SPE,Normal,Accelerometer1RMS,Ablacao_efetiva,other/6.csv,True,373,7.0,False,57,745,True,7.0,377,Sem mudanca,0.0
+PCA_SPE,Normal,Accelerometer1RMS,Ablacao_efetiva,other/9.csv,True,385,0.0,False,61,743,True,0.0,387,Sem mudanca,0.0
+PCA_SPE,Normal,Accelerometer1RMS,Ablacao_efetiva,valve1/15.csv,True,2,192.0,False,2,746,True,262.0,1,Sem mudanca,-70.0
+PCA_SPE,Normal,Accelerometer1RMS,Ablacao_efetiva,valve1/3.csv,False,0,,False,1,744,False,,0,Sem mudanca,
+PCA_SPE,Normal,Accelerometer1RMS,Ablacao_efetiva,valve1/5.csv,True,1,49.0,False,1,751,False,,0,Ganho,
+PCA_SPE,Normal,Accelerometer1RMS,Ablacao_efetiva,valve2/3.csv,False,0,,False,1,600,False,,0,Sem mudanca,
+PCA_SPE,Normal,Accelerometer2RMS,Ablacao_efetiva,other/13.csv,True,57,3.0,False,63,658,True,3.0,58,Sem mudanca,0.0
+PCA_SPE,Normal,Accelerometer2RMS,Ablacao_efetiva,other/6.csv,True,377,7.0,False,57,745,True,7.0,377,Sem mudanca,0.0
+PCA_SPE,Normal,Accelerometer2RMS,Ablacao_efetiva,other/9.csv,True,387,0.0,False,60,743,True,0.0,387,Sem mudanca,0.0
+PCA_SPE,Normal,Accelerometer2RMS,Ablacao_efetiva,valve1/15.csv,True,3,108.0,False,2,746,True,262.0,1,Sem mudanca,-154.0
+PCA_SPE,Normal,Accelerometer2RMS,Ablacao_efetiva,valve1/3.csv,False,0,,False,1,744,False,,0,Sem mudanca,
+PCA_SPE,Normal,Accelerometer2RMS,Ablacao_efetiva,valve1/5.csv,True,1,49.0,False,1,751,False,,0,Ganho,
+PCA_SPE,Normal,Accelerometer2RMS,Ablacao_efetiva,valve2/3.csv,False,0,,False,1,600,False,,0,Sem mudanca,
+PCA_SPE,Normal,Current,Ablacao_efetiva,other/13.csv,True,33,3.0,False,2,658,True,3.0,58,Sem mudanca,0.0
+PCA_SPE,Normal,Current,Ablacao_efetiva,other/6.csv,True,384,6.0,False,0,745,True,7.0,377,Sem mudanca,-1.0
+PCA_SPE,Normal,Current,Ablacao_efetiva,other/9.csv,True,389,11.0,False,0,743,True,0.0,387,Sem mudanca,11.0
+PCA_SPE,Normal,Current,Ablacao_efetiva,valve1/15.csv,False,0,,False,0,746,True,262.0,1,Perda,
+PCA_SPE,Normal,Current,Ablacao_efetiva,valve1/3.csv,False,0,,False,0,744,False,,0,Sem mudanca,
+PCA_SPE,Normal,Current,Ablacao_efetiva,valve1/5.csv,False,0,,False,0,751,False,,0,Sem mudanca,
+PCA_SPE,Normal,Current,Ablacao_efetiva,valve2/3.csv,False,0,,False,0,600,False,,0,Sem mudanca,
+PCA_SPE,Normal,Pressure,Ablacao_efetiva,other/13.csv,True,58,3.0,False,63,658,True,3.0,58,Sem mudanca,0.0
+PCA_SPE,Normal,Pressure,Ablacao_efetiva,other/6.csv,True,377,7.0,False,58,745,True,7.0,377,Sem mudanca,0.0
+PCA_SPE,Normal,Pressure,Ablacao_efetiva,other/9.csv,True,387,0.0,False,56,743,True,0.0,387,Sem mudanca,0.0
+PCA_SPE,Normal,Pressure,Ablacao_efetiva,valve1/15.csv,True,1,262.0,False,2,746,True,262.0,1,Sem mudanca,0.0
+PCA_SPE,Normal,Pressure,Ablacao_efetiva,valve1/3.csv,False,0,,False,0,744,False,,0,Sem mudanca,
+PCA_SPE,Normal,Pressure,Ablacao_efetiva,valve1/5.csv,False,0,,False,1,751,False,,0,Sem mudanca,
+PCA_SPE,Normal,Pressure,Ablacao_efetiva,valve2/3.csv,False,0,,False,1,600,False,,0,Sem mudanca,
+PCA_SPE,Normal,Temperature,Ablacao_efetiva,other/13.csv,True,69,3.0,False,76,658,True,3.0,58,Sem mudanca,0.0
+PCA_SPE,Normal,Temperature,Ablacao_efetiva,other/6.csv,True,384,3.0,False,69,745,True,7.0,377,Sem mudanca,-4.0
+PCA_SPE,Normal,Temperature,Ablacao_efetiva,other/9.csv,True,388,0.0,False,79,743,True,0.0,387,Sem mudanca,0.0
+PCA_SPE,Normal,Temperature,Ablacao_efetiva,valve1/15.csv,True,3,69.0,False,2,746,True,262.0,1,Sem mudanca,-193.0
+PCA_SPE,Normal,Temperature,Ablacao_efetiva,valve1/3.csv,True,3,38.0,False,0,744,False,,0,Ganho,
+PCA_SPE,Normal,Temperature,Ablacao_efetiva,valve1/5.csv,True,1,217.0,False,1,751,False,,0,Ganho,
+PCA_SPE,Normal,Temperature,Ablacao_efetiva,valve2/3.csv,False,0,,False,1,600,False,,0,Sem mudanca,
+PCA_SPE,Normal,Thermocouple,Ablacao_efetiva,other/13.csv,True,76,3.0,False,77,658,True,3.0,58,Sem mudanca,0.0
+PCA_SPE,Normal,Thermocouple,Ablacao_efetiva,other/6.csv,True,380,3.0,False,65,745,True,7.0,377,Sem mudanca,-4.0
+PCA_SPE,Normal,Thermocouple,Ablacao_efetiva,other/9.csv,True,388,0.0,False,84,743,True,0.0,387,Sem mudanca,0.0
+PCA_SPE,Normal,Thermocouple,Ablacao_efetiva,valve1/15.csv,True,2,0.0,False,5,746,True,262.0,1,Sem mudanca,-262.0
+PCA_SPE,Normal,Thermocouple,Ablacao_efetiva,valve1/3.csv,False,0,,False,1,744,False,,0,Sem mudanca,
+PCA_SPE,Normal,Thermocouple,Ablacao_efetiva,valve1/5.csv,True,1,49.0,False,1,751,False,,0,Ganho,
+PCA_SPE,Normal,Thermocouple,Ablacao_efetiva,valve2/3.csv,False,0,,False,3,600,False,,0,Sem mudanca,
+PCA_SPE,Normal,Voltage,Ablacao_efetiva,other/13.csv,True,59,3.0,False,75,658,True,3.0,58,Sem mudanca,0.0
+PCA_SPE,Normal,Voltage,Ablacao_efetiva,other/6.csv,True,376,7.0,False,61,745,True,7.0,377,Sem mudanca,0.0
+PCA_SPE,Normal,Voltage,Ablacao_efetiva,other/9.csv,True,386,0.0,False,69,743,True,0.0,387,Sem mudanca,0.0
+PCA_SPE,Normal,Voltage,Ablacao_efetiva,valve1/15.csv,False,0,,False,0,746,True,262.0,1,Perda,
+PCA_SPE,Normal,Voltage,Ablacao_efetiva,valve1/3.csv,False,0,,False,0,744,False,,0,Sem mudanca,
+PCA_SPE,Normal,Voltage,Ablacao_efetiva,valve1/5.csv,False,0,,False,0,751,False,,0,Sem mudanca,
+PCA_SPE,Normal,Voltage,Ablacao_efetiva,valve2/3.csv,False,0,,False,0,600,False,,0,Sem mudanca,
+PCA_SPE,Normal,Volume Flow RateRMS,Ablacao_efetiva,other/13.csv,True,36,10.0,False,94,658,True,3.0,58,Sem mudanca,7.0
+PCA_SPE,Normal,Volume Flow RateRMS,Ablacao_efetiva,other/6.csv,True,377,7.0,False,60,745,True,7.0,377,Sem mudanca,0.0
+PCA_SPE,Normal,Volume Flow RateRMS,Ablacao_efetiva,other/9.csv,True,387,0.0,False,61,743,True,0.0,387,Sem mudanca,0.0
+PCA_SPE,Normal,Volume Flow RateRMS,Ablacao_efetiva,valve1/15.csv,True,2,69.0,False,2,746,True,262.0,1,Sem mudanca,-193.0
+PCA_SPE,Normal,Volume Flow RateRMS,Ablacao_efetiva,valve1/3.csv,False,0,,False,1,744,False,,0,Sem mudanca,
+PCA_SPE,Normal,Volume Flow RateRMS,Ablacao_efetiva,valve1/5.csv,True,1,49.0,False,1,751,False,,0,Ganho,
+PCA_SPE,Normal,Volume Flow RateRMS,Ablacao_efetiva,valve2/3.csv,False,0,,False,1,600,False,,0,Sem mudanca,
+PCA_SPE,Original,Accelerometer1RMS,Ablacao_efetiva,other/13.csv,True,31,4.0,False,42,658,True,3.0,45,Sem mudanca,1.0
+PCA_SPE,Original,Accelerometer1RMS,Ablacao_efetiva,other/6.csv,True,168,7.0,False,52,745,True,7.0,62,Sem mudanca,0.0
+PCA_SPE,Original,Accelerometer1RMS,Ablacao_efetiva,other/9.csv,True,211,0.0,False,51,743,True,0.0,127,Sem mudanca,0.0
+PCA_SPE,Original,Accelerometer1RMS,Ablacao_efetiva,valve1/15.csv,False,0,,False,1,746,True,108.0,4,Perda,
+PCA_SPE,Original,Accelerometer1RMS,Ablacao_efetiva,valve1/3.csv,False,0,,False,0,744,False,,0,Sem mudanca,
+PCA_SPE,Original,Accelerometer1RMS,Ablacao_efetiva,valve1/5.csv,False,0,,False,0,751,True,49.0,1,Perda,
+PCA_SPE,Original,Accelerometer1RMS,Ablacao_efetiva,valve2/3.csv,False,0,,False,0,600,False,,0,Sem mudanca,
+PCA_SPE,Original,Accelerometer2RMS,Ablacao_efetiva,other/13.csv,True,36,4.0,False,42,658,True,3.0,45,Sem mudanca,1.0
+PCA_SPE,Original,Accelerometer2RMS,Ablacao_efetiva,other/6.csv,True,164,7.0,False,57,745,True,7.0,62,Sem mudanca,0.0
+PCA_SPE,Original,Accelerometer2RMS,Ablacao_efetiva,other/9.csv,True,194,0.0,False,53,743,True,0.0,127,Sem mudanca,0.0
+PCA_SPE,Original,Accelerometer2RMS,Ablacao_efetiva,valve1/15.csv,True,1,262.0,False,1,746,True,108.0,4,Sem mudanca,154.0
+PCA_SPE,Original,Accelerometer2RMS,Ablacao_efetiva,valve1/3.csv,False,0,,False,0,744,False,,0,Sem mudanca,
+PCA_SPE,Original,Accelerometer2RMS,Ablacao_efetiva,valve1/5.csv,False,0,,False,0,751,True,49.0,1,Perda,
+PCA_SPE,Original,Accelerometer2RMS,Ablacao_efetiva,valve2/3.csv,False,0,,False,0,600,False,,0,Sem mudanca,
+PCA_SPE,Original,Current,Ablacao_efetiva,other/13.csv,True,29,3.0,False,2,658,True,3.0,45,Sem mudanca,0.0
+PCA_SPE,Original,Current,Ablacao_efetiva,other/6.csv,False,0,,False,0,745,True,7.0,62,Perda,
+PCA_SPE,Original,Current,Ablacao_efetiva,other/9.csv,False,0,,False,0,743,True,0.0,127,Perda,
+PCA_SPE,Original,Current,Ablacao_efetiva,valve1/15.csv,False,0,,False,0,746,True,108.0,4,Perda,
+PCA_SPE,Original,Current,Ablacao_efetiva,valve1/3.csv,False,0,,False,0,744,False,,0,Sem mudanca,
+PCA_SPE,Original,Current,Ablacao_efetiva,valve1/5.csv,False,0,,False,0,751,True,49.0,1,Perda,
+PCA_SPE,Original,Current,Ablacao_efetiva,valve2/3.csv,False,0,,False,0,600,False,,0,Sem mudanca,
+PCA_SPE,Original,Pressure,Ablacao_efetiva,other/13.csv,True,46,3.0,False,53,658,True,3.0,45,Sem mudanca,0.0
+PCA_SPE,Original,Pressure,Ablacao_efetiva,other/6.csv,True,63,7.0,False,61,745,True,7.0,62,Sem mudanca,0.0
+PCA_SPE,Original,Pressure,Ablacao_efetiva,other/9.csv,True,128,0.0,False,59,743,True,0.0,127,Sem mudanca,0.0
+PCA_SPE,Original,Pressure,Ablacao_efetiva,valve1/15.csv,True,4,108.0,False,2,746,True,108.0,4,Sem mudanca,0.0
+PCA_SPE,Original,Pressure,Ablacao_efetiva,valve1/3.csv,False,0,,False,2,744,False,,0,Sem mudanca,
+PCA_SPE,Original,Pressure,Ablacao_efetiva,valve1/5.csv,True,1,49.0,False,1,751,True,49.0,1,Sem mudanca,0.0
+PCA_SPE,Original,Pressure,Ablacao_efetiva,valve2/3.csv,False,0,,False,1,600,False,,0,Sem mudanca,
+PCA_SPE,Original,Temperature,Ablacao_efetiva,other/13.csv,True,38,3.0,False,51,658,True,3.0,45,Sem mudanca,0.0
+PCA_SPE,Original,Temperature,Ablacao_efetiva,other/6.csv,True,182,7.0,False,59,745,True,7.0,62,Sem mudanca,0.0
+PCA_SPE,Original,Temperature,Ablacao_efetiva,other/9.csv,True,186,0.0,False,61,743,True,0.0,127,Sem mudanca,0.0
+PCA_SPE,Original,Temperature,Ablacao_efetiva,valve1/15.csv,True,1,262.0,False,1,746,True,108.0,4,Sem mudanca,154.0
+PCA_SPE,Original,Temperature,Ablacao_efetiva,valve1/3.csv,False,0,,False,0,744,False,,0,Sem mudanca,
+PCA_SPE,Original,Temperature,Ablacao_efetiva,valve1/5.csv,False,0,,False,1,751,True,49.0,1,Perda,
+PCA_SPE,Original,Temperature,Ablacao_efetiva,valve2/3.csv,False,0,,False,0,600,False,,0,Sem mudanca,
+PCA_SPE,Original,Thermocouple,Ablacao_efetiva,other/13.csv,True,39,4.0,False,43,658,True,3.0,45,Sem mudanca,1.0
+PCA_SPE,Original,Thermocouple,Ablacao_efetiva,other/6.csv,True,38,7.0,False,42,745,True,7.0,62,Sem mudanca,0.0
+PCA_SPE,Original,Thermocouple,Ablacao_efetiva,other/9.csv,True,36,9.0,False,31,743,True,0.0,127,Sem mudanca,9.0
+PCA_SPE,Original,Thermocouple,Ablacao_efetiva,valve1/15.csv,False,0,,False,1,746,True,108.0,4,Perda,
+PCA_SPE,Original,Thermocouple,Ablacao_efetiva,valve1/3.csv,False,0,,False,0,744,False,,0,Sem mudanca,
+PCA_SPE,Original,Thermocouple,Ablacao_efetiva,valve1/5.csv,False,0,,False,0,751,True,49.0,1,Perda,
+PCA_SPE,Original,Thermocouple,Ablacao_efetiva,valve2/3.csv,False,0,,False,0,600,False,,0,Sem mudanca,
+PCA_SPE,Original,Voltage,Ablacao_efetiva,other/13.csv,True,48,4.0,False,54,658,True,3.0,45,Sem mudanca,1.0
+PCA_SPE,Original,Voltage,Ablacao_efetiva,other/6.csv,True,128,7.0,False,67,745,True,7.0,62,Sem mudanca,0.0
+PCA_SPE,Original,Voltage,Ablacao_efetiva,other/9.csv,True,162,0.0,False,64,743,True,0.0,127,Sem mudanca,0.0
+PCA_SPE,Original,Voltage,Ablacao_efetiva,valve1/15.csv,False,0,,False,0,746,True,108.0,4,Perda,
+PCA_SPE,Original,Voltage,Ablacao_efetiva,valve1/3.csv,False,0,,False,0,744,False,,0,Sem mudanca,
+PCA_SPE,Original,Voltage,Ablacao_efetiva,valve1/5.csv,False,0,,False,0,751,True,49.0,1,Perda,
+PCA_SPE,Original,Voltage,Ablacao_efetiva,valve2/3.csv,False,0,,False,0,600,False,,0,Sem mudanca,
+PCA_SPE,Original,Volume Flow RateRMS,Ablacao_efetiva,other/13.csv,True,17,10.0,False,62,658,True,3.0,45,Sem mudanca,7.0
+PCA_SPE,Original,Volume Flow RateRMS,Ablacao_efetiva,other/6.csv,True,66,7.0,False,61,745,True,7.0,62,Sem mudanca,0.0
+PCA_SPE,Original,Volume Flow RateRMS,Ablacao_efetiva,other/9.csv,True,149,0.0,False,53,743,True,0.0,127,Sem mudanca,0.0
+PCA_SPE,Original,Volume Flow RateRMS,Ablacao_efetiva,valve1/15.csv,True,5,39.0,False,2,746,True,108.0,4,Sem mudanca,-69.0
+PCA_SPE,Original,Volume Flow RateRMS,Ablacao_efetiva,valve1/3.csv,False,0,,False,2,744,False,,0,Sem mudanca,
+PCA_SPE,Original,Volume Flow RateRMS,Ablacao_efetiva,valve1/5.csv,True,1,49.0,False,0,751,True,49.0,1,Sem mudanca,0.0
+PCA_SPE,Original,Volume Flow RateRMS,Ablacao_efetiva,valve2/3.csv,False,0,,False,2,600,False,,0,Sem mudanca,
+PCA_T2,Normal,Accelerometer1RMS,Ablacao_efetiva,other/13.csv,True,10,20.0,False,18,658,True,20.0,10,Sem mudanca,0.0
+PCA_T2,Normal,Accelerometer1RMS,Ablacao_efetiva,other/6.csv,True,69,26.0,False,21,745,True,14.0,310,Sem mudanca,12.0
+PCA_T2,Normal,Accelerometer1RMS,Ablacao_efetiva,other/9.csv,True,112,27.0,False,13,743,True,21.0,333,Sem mudanca,6.0
+PCA_T2,Normal,Accelerometer1RMS,Ablacao_efetiva,valve1/15.csv,True,5,0.0,False,5,746,True,0.0,5,Sem mudanca,0.0
+PCA_T2,Normal,Accelerometer1RMS,Ablacao_efetiva,valve1/3.csv,True,1,232.0,False,6,744,False,,0,Ganho,
+PCA_T2,Normal,Accelerometer1RMS,Ablacao_efetiva,valve1/5.csv,True,3,149.0,False,6,751,True,149.0,3,Sem mudanca,0.0
+PCA_T2,Normal,Accelerometer1RMS,Ablacao_efetiva,valve2/3.csv,True,5,23.0,False,1,600,True,23.0,5,Sem mudanca,0.0
+PCA_T2,Normal,Accelerometer2RMS,Ablacao_efetiva,other/13.csv,True,10,20.0,False,19,658,True,20.0,10,Sem mudanca,0.0
+PCA_T2,Normal,Accelerometer2RMS,Ablacao_efetiva,other/6.csv,True,139,26.0,False,20,745,True,14.0,310,Sem mudanca,12.0
+PCA_T2,Normal,Accelerometer2RMS,Ablacao_efetiva,other/9.csv,True,179,21.0,False,13,743,True,21.0,333,Sem mudanca,0.0
+PCA_T2,Normal,Accelerometer2RMS,Ablacao_efetiva,valve1/15.csv,True,5,0.0,False,5,746,True,0.0,5,Sem mudanca,0.0
+PCA_T2,Normal,Accelerometer2RMS,Ablacao_efetiva,valve1/3.csv,False,0,,False,6,744,False,,0,Sem mudanca,
+PCA_T2,Normal,Accelerometer2RMS,Ablacao_efetiva,valve1/5.csv,True,3,149.0,False,6,751,True,149.0,3,Sem mudanca,0.0
+PCA_T2,Normal,Accelerometer2RMS,Ablacao_efetiva,valve2/3.csv,True,5,23.0,False,1,600,True,23.0,5,Sem mudanca,0.0
+PCA_T2,Normal,Current,Ablacao_efetiva,other/13.csv,True,10,20.0,False,20,658,True,20.0,10,Sem mudanca,0.0
+PCA_T2,Normal,Current,Ablacao_efetiva,other/6.csv,True,320,8.0,False,20,745,True,14.0,310,Sem mudanca,-6.0
+PCA_T2,Normal,Current,Ablacao_efetiva,other/9.csv,True,338,21.0,False,16,743,True,21.0,333,Sem mudanca,0.0
+PCA_T2,Normal,Current,Ablacao_efetiva,valve1/15.csv,True,4,0.0,False,5,746,True,0.0,5,Sem mudanca,0.0
+PCA_T2,Normal,Current,Ablacao_efetiva,valve1/3.csv,True,1,232.0,False,8,744,False,,0,Ganho,
+PCA_T2,Normal,Current,Ablacao_efetiva,valve1/5.csv,True,3,149.0,False,6,751,True,149.0,3,Sem mudanca,0.0
+PCA_T2,Normal,Current,Ablacao_efetiva,valve2/3.csv,True,5,23.0,False,1,600,True,23.0,5,Sem mudanca,0.0
+PCA_T2,Normal,Pressure,Ablacao_efetiva,other/13.csv,True,1,348.0,False,4,658,True,20.0,10,Sem mudanca,328.0
+PCA_T2,Normal,Pressure,Ablacao_efetiva,other/6.csv,True,315,6.0,False,0,745,True,14.0,310,Sem mudanca,-8.0
+PCA_T2,Normal,Pressure,Ablacao_efetiva,other/9.csv,True,340,9.0,False,8,743,True,21.0,333,Sem mudanca,-12.0
+PCA_T2,Normal,Pressure,Ablacao_efetiva,valve1/15.csv,False,0,,False,0,746,True,0.0,5,Perda,
+PCA_T2,Normal,Pressure,Ablacao_efetiva,valve1/3.csv,False,0,,False,0,744,False,,0,Sem mudanca,
+PCA_T2,Normal,Pressure,Ablacao_efetiva,valve1/5.csv,False,0,,False,0,751,True,149.0,3,Perda,
+PCA_T2,Normal,Pressure,Ablacao_efetiva,valve2/3.csv,False,0,,False,0,600,True,23.0,5,Perda,
+PCA_T2,Normal,Temperature,Ablacao_efetiva,other/13.csv,True,16,20.0,False,34,658,True,20.0,10,Sem mudanca,0.0
+PCA_T2,Normal,Temperature,Ablacao_efetiva,other/6.csv,True,323,6.0,False,29,745,True,14.0,310,Sem mudanca,-8.0
+PCA_T2,Normal,Temperature,Ablacao_efetiva,other/9.csv,True,351,6.0,False,26,743,True,21.0,333,Sem mudanca,-15.0
+PCA_T2,Normal,Temperature,Ablacao_efetiva,valve1/15.csv,True,4,0.0,False,6,746,True,0.0,5,Sem mudanca,0.0
+PCA_T2,Normal,Temperature,Ablacao_efetiva,valve1/3.csv,True,1,232.0,False,9,744,False,,0,Ganho,
+PCA_T2,Normal,Temperature,Ablacao_efetiva,valve1/5.csv,True,4,149.0,False,6,751,True,149.0,3,Sem mudanca,0.0
+PCA_T2,Normal,Temperature,Ablacao_efetiva,valve2/3.csv,True,5,23.0,False,1,600,True,23.0,5,Sem mudanca,0.0
+PCA_T2,Normal,Thermocouple,Ablacao_efetiva,other/13.csv,True,23,20.0,False,40,658,True,20.0,10,Sem mudanca,0.0
+PCA_T2,Normal,Thermocouple,Ablacao_efetiva,other/6.csv,True,346,6.0,False,24,745,True,14.0,310,Sem mudanca,-8.0
+PCA_T2,Normal,Thermocouple,Ablacao_efetiva,other/9.csv,True,375,6.0,False,24,743,True,21.0,333,Sem mudanca,-15.0
+PCA_T2,Normal,Thermocouple,Ablacao_efetiva,valve1/15.csv,True,6,0.0,False,6,746,True,0.0,5,Sem mudanca,0.0
+PCA_T2,Normal,Thermocouple,Ablacao_efetiva,valve1/3.csv,True,1,232.0,False,7,744,False,,0,Ganho,
+PCA_T2,Normal,Thermocouple,Ablacao_efetiva,valve1/5.csv,True,3,149.0,False,6,751,True,149.0,3,Sem mudanca,0.0
+PCA_T2,Normal,Thermocouple,Ablacao_efetiva,valve2/3.csv,True,5,23.0,False,2,600,True,23.0,5,Sem mudanca,0.0
+PCA_T2,Normal,Voltage,Ablacao_efetiva,other/13.csv,True,7,129.0,False,16,658,True,20.0,10,Sem mudanca,109.0
+PCA_T2,Normal,Voltage,Ablacao_efetiva,other/6.csv,True,315,26.0,False,16,745,True,14.0,310,Sem mudanca,12.0
+PCA_T2,Normal,Voltage,Ablacao_efetiva,other/9.csv,True,338,34.0,False,10,743,True,21.0,333,Sem mudanca,13.0
+PCA_T2,Normal,Voltage,Ablacao_efetiva,valve1/15.csv,False,0,,False,2,746,True,0.0,5,Perda,
+PCA_T2,Normal,Voltage,Ablacao_efetiva,valve1/3.csv,False,0,,False,1,744,False,,0,Sem mudanca,
+PCA_T2,Normal,Voltage,Ablacao_efetiva,valve1/5.csv,True,1,309.0,False,1,751,True,149.0,3,Sem mudanca,160.0
+PCA_T2,Normal,Voltage,Ablacao_efetiva,valve2/3.csv,True,1,29.0,False,0,600,True,23.0,5,Sem mudanca,6.0
+PCA_T2,Normal,Volume Flow RateRMS,Ablacao_efetiva,other/13.csv,True,10,20.0,False,22,658,True,20.0,10,Sem mudanca,0.0
+PCA_T2,Normal,Volume Flow RateRMS,Ablacao_efetiva,other/6.csv,True,321,6.0,False,18,745,True,14.0,310,Sem mudanca,-8.0
+PCA_T2,Normal,Volume Flow RateRMS,Ablacao_efetiva,other/9.csv,True,343,21.0,False,11,743,True,21.0,333,Sem mudanca,0.0
+PCA_T2,Normal,Volume Flow RateRMS,Ablacao_efetiva,valve1/15.csv,True,4,0.0,False,5,746,True,0.0,5,Sem mudanca,0.0
+PCA_T2,Normal,Volume Flow RateRMS,Ablacao_efetiva,valve1/3.csv,False,0,,False,6,744,False,,0,Sem mudanca,
+PCA_T2,Normal,Volume Flow RateRMS,Ablacao_efetiva,valve1/5.csv,True,3,149.0,False,6,751,True,149.0,3,Sem mudanca,0.0
+PCA_T2,Normal,Volume Flow RateRMS,Ablacao_efetiva,valve2/3.csv,True,4,29.0,False,1,600,True,23.0,5,Sem mudanca,6.0
+PCA_T2,Original,Accelerometer1RMS,Ablacao_efetiva,other/13.csv,True,1,20.0,False,6,658,True,20.0,1,Sem mudanca,0.0
+PCA_T2,Original,Accelerometer1RMS,Ablacao_efetiva,other/6.csv,True,303,26.0,False,16,745,True,26.0,310,Sem mudanca,0.0
+PCA_T2,Original,Accelerometer1RMS,Ablacao_efetiva,other/9.csv,True,325,27.0,False,5,743,True,27.0,333,Sem mudanca,0.0
+PCA_T2,Original,Accelerometer1RMS,Ablacao_efetiva,valve1/15.csv,False,0,,False,2,746,False,,0,Sem mudanca,
+PCA_T2,Original,Accelerometer1RMS,Ablacao_efetiva,valve1/3.csv,False,0,,False,1,744,False,,0,Sem mudanca,
+PCA_T2,Original,Accelerometer1RMS,Ablacao_efetiva,valve1/5.csv,True,1,309.0,False,2,751,True,309.0,1,Sem mudanca,0.0
+PCA_T2,Original,Accelerometer1RMS,Ablacao_efetiva,valve2/3.csv,True,1,29.0,False,0,600,True,29.0,1,Sem mudanca,0.0
+PCA_T2,Original,Accelerometer2RMS,Ablacao_efetiva,other/13.csv,True,1,20.0,False,6,658,True,20.0,1,Sem mudanca,0.0
+PCA_T2,Original,Accelerometer2RMS,Ablacao_efetiva,other/6.csv,True,314,14.0,False,16,745,True,26.0,310,Sem mudanca,-12.0
+PCA_T2,Original,Accelerometer2RMS,Ablacao_efetiva,other/9.csv,True,329,27.0,False,4,743,True,27.0,333,Sem mudanca,0.0
+PCA_T2,Original,Accelerometer2RMS,Ablacao_efetiva,valve1/15.csv,False,0,,False,2,746,False,,0,Sem mudanca,
+PCA_T2,Original,Accelerometer2RMS,Ablacao_efetiva,valve1/3.csv,False,0,,False,1,744,False,,0,Sem mudanca,
+PCA_T2,Original,Accelerometer2RMS,Ablacao_efetiva,valve1/5.csv,True,1,309.0,False,2,751,True,309.0,1,Sem mudanca,0.0
+PCA_T2,Original,Accelerometer2RMS,Ablacao_efetiva,valve2/3.csv,True,1,29.0,False,0,600,True,29.0,1,Sem mudanca,0.0
+PCA_T2,Original,Current,Ablacao_efetiva,other/13.csv,True,1,20.0,False,4,658,True,20.0,1,Sem mudanca,0.0
+PCA_T2,Original,Current,Ablacao_efetiva,other/6.csv,True,311,26.0,False,9,745,True,26.0,310,Sem mudanca,0.0
+PCA_T2,Original,Current,Ablacao_efetiva,other/9.csv,True,334,34.0,False,2,743,True,27.0,333,Sem mudanca,7.0
+PCA_T2,Original,Current,Ablacao_efetiva,valve1/15.csv,True,1,176.0,False,2,746,False,,0,Ganho,
+PCA_T2,Original,Current,Ablacao_efetiva,valve1/3.csv,False,0,,False,1,744,False,,0,Sem mudanca,
+PCA_T2,Original,Current,Ablacao_efetiva,valve1/5.csv,True,1,309.0,False,2,751,True,309.0,1,Sem mudanca,0.0
+PCA_T2,Original,Current,Ablacao_efetiva,valve2/3.csv,True,1,29.0,False,0,600,True,29.0,1,Sem mudanca,0.0
+PCA_T2,Original,Pressure,Ablacao_efetiva,other/13.csv,False,0,,False,1,658,True,20.0,1,Perda,
+PCA_T2,Original,Pressure,Ablacao_efetiva,other/6.csv,True,314,14.0,False,5,745,True,26.0,310,Sem mudanca,-12.0
+PCA_T2,Original,Pressure,Ablacao_efetiva,other/9.csv,True,334,27.0,False,0,743,True,27.0,333,Sem mudanca,0.0
+PCA_T2,Original,Pressure,Ablacao_efetiva,valve1/15.csv,False,0,,False,0,746,False,,0,Sem mudanca,
+PCA_T2,Original,Pressure,Ablacao_efetiva,valve1/3.csv,False,0,,False,0,744,False,,0,Sem mudanca,
+PCA_T2,Original,Pressure,Ablacao_efetiva,valve1/5.csv,False,0,,False,0,751,True,309.0,1,Perda,
+PCA_T2,Original,Pressure,Ablacao_efetiva,valve2/3.csv,False,0,,False,0,600,True,29.0,1,Perda,
+PCA_T2,Original,Temperature,Ablacao_efetiva,other/13.csv,True,7,18.0,False,24,658,True,20.0,1,Sem mudanca,-2.0
+PCA_T2,Original,Temperature,Ablacao_efetiva,other/6.csv,True,311,14.0,False,20,745,True,26.0,310,Sem mudanca,-12.0
+PCA_T2,Original,Temperature,Ablacao_efetiva,other/9.csv,True,331,27.0,False,8,743,True,27.0,333,Sem mudanca,0.0
+PCA_T2,Original,Temperature,Ablacao_efetiva,valve1/15.csv,False,0,,False,2,746,False,,0,Sem mudanca,
+PCA_T2,Original,Temperature,Ablacao_efetiva,valve1/3.csv,False,0,,False,3,744,False,,0,Sem mudanca,
+PCA_T2,Original,Temperature,Ablacao_efetiva,valve1/5.csv,True,2,237.0,False,4,751,True,309.0,1,Sem mudanca,-72.0
+PCA_T2,Original,Temperature,Ablacao_efetiva,valve2/3.csv,True,1,29.0,False,0,600,True,29.0,1,Sem mudanca,0.0
+PCA_T2,Original,Thermocouple,Ablacao_efetiva,other/13.csv,True,9,20.0,False,17,658,True,20.0,1,Sem mudanca,0.0
+PCA_T2,Original,Thermocouple,Ablacao_efetiva,other/6.csv,True,322,14.0,False,27,745,True,26.0,310,Sem mudanca,-12.0
+PCA_T2,Original,Thermocouple,Ablacao_efetiva,other/9.csv,True,344,21.0,False,17,743,True,27.0,333,Sem mudanca,-6.0
+PCA_T2,Original,Thermocouple,Ablacao_efetiva,valve1/15.csv,True,5,0.0,False,6,746,False,,0,Ganho,
+PCA_T2,Original,Thermocouple,Ablacao_efetiva,valve1/3.csv,True,1,232.0,False,8,744,False,,0,Ganho,
+PCA_T2,Original,Thermocouple,Ablacao_efetiva,valve1/5.csv,True,4,149.0,False,6,751,True,309.0,1,Sem mudanca,-160.0
+PCA_T2,Original,Thermocouple,Ablacao_efetiva,valve2/3.csv,True,5,23.0,False,1,600,True,29.0,1,Sem mudanca,-6.0
+PCA_T2,Original,Voltage,Ablacao_efetiva,other/13.csv,True,1,175.0,False,5,658,True,20.0,1,Sem mudanca,155.0
+PCA_T2,Original,Voltage,Ablacao_efetiva,other/6.csv,True,310,26.0,False,12,745,True,26.0,310,Sem mudanca,0.0
+PCA_T2,Original,Voltage,Ablacao_efetiva,other/9.csv,True,333,58.0,False,1,743,True,27.0,333,Sem mudanca,31.0
+PCA_T2,Original,Voltage,Ablacao_efetiva,valve1/15.csv,False,0,,False,2,746,False,,0,Sem mudanca,
+PCA_T2,Original,Voltage,Ablacao_efetiva,valve1/3.csv,False,0,,False,1,744,False,,0,Sem mudanca,
+PCA_T2,Original,Voltage,Ablacao_efetiva,valve1/5.csv,True,1,309.0,False,1,751,True,309.0,1,Sem mudanca,0.0
+PCA_T2,Original,Voltage,Ablacao_efetiva,valve2/3.csv,True,1,29.0,False,0,600,True,29.0,1,Sem mudanca,0.0
+PCA_T2,Original,Volume Flow RateRMS,Ablacao_efetiva,other/13.csv,True,1,20.0,False,7,658,True,20.0,1,Sem mudanca,0.0
+PCA_T2,Original,Volume Flow RateRMS,Ablacao_efetiva,other/6.csv,True,309,26.0,False,16,745,True,26.0,310,Sem mudanca,0.0
+PCA_T2,Original,Volume Flow RateRMS,Ablacao_efetiva,other/9.csv,True,330,27.0,False,2,743,True,27.0,333,Sem mudanca,0.0
+PCA_T2,Original,Volume Flow RateRMS,Ablacao_efetiva,valve1/15.csv,False,0,,False,2,746,False,,0,Sem mudanca,
+PCA_T2,Original,Volume Flow RateRMS,Ablacao_efetiva,valve1/3.csv,False,0,,False,1,744,False,,0,Sem mudanca,
+PCA_T2,Original,Volume Flow RateRMS,Ablacao_efetiva,valve1/5.csv,True,1,309.0,False,2,751,True,309.0,1,Sem mudanca,0.0
+PCA_T2,Original,Volume Flow RateRMS,Ablacao_efetiva,valve2/3.csv,True,1,29.0,False,0,600,True,29.0,1,Sem mudanca,0.0
+LSTM_Autoencoder,Original,Pressure,Ablacao_efetiva,other/13.csv,True,90,0.0,True,25,658,True,0.0,108,Sem mudanca,0.0
+LSTM_Autoencoder,Original,Pressure,Ablacao_efetiva,other/6.csv,True,83,22.0,False,8,745,True,23.0,56,Sem mudanca,-1.0
+LSTM_Autoencoder,Original,Pressure,Ablacao_efetiva,other/9.csv,True,325,0.0,True,19,743,True,0.0,283,Sem mudanca,0.0
+LSTM_Autoencoder,Original,Pressure,Ablacao_efetiva,valve1/15.csv,False,0,,False,0,746,False,,0,Sem mudanca,
+LSTM_Autoencoder,Original,Pressure,Ablacao_efetiva,valve1/3.csv,True,12,315.0,False,0,744,False,,0,Ganho,
+LSTM_Autoencoder,Original,Pressure,Ablacao_efetiva,valve1/5.csv,False,0,,False,0,751,False,,0,Sem mudanca,
+LSTM_Autoencoder,Original,Pressure,Ablacao_efetiva,valve2/3.csv,False,0,,False,0,600,False,,0,Sem mudanca,
+LSTM_Autoencoder,Normal,Pressure,Ablacao_efetiva,other/13.csv,True,109,0.0,True,23,658,True,0.0,112,Sem mudanca,0.0
+LSTM_Autoencoder,Normal,Pressure,Ablacao_efetiva,other/6.csv,True,384,19.0,False,8,745,True,21.0,382,Sem mudanca,-2.0
+LSTM_Autoencoder,Normal,Pressure,Ablacao_efetiva,other/9.csv,True,401,0.0,True,20,743,True,0.0,401,Sem mudanca,0.0
+LSTM_Autoencoder,Normal,Pressure,Ablacao_efetiva,valve1/15.csv,False,0,,False,0,746,False,,0,Sem mudanca,
+LSTM_Autoencoder,Normal,Pressure,Ablacao_efetiva,valve1/3.csv,True,13,315.0,False,0,744,False,,0,Ganho,
+LSTM_Autoencoder,Normal,Pressure,Ablacao_efetiva,valve1/5.csv,False,0,,False,1,751,False,,0,Sem mudanca,
+LSTM_Autoencoder,Normal,Pressure,Ablacao_efetiva,valve2/3.csv,False,0,,False,0,600,False,,0,Sem mudanca,
+LSTM_Autoencoder,Original,Voltage,Ablacao_efetiva,other/13.csv,True,87,5.0,False,12,658,True,0.0,108,Sem mudanca,5.0
+LSTM_Autoencoder,Original,Voltage,Ablacao_efetiva,other/6.csv,True,135,14.0,False,5,745,True,23.0,56,Sem mudanca,-9.0
+LSTM_Autoencoder,Original,Voltage,Ablacao_efetiva,other/9.csv,True,191,14.0,False,5,743,True,0.0,283,Sem mudanca,14.0
+LSTM_Autoencoder,Original,Voltage,Ablacao_efetiva,valve1/15.csv,False,0,,False,0,746,False,,0,Sem mudanca,
+LSTM_Autoencoder,Original,Voltage,Ablacao_efetiva,valve1/3.csv,False,0,,False,0,744,False,,0,Sem mudanca,
+LSTM_Autoencoder,Original,Voltage,Ablacao_efetiva,valve1/5.csv,False,0,,False,0,751,False,,0,Sem mudanca,
+LSTM_Autoencoder,Original,Voltage,Ablacao_efetiva,valve2/3.csv,False,0,,False,0,600,False,,0,Sem mudanca,
+LSTM_Autoencoder,Normal,Voltage,Ablacao_efetiva,other/13.csv,True,100,5.0,False,18,658,True,0.0,112,Sem mudanca,5.0
+LSTM_Autoencoder,Normal,Voltage,Ablacao_efetiva,other/6.csv,True,388,14.0,False,5,745,True,21.0,382,Sem mudanca,-7.0
+LSTM_Autoencoder,Normal,Voltage,Ablacao_efetiva,other/9.csv,True,388,14.0,False,4,743,True,0.0,401,Sem mudanca,14.0
+LSTM_Autoencoder,Normal,Voltage,Ablacao_efetiva,valve1/15.csv,False,0,,False,0,746,False,,0,Sem mudanca,
+LSTM_Autoencoder,Normal,Voltage,Ablacao_efetiva,valve1/3.csv,False,0,,False,5,744,False,,0,Sem mudanca,
+LSTM_Autoencoder,Normal,Voltage,Ablacao_efetiva,valve1/5.csv,False,0,,False,2,751,False,,0,Sem mudanca,
+LSTM_Autoencoder,Normal,Voltage,Ablacao_efetiva,valve2/3.csv,False,0,,False,0,600,False,,0,Sem mudanca,
+LSTM_Autoencoder,Original,Accelerometer1RMS,Ablacao_efetiva,other/13.csv,True,111,0.0,True,25,658,True,0.0,108,Sem mudanca,0.0
+LSTM_Autoencoder,Original,Accelerometer1RMS,Ablacao_efetiva,other/6.csv,True,50,26.0,False,11,745,True,23.0,56,Sem mudanca,3.0
+LSTM_Autoencoder,Original,Accelerometer1RMS,Ablacao_efetiva,other/9.csv,True,267,0.0,True,11,743,True,0.0,283,Sem mudanca,0.0
+LSTM_Autoencoder,Original,Accelerometer1RMS,Ablacao_efetiva,valve1/15.csv,False,0,,False,1,746,False,,0,Sem mudanca,
+LSTM_Autoencoder,Original,Accelerometer1RMS,Ablacao_efetiva,valve1/3.csv,False,0,,False,0,744,False,,0,Sem mudanca,
+LSTM_Autoencoder,Original,Accelerometer1RMS,Ablacao_efetiva,valve1/5.csv,False,0,,False,0,751,False,,0,Sem mudanca,
+LSTM_Autoencoder,Original,Accelerometer1RMS,Ablacao_efetiva,valve2/3.csv,False,0,,False,0,600,False,,0,Sem mudanca,
+LSTM_Autoencoder,Normal,Accelerometer1RMS,Ablacao_efetiva,other/13.csv,True,109,0.0,True,25,658,True,0.0,112,Sem mudanca,0.0
+LSTM_Autoencoder,Normal,Accelerometer1RMS,Ablacao_efetiva,other/6.csv,True,377,26.0,False,9,745,True,21.0,382,Sem mudanca,5.0
+LSTM_Autoencoder,Normal,Accelerometer1RMS,Ablacao_efetiva,other/9.csv,True,401,0.0,True,7,743,True,0.0,401,Sem mudanca,0.0
+LSTM_Autoencoder,Normal,Accelerometer1RMS,Ablacao_efetiva,valve1/15.csv,False,0,,False,10,746,False,,0,Sem mudanca,
+LSTM_Autoencoder,Normal,Accelerometer1RMS,Ablacao_efetiva,valve1/3.csv,False,0,,False,0,744,False,,0,Sem mudanca,
+LSTM_Autoencoder,Normal,Accelerometer1RMS,Ablacao_efetiva,valve1/5.csv,False,0,,False,0,751,False,,0,Sem mudanca,
+LSTM_Autoencoder,Normal,Accelerometer1RMS,Ablacao_efetiva,valve2/3.csv,False,0,,False,0,600,False,,0,Sem mudanca,
+LSTM_Autoencoder,Original,Accelerometer2RMS,Ablacao_efetiva,other/13.csv,True,111,0.0,True,19,658,True,0.0,108,Sem mudanca,0.0
+LSTM_Autoencoder,Original,Accelerometer2RMS,Ablacao_efetiva,other/6.csv,True,46,23.0,False,10,745,True,23.0,56,Sem mudanca,0.0
+LSTM_Autoencoder,Original,Accelerometer2RMS,Ablacao_efetiva,other/9.csv,True,253,0.0,True,8,743,True,0.0,283,Sem mudanca,0.0
+LSTM_Autoencoder,Original,Accelerometer2RMS,Ablacao_efetiva,valve1/15.csv,False,0,,False,0,746,False,,0,Sem mudanca,
+LSTM_Autoencoder,Original,Accelerometer2RMS,Ablacao_efetiva,valve1/3.csv,False,0,,False,0,744,False,,0,Sem mudanca,
+LSTM_Autoencoder,Original,Accelerometer2RMS,Ablacao_efetiva,valve1/5.csv,False,0,,False,0,751,False,,0,Sem mudanca,
+LSTM_Autoencoder,Original,Accelerometer2RMS,Ablacao_efetiva,valve2/3.csv,False,0,,False,0,600,False,,0,Sem mudanca,
+LSTM_Autoencoder,Normal,Accelerometer2RMS,Ablacao_efetiva,other/13.csv,True,116,0.0,True,27,658,True,0.0,112,Sem mudanca,0.0
+LSTM_Autoencoder,Normal,Accelerometer2RMS,Ablacao_efetiva,other/6.csv,True,378,23.0,False,16,745,True,21.0,382,Sem mudanca,2.0
+LSTM_Autoencoder,Normal,Accelerometer2RMS,Ablacao_efetiva,other/9.csv,True,401,0.0,True,7,743,True,0.0,401,Sem mudanca,0.0
+LSTM_Autoencoder,Normal,Accelerometer2RMS,Ablacao_efetiva,valve1/15.csv,False,0,,False,8,746,False,,0,Sem mudanca,
+LSTM_Autoencoder,Normal,Accelerometer2RMS,Ablacao_efetiva,valve1/3.csv,False,0,,False,0,744,False,,0,Sem mudanca,
+LSTM_Autoencoder,Normal,Accelerometer2RMS,Ablacao_efetiva,valve1/5.csv,False,0,,False,0,751,False,,0,Sem mudanca,
+LSTM_Autoencoder,Normal,Accelerometer2RMS,Ablacao_efetiva,valve2/3.csv,False,0,,False,0,600,False,,0,Sem mudanca,
+LSTM_Autoencoder,Original,Current,Ablacao_efetiva,other/13.csv,True,105,4.0,False,11,658,True,0.0,108,Sem mudanca,4.0
+LSTM_Autoencoder,Original,Current,Ablacao_efetiva,other/6.csv,True,55,26.0,False,7,745,True,23.0,56,Sem mudanca,3.0
+LSTM_Autoencoder,Original,Current,Ablacao_efetiva,other/9.csv,True,299,3.0,False,3,743,True,0.0,283,Sem mudanca,3.0
+LSTM_Autoencoder,Original,Current,Ablacao_efetiva,valve1/15.csv,False,0,,False,16,746,False,,0,Sem mudanca,
+LSTM_Autoencoder,Original,Current,Ablacao_efetiva,valve1/3.csv,False,0,,False,1,744,False,,0,Sem mudanca,
+LSTM_Autoencoder,Original,Current,Ablacao_efetiva,valve1/5.csv,True,1,344.0,False,0,751,False,,0,Ganho,
+LSTM_Autoencoder,Original,Current,Ablacao_efetiva,valve2/3.csv,False,0,,False,0,600,False,,0,Sem mudanca,
+LSTM_Autoencoder,Normal,Current,Ablacao_efetiva,other/13.csv,True,102,18.0,False,21,658,True,0.0,112,Sem mudanca,18.0
+LSTM_Autoencoder,Normal,Current,Ablacao_efetiva,other/6.csv,True,379,22.0,False,8,745,True,21.0,382,Sem mudanca,1.0
+LSTM_Autoencoder,Normal,Current,Ablacao_efetiva,other/9.csv,True,390,12.0,False,1,743,True,0.0,401,Sem mudanca,12.0
+LSTM_Autoencoder,Normal,Current,Ablacao_efetiva,valve1/15.csv,False,0,,False,9,746,False,,0,Sem mudanca,
+LSTM_Autoencoder,Normal,Current,Ablacao_efetiva,valve1/3.csv,False,0,,False,0,744,False,,0,Sem mudanca,
+LSTM_Autoencoder,Normal,Current,Ablacao_efetiva,valve1/5.csv,False,0,,False,0,751,False,,0,Sem mudanca,
+LSTM_Autoencoder,Normal,Current,Ablacao_efetiva,valve2/3.csv,False,0,,False,0,600,False,,0,Sem mudanca,
+LSTM_Autoencoder,Original,Temperature,Ablacao_efetiva,other/13.csv,True,96,0.0,True,17,658,True,0.0,108,Sem mudanca,0.0
+LSTM_Autoencoder,Original,Temperature,Ablacao_efetiva,other/6.csv,True,54,21.0,False,15,745,True,23.0,56,Sem mudanca,-2.0
+LSTM_Autoencoder,Original,Temperature,Ablacao_efetiva,other/9.csv,True,263,0.0,True,8,743,True,0.0,283,Sem mudanca,0.0
+LSTM_Autoencoder,Original,Temperature,Ablacao_efetiva,valve1/15.csv,False,0,,False,0,746,False,,0,Sem mudanca,
+LSTM_Autoencoder,Original,Temperature,Ablacao_efetiva,valve1/3.csv,False,0,,False,0,744,False,,0,Sem mudanca,
+LSTM_Autoencoder,Original,Temperature,Ablacao_efetiva,valve1/5.csv,False,0,,False,0,751,False,,0,Sem mudanca,
+LSTM_Autoencoder,Original,Temperature,Ablacao_efetiva,valve2/3.csv,False,0,,False,0,600,False,,0,Sem mudanca,
+LSTM_Autoencoder,Normal,Temperature,Ablacao_efetiva,other/13.csv,True,114,0.0,True,19,658,True,0.0,112,Sem mudanca,0.0
+LSTM_Autoencoder,Normal,Temperature,Ablacao_efetiva,other/6.csv,True,381,22.0,False,13,745,True,21.0,382,Sem mudanca,1.0
+LSTM_Autoencoder,Normal,Temperature,Ablacao_efetiva,other/9.csv,True,401,0.0,True,8,743,True,0.0,401,Sem mudanca,0.0
+LSTM_Autoencoder,Normal,Temperature,Ablacao_efetiva,valve1/15.csv,False,0,,False,9,746,False,,0,Sem mudanca,
+LSTM_Autoencoder,Normal,Temperature,Ablacao_efetiva,valve1/3.csv,False,0,,False,0,744,False,,0,Sem mudanca,
+LSTM_Autoencoder,Normal,Temperature,Ablacao_efetiva,valve1/5.csv,False,0,,False,0,751,False,,0,Sem mudanca,
+LSTM_Autoencoder,Normal,Temperature,Ablacao_efetiva,valve2/3.csv,False,0,,False,0,600,False,,0,Sem mudanca,
+LSTM_Autoencoder,Original,Thermocouple,Ablacao_efetiva,other/13.csv,True,121,0.0,True,18,658,True,0.0,108,Sem mudanca,0.0
+LSTM_Autoencoder,Original,Thermocouple,Ablacao_efetiva,other/6.csv,True,57,21.0,False,14,745,True,23.0,56,Sem mudanca,-2.0
+LSTM_Autoencoder,Original,Thermocouple,Ablacao_efetiva,other/9.csv,True,325,0.0,True,6,743,True,0.0,283,Sem mudanca,0.0
+LSTM_Autoencoder,Original,Thermocouple,Ablacao_efetiva,valve1/15.csv,False,0,,False,6,746,False,,0,Sem mudanca,
+LSTM_Autoencoder,Original,Thermocouple,Ablacao_efetiva,valve1/3.csv,False,0,,False,0,744,False,,0,Sem mudanca,
+LSTM_Autoencoder,Original,Thermocouple,Ablacao_efetiva,valve1/5.csv,False,0,,False,0,751,False,,0,Sem mudanca,
+LSTM_Autoencoder,Original,Thermocouple,Ablacao_efetiva,valve2/3.csv,False,0,,False,0,600,False,,0,Sem mudanca,
+LSTM_Autoencoder,Normal,Thermocouple,Ablacao_efetiva,other/13.csv,True,109,0.0,True,20,658,True,0.0,112,Sem mudanca,0.0
+LSTM_Autoencoder,Normal,Thermocouple,Ablacao_efetiva,other/6.csv,True,382,21.0,False,12,745,True,21.0,382,Sem mudanca,0.0
+LSTM_Autoencoder,Normal,Thermocouple,Ablacao_efetiva,other/9.csv,True,401,0.0,True,7,743,True,0.0,401,Sem mudanca,0.0
+LSTM_Autoencoder,Normal,Thermocouple,Ablacao_efetiva,valve1/15.csv,False,0,,False,8,746,False,,0,Sem mudanca,
+LSTM_Autoencoder,Normal,Thermocouple,Ablacao_efetiva,valve1/3.csv,False,0,,False,0,744,False,,0,Sem mudanca,
+LSTM_Autoencoder,Normal,Thermocouple,Ablacao_efetiva,valve1/5.csv,False,0,,False,0,751,False,,0,Sem mudanca,
+LSTM_Autoencoder,Normal,Thermocouple,Ablacao_efetiva,valve2/3.csv,False,0,,False,0,600,False,,0,Sem mudanca,
+LSTM_Autoencoder,Original,Volume Flow RateRMS,Ablacao_efetiva,other/13.csv,True,83,0.0,True,20,658,True,0.0,108,Sem mudanca,0.0
+LSTM_Autoencoder,Original,Volume Flow RateRMS,Ablacao_efetiva,other/6.csv,True,59,23.0,False,6,745,True,23.0,56,Sem mudanca,0.0
+LSTM_Autoencoder,Original,Volume Flow RateRMS,Ablacao_efetiva,other/9.csv,True,301,1.0,False,10,743,True,0.0,283,Sem mudanca,1.0
+LSTM_Autoencoder,Original,Volume Flow RateRMS,Ablacao_efetiva,valve1/15.csv,False,0,,False,0,746,False,,0,Sem mudanca,
+LSTM_Autoencoder,Original,Volume Flow RateRMS,Ablacao_efetiva,valve1/3.csv,False,0,,False,0,744,False,,0,Sem mudanca,
+LSTM_Autoencoder,Original,Volume Flow RateRMS,Ablacao_efetiva,valve1/5.csv,False,0,,False,0,751,False,,0,Sem mudanca,
+LSTM_Autoencoder,Original,Volume Flow RateRMS,Ablacao_efetiva,valve2/3.csv,False,0,,False,0,600,False,,0,Sem mudanca,
+LSTM_Autoencoder,Normal,Volume Flow RateRMS,Ablacao_efetiva,other/13.csv,True,97,0.0,True,21,658,True,0.0,112,Sem mudanca,0.0
+LSTM_Autoencoder,Normal,Volume Flow RateRMS,Ablacao_efetiva,other/6.csv,True,383,20.0,False,13,745,True,21.0,382,Sem mudanca,-1.0
+LSTM_Autoencoder,Normal,Volume Flow RateRMS,Ablacao_efetiva,other/9.csv,True,401,0.0,True,5,743,True,0.0,401,Sem mudanca,0.0
+LSTM_Autoencoder,Normal,Volume Flow RateRMS,Ablacao_efetiva,valve1/15.csv,False,0,,False,1,746,False,,0,Sem mudanca,
+LSTM_Autoencoder,Normal,Volume Flow RateRMS,Ablacao_efetiva,valve1/3.csv,False,0,,False,0,744,False,,0,Sem mudanca,
+LSTM_Autoencoder,Normal,Volume Flow RateRMS,Ablacao_efetiva,valve1/5.csv,False,0,,False,0,751,False,,0,Sem mudanca,
+LSTM_Autoencoder,Normal,Volume Flow RateRMS,Ablacao_efetiva,valve2/3.csv,False,0,,False,0,600,False,,0,Sem mudanca,

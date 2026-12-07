@@ -1,0 +1,37 @@
+{
+  "etapa": "1.25",
+  "cenario": "B",
+  "particao": "validation",
+  "teste_utilizado": false,
+  "novo_treinamento": false,
+  "nova_inferencia": false,
+  "sinais_brutos_verificados": true,
+  "fonte_descricao_falhas": "https://github.com/waico/SKAB/blob/master/data/README.md",
+  "hashes": {
+    "previsoes_avaliadas_SKAB_1_20_E.csv": "ab2a2a4901085e1d67b047e1326e211d6052dbf0ad58b71127b7f387fe891f68",
+    "eventos_temporais_SKAB_1_20_E.csv": "2e4582cfdf34d13bb5499666d9006f822aecce9cb8fe7cd21ebbc93264c5ee30",
+    "eventos_temporais_SKAB_1_22_D3.csv": "c14d6da3471158fc26599777f4da984a3b8314eb9c1e259eb8f90d2b0e847433",
+    "shap_sensores_SKAB_1_23_A.csv": "587e7866bdd1f3854115b1937f5eef031cdc5c78e9157bb40da6c20983c02e6c",
+    "observacoes_explicadas_SKAB_1_23_A.csv": "73deacb08c36f0334e0b21be7f2e85167a2484a94ea96724c8b33ad8e5399e03",
+    "importancia_familias_SKAB_1_23_A.csv": "24a8ab1cc5704ed9187656340d19625a2c3cf167104aab71f442744e33f41013",
+    "contribuicoes_SKAB_1_24.csv": "395dc4ced91090f0ec1df6d25a99b7636e43560ae8a3852ba1aabb518c3e4d62",
+    "politica_avaliacao_SKAB_1_20_E.json": "15edfb0b6940e666352ccfc245784479e6cb99751086f7f5f23a382d560b6496",
+    "politica_comparacao_SKAB_1_22_D3.json": "42c3d0c49f36104a13083ba9cfe4f23f7376025baf47a41409995155b50e6414",
+    "politica_SHAP_SKAB_1_23_A.json": "1f4ee7d84d2ad4b481304c648fa3d8f73eac0ecf3cfd2ac8777df81eb43f1031",
+    "politica_SKAB_1_24.json": "6424d07a56996c4166cb3bd8744653be53c98a68ea2a1352e83e250fac869e48",
+    "raw/other/13.csv": "b3f1da02064d11234836a9fa1a2536bb0d3b6c6998ab60b0b71869b98e94d860",
+    "raw/other/6.csv": "eb8f05622a62c855040ea358b87be35fb1a4a3720ba0610569bab384db4b6e04",
+    "raw/other/9.csv": "11c4514b0bc706acff637fea6707ad9258ac878fe9dff3d0b11d2b618d94d8ea",
+    "raw/valve1/15.csv": "75cc86ab25d7091eee024739fa06d048753480d5d7d1507077231cab4f1b7a7e",
+    "raw/valve1/3.csv": "cb6afea108eddfd8447307e405f86bbb764b8d8e9130d7849a46e1303e19b8b2",
+    "raw/valve1/5.csv": "78974991ec87b7f9b9b6b2944f4b525468a9beb36c59b06cd7650d9a15eca14a",
+    "raw/valve2/3.csv": "86927555d5c523e587d41500bd5dee4e2468289ec1b988ac17755aeae697d7f8"
+  },
+  "limitacoes": [
+    "CP1 e rotulo, nao instante fisico independente",
+    "Antecedencia candidata permanece FP sob rotulo oficial",
+    "SHAP e decomposicao MSE medem aspectos distintos; nao comparar magnitudes diretamente",
+    "Ablacao altera treinamento e limiar; nao causalidade",
+    "Comparacao bruta local antes/depois CP1 descritiva, sem prova causal; janelas temporais podem conter lacunas"
+  ]
+}

@@ -1,0 +1,513 @@
+Conjunto,Metodo,Sensor_1,Sensor_2,Correlacao
+Treino_normal,pearson,Accelerometer1RMS,Accelerometer1RMS,1.0
+Treino_normal,pearson,Accelerometer1RMS,Accelerometer2RMS,0.9943828706077644
+Treino_normal,pearson,Accelerometer1RMS,Current,0.8577713393087565
+Treino_normal,pearson,Accelerometer1RMS,Pressure,0.08164828215622513
+Treino_normal,pearson,Accelerometer1RMS,Temperature,0.7932501796844087
+Treino_normal,pearson,Accelerometer1RMS,Thermocouple,0.8249877708654703
+Treino_normal,pearson,Accelerometer1RMS,Voltage,-0.10137072749695178
+Treino_normal,pearson,Accelerometer1RMS,Volume Flow RateRMS,0.9836774034031912
+Treino_normal,pearson,Accelerometer2RMS,Accelerometer1RMS,0.9943828706077644
+Treino_normal,pearson,Accelerometer2RMS,Accelerometer2RMS,1.0
+Treino_normal,pearson,Accelerometer2RMS,Current,0.8638033617077465
+Treino_normal,pearson,Accelerometer2RMS,Pressure,0.07464182909674591
+Treino_normal,pearson,Accelerometer2RMS,Temperature,0.8437043035801249
+Treino_normal,pearson,Accelerometer2RMS,Thermocouple,0.7715166942022447
+Treino_normal,pearson,Accelerometer2RMS,Voltage,-0.10041963491259764
+Treino_normal,pearson,Accelerometer2RMS,Volume Flow RateRMS,0.9953221111163914
+Treino_normal,pearson,Current,Accelerometer1RMS,0.8577713393087565
+Treino_normal,pearson,Current,Accelerometer2RMS,0.8638033617077465
+Treino_normal,pearson,Current,Current,1.0
+Treino_normal,pearson,Current,Pressure,0.06223188835669312
+Treino_normal,pearson,Current,Temperature,0.741478485248071
+Treino_normal,pearson,Current,Thermocouple,0.6670780479536214
+Treino_normal,pearson,Current,Voltage,0.0980810873164085
+Treino_normal,pearson,Current,Volume Flow RateRMS,0.8646075189742812
+Treino_normal,pearson,Pressure,Accelerometer1RMS,0.08164828215622513
+Treino_normal,pearson,Pressure,Accelerometer2RMS,0.07464182909674591
+Treino_normal,pearson,Pressure,Current,0.06223188835669312
+Treino_normal,pearson,Pressure,Pressure,1.0
+Treino_normal,pearson,Pressure,Temperature,0.04066578352801822
+Treino_normal,pearson,Pressure,Thermocouple,0.1046837716908212
+Treino_normal,pearson,Pressure,Voltage,-0.0004966653301334062
+Treino_normal,pearson,Pressure,Volume Flow RateRMS,0.070656529975024
+Treino_normal,pearson,Temperature,Accelerometer1RMS,0.7932501796844087
+Treino_normal,pearson,Temperature,Accelerometer2RMS,0.8437043035801249
+Treino_normal,pearson,Temperature,Current,0.741478485248071
+Treino_normal,pearson,Temperature,Pressure,0.04066578352801822
+Treino_normal,pearson,Temperature,Temperature,1.0
+Treino_normal,pearson,Temperature,Thermocouple,0.42023052583381443
+Treino_normal,pearson,Temperature,Voltage,-0.07683943482576133
+Treino_normal,pearson,Temperature,Volume Flow RateRMS,0.8738404043519196
+Treino_normal,pearson,Thermocouple,Accelerometer1RMS,0.8249877708654703
+Treino_normal,pearson,Thermocouple,Accelerometer2RMS,0.7715166942022447
+Treino_normal,pearson,Thermocouple,Current,0.6670780479536214
+Treino_normal,pearson,Thermocouple,Pressure,0.1046837716908212
+Treino_normal,pearson,Thermocouple,Temperature,0.42023052583381443
+Treino_normal,pearson,Thermocouple,Thermocouple,1.0
+Treino_normal,pearson,Thermocouple,Voltage,-0.08437919100160331
+Treino_normal,pearson,Thermocouple,Volume Flow RateRMS,0.7400543673625021
+Treino_normal,pearson,Voltage,Accelerometer1RMS,-0.10137072749695178
+Treino_normal,pearson,Voltage,Accelerometer2RMS,-0.10041963491259764
+Treino_normal,pearson,Voltage,Current,0.0980810873164085
+Treino_normal,pearson,Voltage,Pressure,-0.0004966653301334062
+Treino_normal,pearson,Voltage,Temperature,-0.07683943482576133
+Treino_normal,pearson,Voltage,Thermocouple,-0.08437919100160331
+Treino_normal,pearson,Voltage,Voltage,1.0
+Treino_normal,pearson,Voltage,Volume Flow RateRMS,-0.09948371564957874
+Treino_normal,pearson,Volume Flow RateRMS,Accelerometer1RMS,0.9836774034031912
+Treino_normal,pearson,Volume Flow RateRMS,Accelerometer2RMS,0.9953221111163914
+Treino_normal,pearson,Volume Flow RateRMS,Current,0.8646075189742812
+Treino_normal,pearson,Volume Flow RateRMS,Pressure,0.070656529975024
+Treino_normal,pearson,Volume Flow RateRMS,Temperature,0.8738404043519196
+Treino_normal,pearson,Volume Flow RateRMS,Thermocouple,0.7400543673625021
+Treino_normal,pearson,Volume Flow RateRMS,Voltage,-0.09948371564957874
+Treino_normal,pearson,Volume Flow RateRMS,Volume Flow RateRMS,1.0
+Treino_normal,spearman,Accelerometer1RMS,Accelerometer1RMS,1.0
+Treino_normal,spearman,Accelerometer1RMS,Accelerometer2RMS,0.8395233961921388
+Treino_normal,spearman,Accelerometer1RMS,Current,0.6584726337881156
+Treino_normal,spearman,Accelerometer1RMS,Pressure,0.04742910601654323
+Treino_normal,spearman,Accelerometer1RMS,Temperature,0.5922218021936131
+Treino_normal,spearman,Accelerometer1RMS,Thermocouple,0.30588228835334647
+Treino_normal,spearman,Accelerometer1RMS,Voltage,-0.08991485100389827
+Treino_normal,spearman,Accelerometer1RMS,Volume Flow RateRMS,0.7603328845243652
+Treino_normal,spearman,Accelerometer2RMS,Accelerometer1RMS,0.8395233961921388
+Treino_normal,spearman,Accelerometer2RMS,Accelerometer2RMS,1.0
+Treino_normal,spearman,Accelerometer2RMS,Current,0.6673153207405926
+Treino_normal,spearman,Accelerometer2RMS,Pressure,0.04937484485751542
+Treino_normal,spearman,Accelerometer2RMS,Temperature,0.6505014803423209
+Treino_normal,spearman,Accelerometer2RMS,Thermocouple,0.4233202520296327
+Treino_normal,spearman,Accelerometer2RMS,Voltage,-0.09439776243688545
+Treino_normal,spearman,Accelerometer2RMS,Volume Flow RateRMS,0.7404723903127798
+Treino_normal,spearman,Current,Accelerometer1RMS,0.6584726337881156
+Treino_normal,spearman,Current,Accelerometer2RMS,0.6673153207405926
+Treino_normal,spearman,Current,Current,1.0
+Treino_normal,spearman,Current,Pressure,0.05046352617092591
+Treino_normal,spearman,Current,Temperature,0.6292370547682282
+Treino_normal,spearman,Current,Thermocouple,0.40369283146853613
+Treino_normal,spearman,Current,Voltage,0.1236779536306293
+Treino_normal,spearman,Current,Volume Flow RateRMS,0.6757591839522694
+Treino_normal,spearman,Pressure,Accelerometer1RMS,0.04742910601654323
+Treino_normal,spearman,Pressure,Accelerometer2RMS,0.04937484485751542
+Treino_normal,spearman,Pressure,Current,0.05046352617092591
+Treino_normal,spearman,Pressure,Pressure,1.0
+Treino_normal,spearman,Pressure,Temperature,0.0472978370855787
+Treino_normal,spearman,Pressure,Thermocouple,0.09635449404216812
+Treino_normal,spearman,Pressure,Voltage,-0.003083274961425352
+Treino_normal,spearman,Pressure,Volume Flow RateRMS,0.046106097191549386
+Treino_normal,spearman,Temperature,Accelerometer1RMS,0.5922218021936131
+Treino_normal,spearman,Temperature,Accelerometer2RMS,0.6505014803423209
+Treino_normal,spearman,Temperature,Current,0.6292370547682282
+Treino_normal,spearman,Temperature,Pressure,0.0472978370855787
+Treino_normal,spearman,Temperature,Temperature,1.0
+Treino_normal,spearman,Temperature,Thermocouple,0.3775017247000287
+Treino_normal,spearman,Temperature,Voltage,-0.07842396144885347
+Treino_normal,spearman,Temperature,Volume Flow RateRMS,0.7029339906451779
+Treino_normal,spearman,Thermocouple,Accelerometer1RMS,0.30588228835334647
+Treino_normal,spearman,Thermocouple,Accelerometer2RMS,0.4233202520296327
+Treino_normal,spearman,Thermocouple,Current,0.40369283146853613
+Treino_normal,spearman,Thermocouple,Pressure,0.09635449404216812
+Treino_normal,spearman,Thermocouple,Temperature,0.3775017247000287
+Treino_normal,spearman,Thermocouple,Thermocouple,1.0
+Treino_normal,spearman,Thermocouple,Voltage,-0.07678167592897486
+Treino_normal,spearman,Thermocouple,Volume Flow RateRMS,0.41211207708400194
+Treino_normal,spearman,Voltage,Accelerometer1RMS,-0.08991485100389827
+Treino_normal,spearman,Voltage,Accelerometer2RMS,-0.09439776243688545
+Treino_normal,spearman,Voltage,Current,0.1236779536306293
+Treino_normal,spearman,Voltage,Pressure,-0.003083274961425352
+Treino_normal,spearman,Voltage,Temperature,-0.07842396144885347
+Treino_normal,spearman,Voltage,Thermocouple,-0.07678167592897486
+Treino_normal,spearman,Voltage,Voltage,1.0
+Treino_normal,spearman,Voltage,Volume Flow RateRMS,-0.0891664842653009
+Treino_normal,spearman,Volume Flow RateRMS,Accelerometer1RMS,0.7603328845243652
+Treino_normal,spearman,Volume Flow RateRMS,Accelerometer2RMS,0.7404723903127798
+Treino_normal,spearman,Volume Flow RateRMS,Current,0.6757591839522694
+Treino_normal,spearman,Volume Flow RateRMS,Pressure,0.046106097191549386
+Treino_normal,spearman,Volume Flow RateRMS,Temperature,0.7029339906451779
+Treino_normal,spearman,Volume Flow RateRMS,Thermocouple,0.41211207708400194
+Treino_normal,spearman,Volume Flow RateRMS,Voltage,-0.0891664842653009
+Treino_normal,spearman,Volume Flow RateRMS,Volume Flow RateRMS,1.0
+Validacao_total,pearson,Accelerometer1RMS,Accelerometer1RMS,1.0
+Validacao_total,pearson,Accelerometer1RMS,Accelerometer2RMS,0.9991374863014473
+Validacao_total,pearson,Accelerometer1RMS,Current,0.7265553847836561
+Validacao_total,pearson,Accelerometer1RMS,Pressure,0.07109251988695776
+Validacao_total,pearson,Accelerometer1RMS,Temperature,0.8000050884355018
+Validacao_total,pearson,Accelerometer1RMS,Thermocouple,0.7990453009599425
+Validacao_total,pearson,Accelerometer1RMS,Voltage,-0.0947891937232113
+Validacao_total,pearson,Accelerometer1RMS,Volume Flow RateRMS,0.7728030699755797
+Validacao_total,pearson,Accelerometer2RMS,Accelerometer1RMS,0.9991374863014473
+Validacao_total,pearson,Accelerometer2RMS,Accelerometer2RMS,1.0
+Validacao_total,pearson,Accelerometer2RMS,Current,0.7417631250886437
+Validacao_total,pearson,Accelerometer2RMS,Pressure,0.07273221043814805
+Validacao_total,pearson,Accelerometer2RMS,Temperature,0.8177963679182414
+Validacao_total,pearson,Accelerometer2RMS,Thermocouple,0.8165158830358816
+Validacao_total,pearson,Accelerometer2RMS,Voltage,-0.09713577987431621
+Validacao_total,pearson,Accelerometer2RMS,Volume Flow RateRMS,0.7904181110454901
+Validacao_total,pearson,Current,Accelerometer1RMS,0.7265553847836561
+Validacao_total,pearson,Current,Accelerometer2RMS,0.7417631250886437
+Validacao_total,pearson,Current,Current,1.0
+Validacao_total,pearson,Current,Pressure,0.07148913022171961
+Validacao_total,pearson,Current,Temperature,0.8718464180353923
+Validacao_total,pearson,Current,Thermocouple,0.8688707291272589
+Validacao_total,pearson,Current,Voltage,0.06840167178597074
+Validacao_total,pearson,Current,Volume Flow RateRMS,0.832425536436385
+Validacao_total,pearson,Pressure,Accelerometer1RMS,0.07109251988695776
+Validacao_total,pearson,Pressure,Accelerometer2RMS,0.07273221043814805
+Validacao_total,pearson,Pressure,Current,0.07148913022171961
+Validacao_total,pearson,Pressure,Pressure,1.0
+Validacao_total,pearson,Pressure,Temperature,0.096053991018338
+Validacao_total,pearson,Pressure,Thermocouple,0.09368324630417493
+Validacao_total,pearson,Pressure,Voltage,-0.018338113413882817
+Validacao_total,pearson,Pressure,Volume Flow RateRMS,0.0840937555925564
+Validacao_total,pearson,Temperature,Accelerometer1RMS,0.8000050884355018
+Validacao_total,pearson,Temperature,Accelerometer2RMS,0.8177963679182414
+Validacao_total,pearson,Temperature,Current,0.8718464180353923
+Validacao_total,pearson,Temperature,Pressure,0.096053991018338
+Validacao_total,pearson,Temperature,Temperature,1.0
+Validacao_total,pearson,Temperature,Thermocouple,0.9925186633047827
+Validacao_total,pearson,Temperature,Voltage,-0.1253449199189749
+Validacao_total,pearson,Temperature,Volume Flow RateRMS,0.9368605273657249
+Validacao_total,pearson,Thermocouple,Accelerometer1RMS,0.7990453009599425
+Validacao_total,pearson,Thermocouple,Accelerometer2RMS,0.8165158830358816
+Validacao_total,pearson,Thermocouple,Current,0.8688707291272589
+Validacao_total,pearson,Thermocouple,Pressure,0.09368324630417493
+Validacao_total,pearson,Thermocouple,Temperature,0.9925186633047827
+Validacao_total,pearson,Thermocouple,Thermocouple,1.0
+Validacao_total,pearson,Thermocouple,Voltage,-0.12404090693810277
+Validacao_total,pearson,Thermocouple,Volume Flow RateRMS,0.9251941742612062
+Validacao_total,pearson,Voltage,Accelerometer1RMS,-0.0947891937232113
+Validacao_total,pearson,Voltage,Accelerometer2RMS,-0.09713577987431621
+Validacao_total,pearson,Voltage,Current,0.06840167178597074
+Validacao_total,pearson,Voltage,Pressure,-0.018338113413882817
+Validacao_total,pearson,Voltage,Temperature,-0.1253449199189749
+Validacao_total,pearson,Voltage,Thermocouple,-0.12404090693810277
+Validacao_total,pearson,Voltage,Voltage,1.0
+Validacao_total,pearson,Voltage,Volume Flow RateRMS,-0.11474332059036334
+Validacao_total,pearson,Volume Flow RateRMS,Accelerometer1RMS,0.7728030699755797
+Validacao_total,pearson,Volume Flow RateRMS,Accelerometer2RMS,0.7904181110454901
+Validacao_total,pearson,Volume Flow RateRMS,Current,0.832425536436385
+Validacao_total,pearson,Volume Flow RateRMS,Pressure,0.0840937555925564
+Validacao_total,pearson,Volume Flow RateRMS,Temperature,0.9368605273657249
+Validacao_total,pearson,Volume Flow RateRMS,Thermocouple,0.9251941742612062
+Validacao_total,pearson,Volume Flow RateRMS,Voltage,-0.11474332059036334
+Validacao_total,pearson,Volume Flow RateRMS,Volume Flow RateRMS,1.0
+Validacao_total,spearman,Accelerometer1RMS,Accelerometer1RMS,1.0
+Validacao_total,spearman,Accelerometer1RMS,Accelerometer2RMS,0.8512457760652885
+Validacao_total,spearman,Accelerometer1RMS,Current,0.7037789601266159
+Validacao_total,spearman,Accelerometer1RMS,Pressure,0.06115893830618809
+Validacao_total,spearman,Accelerometer1RMS,Temperature,0.6201140865895924
+Validacao_total,spearman,Accelerometer1RMS,Thermocouple,0.613107177801839
+Validacao_total,spearman,Accelerometer1RMS,Voltage,-0.12037304899926432
+Validacao_total,spearman,Accelerometer1RMS,Volume Flow RateRMS,0.6127128237322413
+Validacao_total,spearman,Accelerometer2RMS,Accelerometer1RMS,0.8512457760652885
+Validacao_total,spearman,Accelerometer2RMS,Accelerometer2RMS,1.0
+Validacao_total,spearman,Accelerometer2RMS,Current,0.706635078909683
+Validacao_total,spearman,Accelerometer2RMS,Pressure,0.062051031838755495
+Validacao_total,spearman,Accelerometer2RMS,Temperature,0.7055495917062933
+Validacao_total,spearman,Accelerometer2RMS,Thermocouple,0.7369237217341729
+Validacao_total,spearman,Accelerometer2RMS,Voltage,-0.11703690754108158
+Validacao_total,spearman,Accelerometer2RMS,Volume Flow RateRMS,0.6280831210106498
+Validacao_total,spearman,Current,Accelerometer1RMS,0.7037789601266159
+Validacao_total,spearman,Current,Accelerometer2RMS,0.706635078909683
+Validacao_total,spearman,Current,Current,1.0
+Validacao_total,spearman,Current,Pressure,0.06506840107578227
+Validacao_total,spearman,Current,Temperature,0.7082128924096721
+Validacao_total,spearman,Current,Thermocouple,0.7169665127198425
+Validacao_total,spearman,Current,Voltage,0.07662231137271874
+Validacao_total,spearman,Current,Volume Flow RateRMS,0.6553090588557279
+Validacao_total,spearman,Pressure,Accelerometer1RMS,0.06115893830618809
+Validacao_total,spearman,Pressure,Accelerometer2RMS,0.062051031838755495
+Validacao_total,spearman,Pressure,Current,0.06506840107578227
+Validacao_total,spearman,Pressure,Pressure,1.0
+Validacao_total,spearman,Pressure,Temperature,0.09813226229462929
+Validacao_total,spearman,Pressure,Thermocouple,0.08892311190853192
+Validacao_total,spearman,Pressure,Voltage,-0.016031015028291493
+Validacao_total,spearman,Pressure,Volume Flow RateRMS,0.06568347036637447
+Validacao_total,spearman,Temperature,Accelerometer1RMS,0.6201140865895924
+Validacao_total,spearman,Temperature,Accelerometer2RMS,0.7055495917062933
+Validacao_total,spearman,Temperature,Current,0.7082128924096721
+Validacao_total,spearman,Temperature,Pressure,0.09813226229462929
+Validacao_total,spearman,Temperature,Temperature,1.0
+Validacao_total,spearman,Temperature,Thermocouple,0.9213373949715125
+Validacao_total,spearman,Temperature,Voltage,-0.11903074732115602
+Validacao_total,spearman,Temperature,Volume Flow RateRMS,0.7240209097074799
+Validacao_total,spearman,Thermocouple,Accelerometer1RMS,0.613107177801839
+Validacao_total,spearman,Thermocouple,Accelerometer2RMS,0.7369237217341729
+Validacao_total,spearman,Thermocouple,Current,0.7169665127198425
+Validacao_total,spearman,Thermocouple,Pressure,0.08892311190853192
+Validacao_total,spearman,Thermocouple,Temperature,0.9213373949715125
+Validacao_total,spearman,Thermocouple,Thermocouple,1.0
+Validacao_total,spearman,Thermocouple,Voltage,-0.1137510802676678
+Validacao_total,spearman,Thermocouple,Volume Flow RateRMS,0.750138874779054
+Validacao_total,spearman,Voltage,Accelerometer1RMS,-0.12037304899926432
+Validacao_total,spearman,Voltage,Accelerometer2RMS,-0.11703690754108158
+Validacao_total,spearman,Voltage,Current,0.07662231137271874
+Validacao_total,spearman,Voltage,Pressure,-0.016031015028291493
+Validacao_total,spearman,Voltage,Temperature,-0.11903074732115602
+Validacao_total,spearman,Voltage,Thermocouple,-0.1137510802676678
+Validacao_total,spearman,Voltage,Voltage,1.0
+Validacao_total,spearman,Voltage,Volume Flow RateRMS,-0.10508792597955062
+Validacao_total,spearman,Volume Flow RateRMS,Accelerometer1RMS,0.6127128237322413
+Validacao_total,spearman,Volume Flow RateRMS,Accelerometer2RMS,0.6280831210106498
+Validacao_total,spearman,Volume Flow RateRMS,Current,0.6553090588557279
+Validacao_total,spearman,Volume Flow RateRMS,Pressure,0.06568347036637447
+Validacao_total,spearman,Volume Flow RateRMS,Temperature,0.7240209097074799
+Validacao_total,spearman,Volume Flow RateRMS,Thermocouple,0.750138874779054
+Validacao_total,spearman,Volume Flow RateRMS,Voltage,-0.10508792597955062
+Validacao_total,spearman,Volume Flow RateRMS,Volume Flow RateRMS,1.0
+Validacao_normal,pearson,Accelerometer1RMS,Accelerometer1RMS,1.0
+Validacao_normal,pearson,Accelerometer1RMS,Accelerometer2RMS,0.999054593470078
+Validacao_normal,pearson,Accelerometer1RMS,Current,0.8702629189068538
+Validacao_normal,pearson,Accelerometer1RMS,Pressure,0.09246881351795293
+Validacao_normal,pearson,Accelerometer1RMS,Temperature,0.9727957451617556
+Validacao_normal,pearson,Accelerometer1RMS,Thermocouple,0.9704432072241386
+Validacao_normal,pearson,Accelerometer1RMS,Voltage,-0.13774229052174183
+Validacao_normal,pearson,Accelerometer1RMS,Volume Flow RateRMS,0.8866696319725759
+Validacao_normal,pearson,Accelerometer2RMS,Accelerometer1RMS,0.999054593470078
+Validacao_normal,pearson,Accelerometer2RMS,Accelerometer2RMS,1.0
+Validacao_normal,pearson,Accelerometer2RMS,Current,0.8731885607735165
+Validacao_normal,pearson,Accelerometer2RMS,Pressure,0.09276519319247419
+Validacao_normal,pearson,Accelerometer2RMS,Temperature,0.9787511327998863
+Validacao_normal,pearson,Accelerometer2RMS,Thermocouple,0.9749647081479066
+Validacao_normal,pearson,Accelerometer2RMS,Voltage,-0.13670326632232507
+Validacao_normal,pearson,Accelerometer2RMS,Volume Flow RateRMS,0.8962916551290169
+Validacao_normal,pearson,Current,Accelerometer1RMS,0.8702629189068538
+Validacao_normal,pearson,Current,Accelerometer2RMS,0.8731885607735165
+Validacao_normal,pearson,Current,Current,1.0
+Validacao_normal,pearson,Current,Pressure,0.07819447041462713
+Validacao_normal,pearson,Current,Temperature,0.8677074872459293
+Validacao_normal,pearson,Current,Thermocouple,0.8631363521751408
+Validacao_normal,pearson,Current,Voltage,0.0693825266085197
+Validacao_normal,pearson,Current,Volume Flow RateRMS,0.8076995303278816
+Validacao_normal,pearson,Pressure,Accelerometer1RMS,0.09246881351795293
+Validacao_normal,pearson,Pressure,Accelerometer2RMS,0.09276519319247419
+Validacao_normal,pearson,Pressure,Current,0.07819447041462713
+Validacao_normal,pearson,Pressure,Pressure,1.0
+Validacao_normal,pearson,Pressure,Temperature,0.0990913338512551
+Validacao_normal,pearson,Pressure,Thermocouple,0.1001375068198592
+Validacao_normal,pearson,Pressure,Voltage,-0.025505068043793704
+Validacao_normal,pearson,Pressure,Volume Flow RateRMS,0.09161940007846796
+Validacao_normal,pearson,Temperature,Accelerometer1RMS,0.9727957451617556
+Validacao_normal,pearson,Temperature,Accelerometer2RMS,0.9787511327998863
+Validacao_normal,pearson,Temperature,Current,0.8677074872459293
+Validacao_normal,pearson,Temperature,Pressure,0.0990913338512551
+Validacao_normal,pearson,Temperature,Temperature,1.0
+Validacao_normal,pearson,Temperature,Thermocouple,0.993897279837205
+Validacao_normal,pearson,Temperature,Voltage,-0.1322649380129144
+Validacao_normal,pearson,Temperature,Volume Flow RateRMS,0.9203700528283424
+Validacao_normal,pearson,Thermocouple,Accelerometer1RMS,0.9704432072241386
+Validacao_normal,pearson,Thermocouple,Accelerometer2RMS,0.9749647081479066
+Validacao_normal,pearson,Thermocouple,Current,0.8631363521751408
+Validacao_normal,pearson,Thermocouple,Pressure,0.1001375068198592
+Validacao_normal,pearson,Thermocouple,Temperature,0.993897279837205
+Validacao_normal,pearson,Thermocouple,Thermocouple,1.0
+Validacao_normal,pearson,Thermocouple,Voltage,-0.13129105259319687
+Validacao_normal,pearson,Thermocouple,Volume Flow RateRMS,0.9046209551742733
+Validacao_normal,pearson,Voltage,Accelerometer1RMS,-0.13774229052174183
+Validacao_normal,pearson,Voltage,Accelerometer2RMS,-0.13670326632232507
+Validacao_normal,pearson,Voltage,Current,0.0693825266085197
+Validacao_normal,pearson,Voltage,Pressure,-0.025505068043793704
+Validacao_normal,pearson,Voltage,Temperature,-0.1322649380129144
+Validacao_normal,pearson,Voltage,Thermocouple,-0.13129105259319687
+Validacao_normal,pearson,Voltage,Voltage,1.0
+Validacao_normal,pearson,Voltage,Volume Flow RateRMS,-0.11858476733721376
+Validacao_normal,pearson,Volume Flow RateRMS,Accelerometer1RMS,0.8866696319725759
+Validacao_normal,pearson,Volume Flow RateRMS,Accelerometer2RMS,0.8962916551290169
+Validacao_normal,pearson,Volume Flow RateRMS,Current,0.8076995303278816
+Validacao_normal,pearson,Volume Flow RateRMS,Pressure,0.09161940007846796
+Validacao_normal,pearson,Volume Flow RateRMS,Temperature,0.9203700528283424
+Validacao_normal,pearson,Volume Flow RateRMS,Thermocouple,0.9046209551742733
+Validacao_normal,pearson,Volume Flow RateRMS,Voltage,-0.11858476733721376
+Validacao_normal,pearson,Volume Flow RateRMS,Volume Flow RateRMS,1.0
+Validacao_normal,spearman,Accelerometer1RMS,Accelerometer1RMS,1.0
+Validacao_normal,spearman,Accelerometer1RMS,Accelerometer2RMS,0.8515370292865196
+Validacao_normal,spearman,Accelerometer1RMS,Current,0.6947035351723865
+Validacao_normal,spearman,Accelerometer1RMS,Pressure,0.07042928840177307
+Validacao_normal,spearman,Accelerometer1RMS,Temperature,0.5944571734017334
+Validacao_normal,spearman,Accelerometer1RMS,Thermocouple,0.596855857059935
+Validacao_normal,spearman,Accelerometer1RMS,Voltage,-0.14213087048275638
+Validacao_normal,spearman,Accelerometer1RMS,Volume Flow RateRMS,0.6242153761362895
+Validacao_normal,spearman,Accelerometer2RMS,Accelerometer1RMS,0.8515370292865196
+Validacao_normal,spearman,Accelerometer2RMS,Accelerometer2RMS,1.0
+Validacao_normal,spearman,Accelerometer2RMS,Current,0.6933070682643256
+Validacao_normal,spearman,Accelerometer2RMS,Pressure,0.0682292114784391
+Validacao_normal,spearman,Accelerometer2RMS,Temperature,0.6880223459479521
+Validacao_normal,spearman,Accelerometer2RMS,Thermocouple,0.713512763659798
+Validacao_normal,spearman,Accelerometer2RMS,Voltage,-0.14003568506810973
+Validacao_normal,spearman,Accelerometer2RMS,Volume Flow RateRMS,0.6091553680814759
+Validacao_normal,spearman,Current,Accelerometer1RMS,0.6947035351723865
+Validacao_normal,spearman,Current,Accelerometer2RMS,0.6933070682643256
+Validacao_normal,spearman,Current,Current,1.0
+Validacao_normal,spearman,Current,Pressure,0.07296122383733432
+Validacao_normal,spearman,Current,Temperature,0.7113856198206656
+Validacao_normal,spearman,Current,Thermocouple,0.7185127474452506
+Validacao_normal,spearman,Current,Voltage,0.07854139487249073
+Validacao_normal,spearman,Current,Volume Flow RateRMS,0.6431952365274994
+Validacao_normal,spearman,Pressure,Accelerometer1RMS,0.07042928840177307
+Validacao_normal,spearman,Pressure,Accelerometer2RMS,0.0682292114784391
+Validacao_normal,spearman,Pressure,Current,0.07296122383733432
+Validacao_normal,spearman,Pressure,Pressure,1.0
+Validacao_normal,spearman,Pressure,Temperature,0.09331139909460903
+Validacao_normal,spearman,Pressure,Thermocouple,0.09629434383340733
+Validacao_normal,spearman,Pressure,Voltage,-0.027711408229456506
+Validacao_normal,spearman,Pressure,Volume Flow RateRMS,0.06930353628652625
+Validacao_normal,spearman,Temperature,Accelerometer1RMS,0.5944571734017334
+Validacao_normal,spearman,Temperature,Accelerometer2RMS,0.6880223459479521
+Validacao_normal,spearman,Temperature,Current,0.7113856198206656
+Validacao_normal,spearman,Temperature,Pressure,0.09331139909460903
+Validacao_normal,spearman,Temperature,Temperature,1.0
+Validacao_normal,spearman,Temperature,Thermocouple,0.9235281945750775
+Validacao_normal,spearman,Temperature,Voltage,-0.12081985285341233
+Validacao_normal,spearman,Temperature,Volume Flow RateRMS,0.7001858079322201
+Validacao_normal,spearman,Thermocouple,Accelerometer1RMS,0.596855857059935
+Validacao_normal,spearman,Thermocouple,Accelerometer2RMS,0.713512763659798
+Validacao_normal,spearman,Thermocouple,Current,0.7185127474452506
+Validacao_normal,spearman,Thermocouple,Pressure,0.09629434383340733
+Validacao_normal,spearman,Thermocouple,Temperature,0.9235281945750775
+Validacao_normal,spearman,Thermocouple,Thermocouple,1.0
+Validacao_normal,spearman,Thermocouple,Voltage,-0.11941047726523593
+Validacao_normal,spearman,Thermocouple,Volume Flow RateRMS,0.7081590523335859
+Validacao_normal,spearman,Voltage,Accelerometer1RMS,-0.14213087048275638
+Validacao_normal,spearman,Voltage,Accelerometer2RMS,-0.14003568506810973
+Validacao_normal,spearman,Voltage,Current,0.07854139487249073
+Validacao_normal,spearman,Voltage,Pressure,-0.027711408229456506
+Validacao_normal,spearman,Voltage,Temperature,-0.12081985285341233
+Validacao_normal,spearman,Voltage,Thermocouple,-0.11941047726523593
+Validacao_normal,spearman,Voltage,Voltage,1.0
+Validacao_normal,spearman,Voltage,Volume Flow RateRMS,-0.11151064656688031
+Validacao_normal,spearman,Volume Flow RateRMS,Accelerometer1RMS,0.6242153761362895
+Validacao_normal,spearman,Volume Flow RateRMS,Accelerometer2RMS,0.6091553680814759
+Validacao_normal,spearman,Volume Flow RateRMS,Current,0.6431952365274994
+Validacao_normal,spearman,Volume Flow RateRMS,Pressure,0.06930353628652625
+Validacao_normal,spearman,Volume Flow RateRMS,Temperature,0.7001858079322201
+Validacao_normal,spearman,Volume Flow RateRMS,Thermocouple,0.7081590523335859
+Validacao_normal,spearman,Volume Flow RateRMS,Voltage,-0.11151064656688031
+Validacao_normal,spearman,Volume Flow RateRMS,Volume Flow RateRMS,1.0
+Validacao_anomala,pearson,Accelerometer1RMS,Accelerometer1RMS,1.0
+Validacao_anomala,pearson,Accelerometer1RMS,Accelerometer2RMS,0.9996676382993774
+Validacao_anomala,pearson,Accelerometer1RMS,Current,0.8135530454682399
+Validacao_anomala,pearson,Accelerometer1RMS,Pressure,0.07839643782586478
+Validacao_anomala,pearson,Accelerometer1RMS,Temperature,0.9039778060450714
+Validacao_anomala,pearson,Accelerometer1RMS,Thermocouple,0.9081807793415722
+Validacao_anomala,pearson,Accelerometer1RMS,Voltage,-0.09238699791204075
+Validacao_anomala,pearson,Accelerometer1RMS,Volume Flow RateRMS,0.899068853276551
+Validacao_anomala,pearson,Accelerometer2RMS,Accelerometer1RMS,0.9996676382993774
+Validacao_anomala,pearson,Accelerometer2RMS,Accelerometer2RMS,1.0
+Validacao_anomala,pearson,Accelerometer2RMS,Current,0.8168323216619452
+Validacao_anomala,pearson,Accelerometer2RMS,Pressure,0.07848622712455841
+Validacao_anomala,pearson,Accelerometer2RMS,Temperature,0.9060804694078526
+Validacao_anomala,pearson,Accelerometer2RMS,Thermocouple,0.9106789507955501
+Validacao_anomala,pearson,Accelerometer2RMS,Voltage,-0.0933810210661736
+Validacao_anomala,pearson,Accelerometer2RMS,Volume Flow RateRMS,0.901859723666852
+Validacao_anomala,pearson,Current,Accelerometer1RMS,0.8135530454682399
+Validacao_anomala,pearson,Current,Accelerometer2RMS,0.8168323216619452
+Validacao_anomala,pearson,Current,Current,1.0
+Validacao_anomala,pearson,Current,Pressure,0.05889627640377118
+Validacao_anomala,pearson,Current,Temperature,0.8803558714192402
+Validacao_anomala,pearson,Current,Thermocouple,0.8808972313900106
+Validacao_anomala,pearson,Current,Voltage,0.06683329157882278
+Validacao_anomala,pearson,Current,Volume Flow RateRMS,0.8780017593618786
+Validacao_anomala,pearson,Pressure,Accelerometer1RMS,0.07839643782586478
+Validacao_anomala,pearson,Pressure,Accelerometer2RMS,0.07848622712455841
+Validacao_anomala,pearson,Pressure,Current,0.05889627640377118
+Validacao_anomala,pearson,Pressure,Pressure,1.0
+Validacao_anomala,pearson,Pressure,Temperature,0.08963768239160623
+Validacao_anomala,pearson,Pressure,Thermocouple,0.08076114073761347
+Validacao_anomala,pearson,Pressure,Voltage,-0.004758154874431447
+Validacao_anomala,pearson,Pressure,Volume Flow RateRMS,0.06979472012426648
+Validacao_anomala,pearson,Temperature,Accelerometer1RMS,0.9039778060450714
+Validacao_anomala,pearson,Temperature,Accelerometer2RMS,0.9060804694078526
+Validacao_anomala,pearson,Temperature,Current,0.8803558714192402
+Validacao_anomala,pearson,Temperature,Pressure,0.08963768239160623
+Validacao_anomala,pearson,Temperature,Temperature,1.0
+Validacao_anomala,pearson,Temperature,Thermocouple,0.9899380534201794
+Validacao_anomala,pearson,Temperature,Voltage,-0.11149530664093227
+Validacao_anomala,pearson,Temperature,Volume Flow RateRMS,0.9676883861846866
+Validacao_anomala,pearson,Thermocouple,Accelerometer1RMS,0.9081807793415722
+Validacao_anomala,pearson,Thermocouple,Accelerometer2RMS,0.9106789507955501
+Validacao_anomala,pearson,Thermocouple,Current,0.8808972313900106
+Validacao_anomala,pearson,Thermocouple,Pressure,0.08076114073761347
+Validacao_anomala,pearson,Thermocouple,Temperature,0.9899380534201794
+Validacao_anomala,pearson,Thermocouple,Thermocouple,1.0
+Validacao_anomala,pearson,Thermocouple,Voltage,-0.10949270398185447
+Validacao_anomala,pearson,Thermocouple,Volume Flow RateRMS,0.9636977136986457
+Validacao_anomala,pearson,Voltage,Accelerometer1RMS,-0.09238699791204075
+Validacao_anomala,pearson,Voltage,Accelerometer2RMS,-0.0933810210661736
+Validacao_anomala,pearson,Voltage,Current,0.06683329157882278
+Validacao_anomala,pearson,Voltage,Pressure,-0.004758154874431447
+Validacao_anomala,pearson,Voltage,Temperature,-0.11149530664093227
+Validacao_anomala,pearson,Voltage,Thermocouple,-0.10949270398185447
+Validacao_anomala,pearson,Voltage,Voltage,1.0
+Validacao_anomala,pearson,Voltage,Volume Flow RateRMS,-0.1071004916916601
+Validacao_anomala,pearson,Volume Flow RateRMS,Accelerometer1RMS,0.899068853276551
+Validacao_anomala,pearson,Volume Flow RateRMS,Accelerometer2RMS,0.901859723666852
+Validacao_anomala,pearson,Volume Flow RateRMS,Current,0.8780017593618786
+Validacao_anomala,pearson,Volume Flow RateRMS,Pressure,0.06979472012426648
+Validacao_anomala,pearson,Volume Flow RateRMS,Temperature,0.9676883861846866
+Validacao_anomala,pearson,Volume Flow RateRMS,Thermocouple,0.9636977136986457
+Validacao_anomala,pearson,Volume Flow RateRMS,Voltage,-0.1071004916916601
+Validacao_anomala,pearson,Volume Flow RateRMS,Volume Flow RateRMS,1.0
+Validacao_anomala,spearman,Accelerometer1RMS,Accelerometer1RMS,1.0
+Validacao_anomala,spearman,Accelerometer1RMS,Accelerometer2RMS,0.842780355349456
+Validacao_anomala,spearman,Accelerometer1RMS,Current,0.7094146774958431
+Validacao_anomala,spearman,Accelerometer1RMS,Pressure,0.04778949777931091
+Validacao_anomala,spearman,Accelerometer1RMS,Temperature,0.6463038979004821
+Validacao_anomala,spearman,Accelerometer1RMS,Thermocouple,0.6618564633586017
+Validacao_anomala,spearman,Accelerometer1RMS,Voltage,-0.0850857518914876
+Validacao_anomala,spearman,Accelerometer1RMS,Volume Flow RateRMS,0.6209310950455755
+Validacao_anomala,spearman,Accelerometer2RMS,Accelerometer1RMS,0.842780355349456
+Validacao_anomala,spearman,Accelerometer2RMS,Accelerometer2RMS,1.0
+Validacao_anomala,spearman,Accelerometer2RMS,Current,0.7194458418627852
+Validacao_anomala,spearman,Accelerometer2RMS,Pressure,0.056378136828242956
+Validacao_anomala,spearman,Accelerometer2RMS,Temperature,0.7325460319257703
+Validacao_anomala,spearman,Accelerometer2RMS,Thermocouple,0.7934560751484143
+Validacao_anomala,spearman,Accelerometer2RMS,Voltage,-0.08289037704999662
+Validacao_anomala,spearman,Accelerometer2RMS,Volume Flow RateRMS,0.6751854693737809
+Validacao_anomala,spearman,Current,Accelerometer1RMS,0.7094146774958431
+Validacao_anomala,spearman,Current,Accelerometer2RMS,0.7194458418627852
+Validacao_anomala,spearman,Current,Current,1.0
+Validacao_anomala,spearman,Current,Pressure,0.05030699890281712
+Validacao_anomala,spearman,Current,Temperature,0.700997417206019
+Validacao_anomala,spearman,Current,Thermocouple,0.7163254996762712
+Validacao_anomala,spearman,Current,Voltage,0.07385913882191003
+Validacao_anomala,spearman,Current,Volume Flow RateRMS,0.6937865749099137
+Validacao_anomala,spearman,Pressure,Accelerometer1RMS,0.04778949777931091
+Validacao_anomala,spearman,Pressure,Accelerometer2RMS,0.056378136828242956
+Validacao_anomala,spearman,Pressure,Current,0.05030699890281712
+Validacao_anomala,spearman,Pressure,Pressure,1.0
+Validacao_anomala,spearman,Pressure,Temperature,0.10096325429636503
+Validacao_anomala,spearman,Pressure,Thermocouple,0.07284510700676906
+Validacao_anomala,spearman,Pressure,Voltage,0.005746309004538847
+Validacao_anomala,spearman,Pressure,Volume Flow RateRMS,0.062401534166195066
+Validacao_anomala,spearman,Temperature,Accelerometer1RMS,0.6463038979004821
+Validacao_anomala,spearman,Temperature,Accelerometer2RMS,0.7325460319257703
+Validacao_anomala,spearman,Temperature,Current,0.700997417206019
+Validacao_anomala,spearman,Temperature,Pressure,0.10096325429636503
+Validacao_anomala,spearman,Temperature,Temperature,1.0
+Validacao_anomala,spearman,Temperature,Thermocouple,0.9270897831663051
+Validacao_anomala,spearman,Temperature,Voltage,-0.11427060547467023
+Validacao_anomala,spearman,Temperature,Volume Flow RateRMS,0.8275834761555317
+Validacao_anomala,spearman,Thermocouple,Accelerometer1RMS,0.6618564633586017
+Validacao_anomala,spearman,Thermocouple,Accelerometer2RMS,0.7934560751484143
+Validacao_anomala,spearman,Thermocouple,Current,0.7163254996762712
+Validacao_anomala,spearman,Thermocouple,Pressure,0.07284510700676906
+Validacao_anomala,spearman,Thermocouple,Temperature,0.9270897831663051
+Validacao_anomala,spearman,Thermocouple,Thermocouple,1.0
+Validacao_anomala,spearman,Thermocouple,Voltage,-0.10086194913719103
+Validacao_anomala,spearman,Thermocouple,Volume Flow RateRMS,0.8258539643926303
+Validacao_anomala,spearman,Voltage,Accelerometer1RMS,-0.0850857518914876
+Validacao_anomala,spearman,Voltage,Accelerometer2RMS,-0.08289037704999662
+Validacao_anomala,spearman,Voltage,Current,0.07385913882191003
+Validacao_anomala,spearman,Voltage,Pressure,0.005746309004538847
+Validacao_anomala,spearman,Voltage,Temperature,-0.11427060547467023
+Validacao_anomala,spearman,Voltage,Thermocouple,-0.10086194913719103
+Validacao_anomala,spearman,Voltage,Voltage,1.0
+Validacao_anomala,spearman,Voltage,Volume Flow RateRMS,-0.09450316078323873
+Validacao_anomala,spearman,Volume Flow RateRMS,Accelerometer1RMS,0.6209310950455755
+Validacao_anomala,spearman,Volume Flow RateRMS,Accelerometer2RMS,0.6751854693737809
+Validacao_anomala,spearman,Volume Flow RateRMS,Current,0.6937865749099137
+Validacao_anomala,spearman,Volume Flow RateRMS,Pressure,0.062401534166195066
+Validacao_anomala,spearman,Volume Flow RateRMS,Temperature,0.8275834761555317
+Validacao_anomala,spearman,Volume Flow RateRMS,Thermocouple,0.8258539643926303
+Validacao_anomala,spearman,Volume Flow RateRMS,Voltage,-0.09450316078323873
+Validacao_anomala,spearman,Volume Flow RateRMS,Volume Flow RateRMS,1.0

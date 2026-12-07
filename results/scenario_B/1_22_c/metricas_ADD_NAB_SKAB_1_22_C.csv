@@ -1,0 +1,171 @@
+Modelo,Regime,Intervencao,Sensor,Metodo_CP,CP_reais,CP_previstos,Status,ADD_s,CP_detectados,CP_perdidos,FP_temporais,NAB_Standard,NAB_LowFP,NAB_LowFN
+Isolation_Forest,Normal,Congelado_primeira,Accelerometer1RMS,Transicoes_observadas,28,385,OK,12.75,8,20,332,-39.52,-105.02,-16.82
+Isolation_Forest,Normal,Congelado_primeira,Accelerometer2RMS,Transicoes_observadas,28,354,OK,13.888888,9,19,282,-26.98,-82.74,-7.27
+Isolation_Forest,Normal,Congelado_primeira,Current,Transicoes_observadas,28,229,OK,30.5,2,26,227,-39.44,-84.22,-23.91
+Isolation_Forest,Normal,Congelado_primeira,Pressure,Transicoes_observadas,28,191,OK,30.0,2,26,189,-31.96,-69.29,-18.93
+Isolation_Forest,Normal,Congelado_primeira,Temperature,Transicoes_observadas,28,253,OK,20.0,3,25,250,-40.38,-89.68,-23.35
+Isolation_Forest,Normal,Congelado_primeira,Thermocouple,Transicoes_observadas,28,212,OK,23.6,5,23,205,-26.35,-67.01,-11.62
+Isolation_Forest,Normal,Congelado_primeira,Voltage,Transicoes_observadas,28,191,OK,0.5,2,26,189,-29.99,-67.12,-17.61
+Isolation_Forest,Normal,Congelado_primeira,Volume Flow RateRMS,Transicoes_observadas,28,231,OK,39.0,3,25,226,-37.61,-82.4,-21.5
+Isolation_Forest,Normal,Indisponivel_mediana,Accelerometer1RMS,Transicoes_observadas,28,307,OK,25.333333,3,25,274,-45.34,-99.38,-26.66
+Isolation_Forest,Normal,Indisponivel_mediana,Accelerometer2RMS,Transicoes_observadas,28,437,OK,15.142857,7,21,390,-54.92,-131.85,-28.28
+Isolation_Forest,Normal,Indisponivel_mediana,Current,Transicoes_observadas,28,267,OK,1.0,1,27,266,-48.69,-100.94,-31.27
+Isolation_Forest,Normal,Indisponivel_mediana,Pressure,Transicoes_observadas,28,199,OK,30.0,2,26,197,-33.54,-72.43,-19.98
+Isolation_Forest,Normal,Indisponivel_mediana,Temperature,Transicoes_observadas,28,289,OK,1.0,1,27,288,-53.01,-109.58,-34.15
+Isolation_Forest,Normal,Indisponivel_mediana,Thermocouple,Transicoes_observadas,28,213,OK,0.5,2,26,211,-34.31,-75.76,-20.49
+Isolation_Forest,Normal,Indisponivel_mediana,Voltage,Transicoes_observadas,28,221,OK,30.0,2,26,218,-37.66,-80.68,-22.73
+Isolation_Forest,Normal,Indisponivel_mediana,Volume Flow RateRMS,Transicoes_observadas,28,364,OK,0.0,1,27,363,-67.73,-139.04,-43.96
+Isolation_Forest,Normal,Referencia,Nenhum,Transicoes_observadas,28,247,OK,20.6,5,23,231,-31.04,-76.76,-14.74
+Isolation_Forest,Original,Congelado_primeira,Accelerometer1RMS,Transicoes_observadas,28,232,OK,20.083333,12,16,147,6.42,-23.21,18.56
+Isolation_Forest,Original,Congelado_primeira,Accelerometer2RMS,Transicoes_observadas,28,208,OK,22.545454,11,17,124,6.68,-18.49,17.55
+Isolation_Forest,Original,Congelado_primeira,Current,Transicoes_observadas,28,64,OK,24.142857,7,21,43,11.33,2.37,15.89
+Isolation_Forest,Original,Congelado_primeira,Pressure,Transicoes_observadas,28,96,OK,17.5,6,22,82,2.2,-14.21,8.61
+Isolation_Forest,Original,Congelado_primeira,Temperature,Transicoes_observadas,28,68,OK,26.125,8,20,39,14.15,5.82,18.96
+Isolation_Forest,Original,Congelado_primeira,Thermocouple,Transicoes_observadas,28,52,OK,27.5,8,20,20,17.58,12.95,21.24
+Isolation_Forest,Original,Congelado_primeira,Voltage,Transicoes_observadas,28,92,OK,18.5,6,22,70,4.33,-9.75,10.03
+Isolation_Forest,Original,Congelado_primeira,Volume Flow RateRMS,Transicoes_observadas,28,64,OK,26.0,8,20,32,15.67,8.73,19.97
+Isolation_Forest,Original,Indisponivel_mediana,Accelerometer1RMS,Transicoes_observadas,28,210,OK,24.166666,12,16,156,2.8,-28.77,16.15
+Isolation_Forest,Original,Indisponivel_mediana,Accelerometer2RMS,Transicoes_observadas,28,198,OK,24.8,10,18,122,3.69,-21.08,14.36
+Isolation_Forest,Original,Indisponivel_mediana,Current,Transicoes_observadas,28,100,OK,17.5,6,22,80,2.74,-13.27,8.97
+Isolation_Forest,Original,Indisponivel_mediana,Pressure,Transicoes_observadas,28,40,OK,23.0,7,21,25,15.04,9.62,18.36
+Isolation_Forest,Original,Indisponivel_mediana,Temperature,Transicoes_observadas,28,94,OK,22.285714,7,21,75,5.54,-9.66,12.02
+Isolation_Forest,Original,Indisponivel_mediana,Thermocouple,Transicoes_observadas,28,60,OK,27.5,8,20,31,15.37,8.58,19.77
+Isolation_Forest,Original,Indisponivel_mediana,Voltage,Transicoes_observadas,28,80,OK,20.5,6,22,62,5.7,-6.83,10.94
+Isolation_Forest,Original,Indisponivel_mediana,Volume Flow RateRMS,Transicoes_observadas,28,90,OK,24.75,8,20,54,11.72,0.49,17.34
+Isolation_Forest,Original,Referencia,Nenhum,Transicoes_observadas,28,56,OK,28.0,8,20,21,17.26,12.42,21.03
+LSTM_Autoencoder,Normal,Congelado_primeira,Accelerometer1RMS,Transicoes_observadas,28,90,OK,24.25,8,20,79,6.89,-9.24,14.12
+LSTM_Autoencoder,Normal,Congelado_primeira,Accelerometer2RMS,Transicoes_observadas,28,94,OK,24.75,8,20,79,6.86,-9.27,14.1
+LSTM_Autoencoder,Normal,Congelado_primeira,Current,Transicoes_observadas,28,30,OK,29.375,8,20,18,17.61,13.33,21.26
+LSTM_Autoencoder,Normal,Congelado_primeira,Pressure,Transicoes_observadas,28,26,OK,31.25,8,20,14,17.78,14.23,21.38
+LSTM_Autoencoder,Normal,Congelado_primeira,Temperature,Transicoes_observadas,28,86,OK,27.5,8,20,73,7.22,-7.81,14.34
+LSTM_Autoencoder,Normal,Congelado_primeira,Thermocouple,Transicoes_observadas,28,90,OK,27.75,8,20,75,6.78,-8.65,14.05
+LSTM_Autoencoder,Normal,Congelado_primeira,Voltage,Transicoes_observadas,28,16,OK,25.75,8,20,8,20.08,17.82,22.91
+LSTM_Autoencoder,Normal,Congelado_primeira,Volume Flow RateRMS,Transicoes_observadas,28,69,OK,22.5,6,22,59,5.75,-6.25,10.97
+LSTM_Autoencoder,Normal,Indisponivel_mediana,Accelerometer1RMS,Transicoes_observadas,28,11,OK,,0,28,11,-2.16,-4.32,-1.44
+LSTM_Autoencoder,Normal,Indisponivel_mediana,Accelerometer2RMS,Transicoes_observadas,28,9,OK,,0,28,9,-1.77,-3.54,-1.18
+LSTM_Autoencoder,Normal,Indisponivel_mediana,Current,Transicoes_observadas,28,7,OK,9.0,1,27,5,2.46,1.47,2.83
+LSTM_Autoencoder,Normal,Indisponivel_mediana,Pressure,Transicoes_observadas,28,18,OK,28.75,8,20,10,18.93,16.2,22.14
+LSTM_Autoencoder,Normal,Indisponivel_mediana,Temperature,Transicoes_observadas,28,77,OK,,0,28,77,-15.12,-30.25,-10.08
+LSTM_Autoencoder,Normal,Indisponivel_mediana,Thermocouple,Transicoes_observadas,28,92,OK,9.0,1,27,90,-14.23,-31.92,-8.3
+LSTM_Autoencoder,Normal,Indisponivel_mediana,Voltage,Transicoes_observadas,28,20,OK,28.75,8,20,12,18.59,15.48,21.92
+LSTM_Autoencoder,Normal,Indisponivel_mediana,Volume Flow RateRMS,Transicoes_observadas,28,33,OK,10.333333,3,25,27,4.72,-0.65,6.72
+LSTM_Autoencoder,Normal,Referencia,Nenhum,Transicoes_observadas,28,92,OK,27.625,8,20,79,5.99,-10.23,13.52
+LSTM_Autoencoder,Original,Congelado_primeira,Accelerometer1RMS,Transicoes_observadas,28,80,OK,34.571428,7,21,70,3.0,-11.56,10.34
+LSTM_Autoencoder,Original,Congelado_primeira,Accelerometer2RMS,Transicoes_observadas,28,82,OK,34.571428,7,21,68,3.5,-10.66,10.67
+LSTM_Autoencoder,Original,Congelado_primeira,Current,Transicoes_observadas,28,50,OK,27.857142,7,21,33,12.31,5.22,16.54
+LSTM_Autoencoder,Original,Congelado_primeira,Pressure,Transicoes_observadas,28,24,OK,20.5,4,24,19,8.02,4.04,10.11
+LSTM_Autoencoder,Original,Congelado_primeira,Temperature,Transicoes_observadas,28,114,OK,27.7,10,18,86,9.9,-7.88,18.5
+LSTM_Autoencoder,Original,Congelado_primeira,Thermocouple,Transicoes_observadas,28,112,OK,27.4,10,18,82,10.75,-6.23,19.07
+LSTM_Autoencoder,Original,Congelado_primeira,Voltage,Transicoes_observadas,28,20,OK,22.0,5,23,15,11.54,8.26,13.64
+LSTM_Autoencoder,Original,Congelado_primeira,Volume Flow RateRMS,Transicoes_observadas,28,73,OK,22.857142,7,21,46,10.95,1.42,15.63
+LSTM_Autoencoder,Original,Indisponivel_mediana,Accelerometer1RMS,Transicoes_observadas,28,11,OK,,0,28,11,-2.16,-4.32,-1.44
+LSTM_Autoencoder,Original,Indisponivel_mediana,Accelerometer2RMS,Transicoes_observadas,28,9,OK,,0,28,9,-1.77,-3.54,-1.18
+LSTM_Autoencoder,Original,Indisponivel_mediana,Current,Transicoes_observadas,28,46,OK,,0,28,46,-9.04,-18.07,-6.02
+LSTM_Autoencoder,Original,Indisponivel_mediana,Pressure,Transicoes_observadas,28,12,OK,26.75,4,24,8,9.52,7.63,11.11
+LSTM_Autoencoder,Original,Indisponivel_mediana,Temperature,Transicoes_observadas,28,31,OK,,0,28,31,-6.09,-12.18,-4.06
+LSTM_Autoencoder,Original,Indisponivel_mediana,Thermocouple,Transicoes_observadas,28,15,OK,42.0,1,27,13,-0.58,-3.29,0.81
+LSTM_Autoencoder,Original,Indisponivel_mediana,Voltage,Transicoes_observadas,28,10,OK,23.5,4,24,6,10.26,8.8,11.6
+LSTM_Autoencoder,Original,Indisponivel_mediana,Volume Flow RateRMS,Transicoes_observadas,28,25,OK,18.333333,3,25,19,5.12,1.21,6.99
+LSTM_Autoencoder,Original,Referencia,Nenhum,Transicoes_observadas,28,112,OK,27.7,10,18,82,10.66,-6.33,19.01
+One_Class_SVM,Normal,Congelado_primeira,Accelerometer1RMS,Transicoes_observadas,28,687,OK,16.4375,16,12,630,-74.64,-199.19,-30.71
+One_Class_SVM,Normal,Congelado_primeira,Accelerometer2RMS,Transicoes_observadas,28,727,OK,13.882352000000001,17,11,650,-74.06,-202.44,-29.13
+One_Class_SVM,Normal,Congelado_primeira,Current,Transicoes_observadas,28,1026,OK,17.285714,14,14,870,-128.1,-299.71,-68.73
+One_Class_SVM,Normal,Congelado_primeira,Pressure,Transicoes_observadas,28,7,OK,,0,28,7,-1.37,-2.75,-0.92
+One_Class_SVM,Normal,Congelado_primeira,Temperature,Transicoes_observadas,28,1184,OK,12.866666,15,13,1022,-152.53,-353.81,-83.83
+One_Class_SVM,Normal,Congelado_primeira,Thermocouple,Transicoes_observadas,28,7,OK,,0,28,7,-1.37,-2.75,-0.92
+One_Class_SVM,Normal,Congelado_primeira,Voltage,Transicoes_observadas,28,7,OK,,0,28,7,-1.37,-2.75,-0.92
+One_Class_SVM,Normal,Congelado_primeira,Volume Flow RateRMS,Transicoes_observadas,28,9,OK,,0,28,9,-1.77,-3.54,-1.18
+One_Class_SVM,Normal,Indisponivel_mediana,Accelerometer1RMS,Transicoes_observadas,28,585,OK,17.466666,15,13,531,-58.76,-163.86,-21.31
+One_Class_SVM,Normal,Indisponivel_mediana,Accelerometer2RMS,Transicoes_observadas,28,497,OK,15.733333,15,13,424,-36.81,-120.8,-6.68
+One_Class_SVM,Normal,Indisponivel_mediana,Current,Transicoes_observadas,28,1022,OK,14.357142,14,14,855,-123.57,-292.08,-65.72
+One_Class_SVM,Normal,Indisponivel_mediana,Pressure,Transicoes_observadas,28,7,OK,,0,28,7,-1.37,-2.75,-0.92
+One_Class_SVM,Normal,Indisponivel_mediana,Temperature,Transicoes_observadas,28,1004,OK,12.266666,15,13,839,-116.46,-281.78,-59.78
+One_Class_SVM,Normal,Indisponivel_mediana,Thermocouple,Transicoes_observadas,28,7,OK,,0,28,7,-1.37,-2.75,-0.92
+One_Class_SVM,Normal,Indisponivel_mediana,Voltage,Transicoes_observadas,28,7,OK,,0,28,7,-1.37,-2.75,-0.92
+One_Class_SVM,Normal,Indisponivel_mediana,Volume Flow RateRMS,Transicoes_observadas,28,7,OK,,0,28,7,-1.37,-2.75,-0.92
+One_Class_SVM,Normal,Referencia,Nenhum,Transicoes_observadas,28,428,OK,15.588235,17,11,372,-20.41,-94.28,6.63
+One_Class_SVM,Original,Congelado_primeira,Accelerometer1RMS,Transicoes_observadas,28,282,OK,27.153846,13,15,252,-14.82,-65.48,5.6
+One_Class_SVM,Original,Congelado_primeira,Accelerometer2RMS,Transicoes_observadas,28,276,OK,26.0,13,15,250,-14.06,-64.29,6.11
+One_Class_SVM,Original,Congelado_primeira,Current,Transicoes_observadas,28,1062,OK,6.857142,14,14,852,-119.83,-287.43,-63.22
+One_Class_SVM,Original,Congelado_primeira,Pressure,Transicoes_observadas,28,7,OK,,0,28,7,-1.37,-2.75,-0.92
+One_Class_SVM,Original,Congelado_primeira,Temperature,Transicoes_observadas,28,1114,OK,8.866666,15,13,928,-132.88,-315.58,-70.73
+One_Class_SVM,Original,Congelado_primeira,Thermocouple,Transicoes_observadas,28,426,OK,23.6875,16,12,386,-31.35,-108.43,-1.85
+One_Class_SVM,Original,Congelado_primeira,Voltage,Transicoes_observadas,28,7,OK,,0,28,7,-1.37,-2.75,-0.92
+One_Class_SVM,Original,Congelado_primeira,Volume Flow RateRMS,Transicoes_observadas,28,1276,OK,11.235294,17,11,1025,-146.4,-348.31,-77.36
+One_Class_SVM,Original,Indisponivel_mediana,Accelerometer1RMS,Transicoes_observadas,28,580,OK,28.333333,12,16,551,-76.87,-186.24,-36.96
+One_Class_SVM,Original,Indisponivel_mediana,Accelerometer2RMS,Transicoes_observadas,28,624,OK,29.75,12,16,601,-87.06,-206.29,-43.76
+One_Class_SVM,Original,Indisponivel_mediana,Current,Transicoes_observadas,28,1046,OK,9.4,15,13,829,-113.52,-276.78,-57.82
+One_Class_SVM,Original,Indisponivel_mediana,Pressure,Transicoes_observadas,28,7,OK,,0,28,7,-1.37,-2.75,-0.92
+One_Class_SVM,Original,Indisponivel_mediana,Temperature,Transicoes_observadas,28,906,OK,7.8,15,13,708,-88.59,-227.97,-41.2
+One_Class_SVM,Original,Indisponivel_mediana,Thermocouple,Transicoes_observadas,28,410,OK,27.214285,14,14,379,-37.29,-113.01,-8.19
+One_Class_SVM,Original,Indisponivel_mediana,Voltage,Transicoes_observadas,28,7,OK,,0,28,7,-1.37,-2.75,-0.92
+One_Class_SVM,Original,Indisponivel_mediana,Volume Flow RateRMS,Transicoes_observadas,28,929,OK,8.933333,15,13,691,-85.99,-222.1,-39.47
+One_Class_SVM,Original,Referencia,Nenhum,Transicoes_observadas,28,310,OK,28.785714,14,14,272,-16.79,-71.54,5.48
+PCA_SPE,Normal,Congelado_primeira,Accelerometer1RMS,Transicoes_observadas,28,432,OK,13.1,10,18,363,-39.49,-111.18,-14.42
+PCA_SPE,Normal,Congelado_primeira,Accelerometer2RMS,Transicoes_observadas,28,424,OK,13.3,10,18,357,-38.39,-108.91,-13.69
+PCA_SPE,Normal,Congelado_primeira,Current,Transicoes_observadas,28,14,OK,18.714285,7,21,2,20.61,19.82,22.07
+PCA_SPE,Normal,Congelado_primeira,Pressure,Transicoes_observadas,28,430,OK,13.2,10,18,363,-39.53,-111.22,-14.45
+PCA_SPE,Normal,Congelado_primeira,Temperature,Transicoes_observadas,28,432,OK,13.2,10,18,367,-40.31,-112.79,-14.97
+PCA_SPE,Normal,Congelado_primeira,Thermocouple,Transicoes_observadas,28,416,OK,13.4,10,18,353,-37.62,-107.35,-13.17
+PCA_SPE,Normal,Congelado_primeira,Voltage,Transicoes_observadas,28,549,OK,13.7,10,18,462,-59.04,-150.19,-27.45
+PCA_SPE,Normal,Congelado_primeira,Volume Flow RateRMS,Transicoes_observadas,28,251,OK,19.0,7,21,212,-20.62,-62.66,-5.41
+PCA_SPE,Normal,Indisponivel_mediana,Accelerometer1RMS,Transicoes_observadas,28,13,OK,,0,28,13,-2.55,-5.11,-1.7
+PCA_SPE,Normal,Indisponivel_mediana,Accelerometer2RMS,Transicoes_observadas,28,13,OK,,0,28,13,-2.55,-5.11,-1.7
+PCA_SPE,Normal,Indisponivel_mediana,Current,Transicoes_observadas,28,15,OK,25.5,2,26,7,3.99,2.44,5.04
+PCA_SPE,Normal,Indisponivel_mediana,Pressure,Transicoes_observadas,28,428,OK,13.2,10,18,361,-39.14,-110.44,-14.19
+PCA_SPE,Normal,Indisponivel_mediana,Temperature,Transicoes_observadas,28,11,OK,8.0,1,27,9,1.7,-0.08,2.32
+PCA_SPE,Normal,Indisponivel_mediana,Thermocouple,Transicoes_observadas,28,312,OK,2.0,1,27,297,-54.79,-113.13,-35.33
+PCA_SPE,Normal,Indisponivel_mediana,Voltage,Transicoes_observadas,28,494,OK,13.6,10,18,418,-50.42,-132.92,-21.71
+PCA_SPE,Normal,Indisponivel_mediana,Volume Flow RateRMS,Transicoes_observadas,28,13,OK,8.0,1,27,11,1.3,-0.87,2.06
+PCA_SPE,Normal,Referencia,Nenhum,Transicoes_observadas,28,426,OK,13.2,10,18,359,-38.74,-109.65,-13.92
+PCA_SPE,Original,Congelado_primeira,Accelerometer1RMS,Transicoes_observadas,28,438,OK,18.916666,12,16,357,-34.37,-105.19,-8.62
+PCA_SPE,Original,Congelado_primeira,Accelerometer2RMS,Transicoes_observadas,28,426,OK,19.5,12,16,357,-34.76,-105.62,-8.89
+PCA_SPE,Original,Congelado_primeira,Current,Transicoes_observadas,28,164,OK,11.125,8,20,113,3.98,-18.46,12.17
+PCA_SPE,Original,Congelado_primeira,Pressure,Transicoes_observadas,28,666,OK,10.928571,14,14,519,-56.35,-158.73,-20.9
+PCA_SPE,Original,Congelado_primeira,Temperature,Transicoes_observadas,28,660,OK,8.153846,13,15,516,-57.57,-159.19,-22.9
+PCA_SPE,Original,Congelado_primeira,Thermocouple,Transicoes_observadas,28,662,OK,11.0,14,14,515,-55.57,-157.17,-20.38
+PCA_SPE,Original,Congelado_primeira,Voltage,Transicoes_observadas,28,819,OK,5.076923,13,15,616,-75.76,-196.87,-35.03
+PCA_SPE,Original,Congelado_primeira,Volume Flow RateRMS,Transicoes_observadas,28,515,OK,9.555555,9,19,393,-47.38,-124.81,-20.87
+PCA_SPE,Original,Indisponivel_mediana,Accelerometer1RMS,Transicoes_observadas,28,25,OK,48.0,2,26,21,-0.55,-5.03,2.01
+PCA_SPE,Original,Indisponivel_mediana,Accelerometer2RMS,Transicoes_observadas,28,25,OK,48.0,2,26,21,-0.55,-5.03,2.01
+PCA_SPE,Original,Indisponivel_mediana,Current,Transicoes_observadas,28,285,OK,21.615384,13,15,201,-1.92,-42.29,14.19
+PCA_SPE,Original,Indisponivel_mediana,Pressure,Transicoes_observadas,28,666,OK,10.928571,14,14,519,-56.35,-158.73,-20.9
+PCA_SPE,Original,Indisponivel_mediana,Temperature,Transicoes_observadas,28,41,OK,20.0,3,25,31,2.67,-3.61,5.35
+PCA_SPE,Original,Indisponivel_mediana,Thermocouple,Transicoes_observadas,28,1165,OK,5.083333,12,16,928,-140.65,-323.05,-79.48
+PCA_SPE,Original,Indisponivel_mediana,Voltage,Transicoes_observadas,28,798,OK,8.5,14,14,615,-73.88,-194.99,-32.59
+PCA_SPE,Original,Indisponivel_mediana,Volume Flow RateRMS,Transicoes_observadas,28,21,OK,48.0,2,26,17,0.23,-3.46,2.53
+PCA_SPE,Original,Referencia,Nenhum,Transicoes_observadas,28,662,OK,10.928571,14,14,515,-55.56,-157.16,-20.37
+PCA_T2,Normal,Congelado_primeira,Accelerometer1RMS,Transicoes_observadas,28,368,OK,16.5,16,12,288,-7.32,-64.67,14.17
+PCA_T2,Normal,Congelado_primeira,Accelerometer2RMS,Transicoes_observadas,28,462,OK,15.9375,16,12,352,-19.55,-89.44,6.02
+PCA_T2,Normal,Congelado_primeira,Current,Transicoes_observadas,28,230,OK,22.0,14,14,160,9.39,-22.95,22.93
+PCA_T2,Normal,Congelado_primeira,Pressure,Transicoes_observadas,28,28,OK,23.833333,6,22,0,16.73,16.26,18.29
+PCA_T2,Normal,Congelado_primeira,Temperature,Transicoes_observadas,28,232,OK,20.357142,14,14,161,9.8,-22.67,23.2
+PCA_T2,Normal,Congelado_primeira,Thermocouple,Transicoes_observadas,28,246,OK,20.533333,15,13,167,11.58,-22.13,25.58
+PCA_T2,Normal,Congelado_primeira,Voltage,Transicoes_observadas,28,122,OK,23.0,6,22,86,0.26,-17.06,7.32
+PCA_T2,Normal,Congelado_primeira,Volume Flow RateRMS,Transicoes_observadas,28,202,OK,22.083333,12,16,134,8.54,-18.58,19.98
+PCA_T2,Normal,Indisponivel_mediana,Accelerometer1RMS,Transicoes_observadas,28,198,OK,24.538461,13,15,158,5.34,-26.69,19.04
+PCA_T2,Normal,Indisponivel_mediana,Accelerometer2RMS,Transicoes_observadas,28,274,OK,17.857142,14,14,211,0.91,-41.29,17.28
+PCA_T2,Normal,Indisponivel_mediana,Current,Transicoes_observadas,28,186,OK,19.733333000000002,15,13,109,23.08,0.76,33.24
+PCA_T2,Normal,Indisponivel_mediana,Pressure,Transicoes_observadas,28,26,OK,19.0,5,23,0,14.94,14.66,15.92
+PCA_T2,Normal,Indisponivel_mediana,Temperature,Transicoes_observadas,28,616,OK,15.0,14,14,478,-49.91,-144.4,-16.61
+PCA_T2,Normal,Indisponivel_mediana,Thermocouple,Transicoes_observadas,28,386,OK,13.6875,16,12,280,-3.64,-59.22,16.62
+PCA_T2,Normal,Indisponivel_mediana,Voltage,Transicoes_observadas,28,108,OK,20.4,5,23,72,0.63,-13.81,6.37
+PCA_T2,Normal,Indisponivel_mediana,Volume Flow RateRMS,Transicoes_observadas,28,228,OK,19.428571,14,14,155,11.23,-20.04,24.16
+PCA_T2,Normal,Referencia,Nenhum,Transicoes_observadas,28,234,OK,19.928571,14,14,161,10.13,-22.32,23.42
+PCA_T2,Original,Congelado_primeira,Accelerometer1RMS,Transicoes_observadas,28,170,OK,29.888888,9,19,136,-3.6,-31.21,8.32
+PCA_T2,Original,Congelado_primeira,Accelerometer2RMS,Transicoes_observadas,28,262,OK,22.3,10,18,211,-12.99,-55.15,3.25
+PCA_T2,Original,Congelado_primeira,Current,Transicoes_observadas,28,62,OK,36.125,8,20,44,10.01,0.39,16.2
+PCA_T2,Original,Congelado_primeira,Pressure,Transicoes_observadas,28,18,OK,27.25,4,24,0,10.81,10.46,11.97
+PCA_T2,Original,Congelado_primeira,Temperature,Transicoes_observadas,28,82,OK,33.222222,9,19,54,11.64,0.05,18.47
+PCA_T2,Original,Congelado_primeira,Thermocouple,Transicoes_observadas,28,82,OK,33.333333,9,19,54,11.6,0.01,18.45
+PCA_T2,Original,Congelado_primeira,Voltage,Transicoes_observadas,28,36,OK,34.2,5,23,26,7.17,1.51,10.73
+PCA_T2,Original,Congelado_primeira,Volume Flow RateRMS,Transicoes_observadas,28,82,OK,33.333333,9,19,54,11.6,0.01,18.45
+PCA_T2,Original,Indisponivel_mediana,Accelerometer1RMS,Transicoes_observadas,28,506,OK,22.166666,12,16,434,-50.84,-136.93,-19.61
+PCA_T2,Original,Indisponivel_mediana,Accelerometer2RMS,Transicoes_observadas,28,488,OK,21.666666,12,16,418,-47.57,-130.5,-17.43
+PCA_T2,Original,Indisponivel_mediana,Current,Transicoes_observadas,28,72,OK,34.666666,9,19,32,15.62,8.32,21.13
+PCA_T2,Original,Indisponivel_mediana,Pressure,Transicoes_observadas,28,18,OK,27.25,4,24,0,10.81,10.46,11.97
+PCA_T2,Original,Indisponivel_mediana,Temperature,Transicoes_observadas,28,186,OK,28.3,10,18,128,1.22,-24.84,12.72
+PCA_T2,Original,Indisponivel_mediana,Thermocouple,Transicoes_observadas,28,128,OK,28.9,10,18,80,10.46,-6.2,18.88
+PCA_T2,Original,Indisponivel_mediana,Voltage,Transicoes_observadas,28,34,OK,34.2,5,23,24,7.56,2.3,10.99
+PCA_T2,Original,Indisponivel_mediana,Volume Flow RateRMS,Transicoes_observadas,28,68,OK,31.125,8,20,30,14.74,8.06,19.35
+PCA_T2,Original,Referencia,Nenhum,Transicoes_observadas,28,82,OK,33.333333,9,19,54,11.6,0.01,18.45

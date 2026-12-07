@@ -1,0 +1,15 @@
+Regime,experiment,Observacoes,Janelas_preenchidas
+Original,other/10.csv,1327,59
+Original,other/12.csv,1048,330
+Original,other/3.csv,1137,59
+Original,valve1/1.csv,1145,59
+Original,valve1/13.csv,1140,59
+Original,valve1/2.csv,1075,118
+Original,valve2/1.csv,1063,118
+Normal,other/10.csv,1327,59
+Normal,other/12.csv,1048,330
+Normal,other/3.csv,1137,59
+Normal,valve1/1.csv,1145,59
+Normal,valve1/13.csv,1140,59
+Normal,valve1/2.csv,1075,118
+Normal,valve2/1.csv,1063,118

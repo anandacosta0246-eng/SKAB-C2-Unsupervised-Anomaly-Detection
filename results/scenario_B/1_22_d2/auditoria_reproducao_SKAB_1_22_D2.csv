@@ -1,0 +1,3 @@
+Modelo,Regime,Sensor_retirado,Erro_maximo_treino,Erro_maximo_validacao,Previsoes_reproduzidas
+LSTM_Autoencoder,Original,Nenhum,2.5966359146201157e-08,6.567829757830879e-08,True
+LSTM_Autoencoder,Normal,Nenhum,0.0,2.220446049250313e-16,True

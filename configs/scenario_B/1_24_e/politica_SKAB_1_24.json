@@ -1,0 +1,49 @@
+{
+  "dataset": "SKAB V1",
+  "cenario": "B",
+  "particao": "validation",
+  "etapa": "1.24",
+  "regimes": [
+    "Original",
+    "Normal"
+  ],
+  "janela": 60,
+  "sensores": [
+    "Accelerometer1RMS",
+    "Accelerometer2RMS",
+    "Current",
+    "Pressure",
+    "Temperature",
+    "Thermocouple",
+    "Voltage",
+    "Volume Flow RateRMS"
+  ],
+  "observacoes": 15322,
+  "contribuicoes": 122576,
+  "novo_treinamento": false,
+  "nova_inferencia": false,
+  "recalibracao_limiar": false,
+  "teste_utilizado": false,
+  "modelo_final_selecionado": false,
+  "hashes_arquivos_fonte": {
+    "02_resultados_C2/08_experimento_normal/04_avaliacao_comparativa_1_20_E/previsoes_avaliadas_SKAB_1_20_E.csv": "ab2a2a4901085e1d67b047e1326e211d6052dbf0ad58b71127b7f387fe891f68",
+    "02_resultados_C2/06_modelos_nao_supervisionados/lstm_autoencoder_1_14/politica_LSTM_SKAB_1_14.json": "0b11f7792123e26cf71edb1cfee2a16bc0d89b13c8daa45a56af47cdd1141aa2",
+    "02_resultados_C2/06_modelos_nao_supervisionados/lstm_autoencoder_1_14/contribuicoes_sensores_LSTM_SKAB_1_14.csv": "2f27023c2d8b263ff0bf995bea1acaa1a88cbbbb49712ce087c66c6950b18575",
+    "02_resultados_C2/06_modelos_nao_supervisionados/lstm_autoencoder_1_14/diagnostico_sensores_LSTM_SKAB_1_14.csv": "a87346ba5182b8069a082c6a4bd73416c0815a2e2818725979fde183f270c7f1",
+    "02_resultados_C2/08_experimento_normal/03_lstm_1_20_D/politica_LSTM_Normal_SKAB_1_20_D.json": "2206c7f89f2e85156e39a4851ceb0789f5124a5e84915a7618eb25534f875f1f",
+    "02_resultados_C2/08_experimento_normal/03_lstm_1_20_D/contribuicoes_sensores_LSTM_Normal_SKAB_1_20_D.csv": "a91bcb63fb24ac4cd4d69c0b5daabe877635673d2379b6d43cb06aeba47aae72",
+    "02_resultados_C2/08_experimento_normal/03_lstm_1_20_D/diagnostico_sensores_LSTM_Normal_SKAB_1_20_D.csv": "91e11c72c99f06b26a4a6da1c21c447b77534a5a4432e27d42adf7343c7c55de"
+  },
+  "definicoes": {
+    "contribuicao": "MSE_sensor / 8",
+    "participacao_total": "100 * soma MSE_sensor / soma MSE todos sensores",
+    "razao_treino": "MSE_sensor / MSE medio de treino do sensor"
+  },
+  "limitacoes": [
+    "Decomposicao do erro de saida, nao atribuicao causal da entrada",
+    "Normalizacoes e redes diferem entre regimes",
+    "Janelas sobrepostas; nao sao amostras independentes",
+    "AP por sensor apenas diagnostica; nenhuma regra de decisao alterada",
+    "Faixas temporais alinhadas a CP1; nao comprovam antecedencia fisica"
+  ]
+}

@@ -1,0 +1,3 @@
+Regime,Janelas_treino,Observacoes_validacao,Atributos,P95_recalculado,Limiar_original,Erro_maximo_score_treino,Erro_maximo_score_validacao,Predicoes_identicas,SHA256_modelo,Amostra_global,Casos_locais,Observacoes_explicadas,Erro_maximo_aditividade,Base_SHAP
+Original,2054,7661,48,0.528000535975172,0.528000535975172,0.0,5.551115123125783e-17,True,5fdc6c879e76d6e44fdb1be66d634cdd054e9bcf34c3c63805796afd58e8242d,140,20,159,2.220446049250313e-16,0.41452705168165016
+Normal,1204,7661,48,0.5400498327014109,0.5400498327014109,0.0,5.551115123125783e-17,True,eee21591b6732e0b6dc1df26669461390c98e285be34bad44e52d0cd4a883dfc,140,22,160,2.220446049250313e-16,0.4452155855931379

@@ -1,0 +1,37 @@
+{
+    "dataset": "SKAB V1",
+    "cenario": "B",
+    "particao": "validation",
+    "modelos": [
+        "Isolation_Forest",
+        "PCA_T2",
+        "PCA_SPE",
+        "One_Class_SVM"
+    ],
+    "percentis": [
+        90,
+        95,
+        97.5,
+        99
+    ],
+    "configuracoes": 16,
+    "calibracao_exclusiva_no_treino": true,
+    "regra_predicao": "score > limiar",
+    "scores_originais_preservados": true,
+    "limiares_P95_reproduzidos": true,
+    "rotulos_usados_na_calibracao": false,
+    "rotulos_usados_na_avaliacao": true,
+    "novo_treinamento": false,
+    "persistencia_temporal_aplicada": false,
+    "avaliador_compartilhado": true,
+    "avaliador_modificado": false,
+    "hashes_conferidos": true,
+    "conversao_CP": "transicoes observadas",
+    "janela_ADD_NAB": "60s",
+    "cobertura_pct": 100,
+    "exposicao_normal_equivalente": "numero de observacoes normais vezes 1 segundo",
+    "natureza": "analise exploratoria de sensibilidade",
+    "limiar_final_selecionado": false,
+    "teste_utilizado": false,
+    "erros_temporais": []
+}

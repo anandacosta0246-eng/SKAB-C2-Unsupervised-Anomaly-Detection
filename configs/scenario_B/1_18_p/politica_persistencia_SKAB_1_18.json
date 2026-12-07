@@ -1,0 +1,52 @@
+{
+    "dataset": "SKAB V1",
+    "cenario": "B",
+    "particao": "validation",
+    "natureza": "investigacao exploratoria de desenvolvimento",
+    "modelos": 9,
+    "configuracoes": 54,
+    "regras": {
+        "Sem_filtro": [
+            1,
+            1
+        ],
+        "Consecutivas_2": [
+            2,
+            2
+        ],
+        "Consecutivas_3": [
+            3,
+            3
+        ],
+        "Consecutivas_5": [
+            5,
+            5
+        ],
+        "Votacao_2_de_3": [
+            2,
+            3
+        ],
+        "Votacao_3_de_5": [
+            3,
+            5
+        ]
+    },
+    "filtro_causal": true,
+    "alarme_retroativo": false,
+    "lacuna_maxima_s": 2,
+    "reinicio_em_novo_experimento": true,
+    "reinicio_em_lacunas_superiores_a_2s": true,
+    "historico_inicial": "sem sinalizacao ate completar N observacoes",
+    "limiares_alterados": false,
+    "novo_treinamento": false,
+    "teste_utilizado": false,
+    "modelo_original_preservado": true,
+    "regra_final_selecionada": false,
+    "conversao_CP": "transicoes observadas",
+    "janela_ADD_NAB": "60s",
+    "avaliador_modificado": false,
+    "cobertura_pct": 100,
+    "AP_ROC_AUC": "nao recalculadas sobre alarmes binarios",
+    "exposicao_normal_equivalente": "numero de amostras normais vezes 1 segundo",
+    "erros_avaliador_temporal": []
+}

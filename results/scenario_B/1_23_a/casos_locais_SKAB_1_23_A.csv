@@ -1,0 +1,43 @@
+Regime,experiment,row_id,Classe_resultado,Criterio
+Original,other/13.csv,499,TP,primeiro verdadeiro positivo
+Original,other/13.csv,39,FP,maior score entre falsos positivos
+Original,other/13.csv,725,FN,menor score entre FN
+Original,other/13.csv,419,TN,menor score entre TN
+Original,other/6.csv,600,TP,primeiro verdadeiro positivo
+Original,other/6.csv,977,FP,maior score entre falsos positivos
+Original,other/6.csv,573,FN,menor score entre FN
+Original,other/6.csv,270,TN,menor score entre TN
+Original,other/9.csv,587,TP,primeiro verdadeiro positivo
+Original,other/9.csv,975,FP,maior score entre falsos positivos
+Original,other/9.csv,574,FN,menor score entre FN
+Original,other/9.csv,1038,TN,menor score entre TN
+Original,valve1/15.csv,872,FN,menor score entre FN
+Original,valve1/15.csv,132,TN,menor score entre TN
+Original,valve1/3.csv,602,FN,menor score entre FN
+Original,valve1/3.csv,1139,TN,menor score entre TN
+Original,valve1/5.csv,594,FN,menor score entre FN
+Original,valve1/5.csv,533,TN,menor score entre TN
+Original,valve2/3.csv,581,FN,menor score entre FN
+Original,valve2/3.csv,974,TN,menor score entre TN
+Normal,other/13.csv,495,TP,primeiro verdadeiro positivo
+Normal,other/13.csv,7,FP,maior score entre falsos positivos
+Normal,other/13.csv,709,FN,menor score entre FN
+Normal,other/13.csv,419,TN,menor score entre TN
+Normal,other/6.csv,574,TP,primeiro verdadeiro positivo
+Normal,other/6.csv,4,FP,maior score entre falsos positivos
+Normal,other/6.csv,573,FN,menor score entre FN
+Normal,other/6.csv,270,TN,menor score entre TN
+Normal,other/9.csv,572,TP,primeiro verdadeiro positivo
+Normal,other/9.csv,4,FP,maior score entre falsos positivos
+Normal,other/9.csv,862,FN,menor score entre FN
+Normal,other/9.csv,57,TN,menor score entre TN
+Normal,valve1/15.csv,10,FP,maior score entre falsos positivos
+Normal,valve1/15.csv,872,FN,menor score entre FN
+Normal,valve1/15.csv,1149,TN,menor score entre TN
+Normal,valve1/3.csv,602,FN,menor score entre FN
+Normal,valve1/3.csv,1134,TN,menor score entre TN
+Normal,valve1/5.csv,9,FP,maior score entre falsos positivos
+Normal,valve1/5.csv,595,FN,menor score entre FN
+Normal,valve1/5.csv,533,TN,menor score entre TN
+Normal,valve2/3.csv,565,FN,menor score entre FN
+Normal,valve2/3.csv,480,TN,menor score entre TN

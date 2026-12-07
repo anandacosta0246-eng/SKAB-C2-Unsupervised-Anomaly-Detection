@@ -1,0 +1,88 @@
+{
+    "dataset": "SKAB V1",
+    "cenario": "B",
+    "natureza": "experimento complementar exclusivamente normal",
+    "selecao_assistida_por_rotulos_treino": true,
+    "abordagem_estritamente_nao_supervisionada": false,
+    "rotulos_como_preditores": false,
+    "treinamento_exclusivamente_normal": true,
+    "modelos_originais_preservados": true,
+    "parametros_originais_reutilizados": true,
+    "scores_originais_reproduzidos": true,
+    "sensores": [
+        "Accelerometer1RMS",
+        "Accelerometer2RMS",
+        "Current",
+        "Pressure",
+        "Temperature",
+        "Thermocouple",
+        "Voltage",
+        "Volume Flow RateRMS"
+    ],
+    "observacoes_normais_treino": 14176,
+    "janelas_normais_treino": 1204,
+    "janela": 60,
+    "atributos_temporais": 48,
+    "config_atributos_if": {
+        "ordem": "estatistica",
+        "dtype": "float64",
+        "ddof": 0,
+        "variacao_absoluta": true
+    },
+    "config_atributos_svm": {
+        "ordem": "sensor",
+        "dtype": "float64",
+        "ddof": 0,
+        "variacao_absoluta": true
+    },
+    "escalador_if": "StandardScaler_0",
+    "standard_scaler_if_ajustado_no_treino": true,
+    "standard_scaler_svm_ajustado_no_treino": true,
+    "isolation_forest": {
+        "arvores": 300,
+        "max_samples": 256,
+        "random_state": 42
+    },
+    "pca": {
+        "normalizacao_previa": "mediana_IQR",
+        "padronizacao_adicional": "StandardScaler",
+        "standard_scaler_ajustado_no_treino_normal": true,
+        "standard_scaler_reajustado_na_validacao": false,
+        "standard_scaler_salvo_com_modelo": true,
+        "amostras_ajuste_standard_scaler": 14176,
+        "retencao_minima": 0.95,
+        "componentes_retidos": 4,
+        "variancia_explicada": [
+            0.6408012381496366,
+            0.12896820688310498,
+            0.12482999915682078,
+            0.07356775872621593
+        ],
+        "variancia_total": 0.9681672029157783,
+        "modo_spe": "soma",
+        "svd_solver": "full"
+    },
+    "one_class_svm": {
+        "kernel": "rbf",
+        "nu": 0.05,
+        "gamma": "scale",
+        "vetores_suporte": 94
+    },
+    "percentil": 95,
+    "limiares": {
+        "Isolation_Forest": 0.5400498327014109,
+        "PCA_T2": 9.993720817584231,
+        "PCA_SPE": 0.8741614594155211,
+        "One_Class_SVM": -4.375419501687666
+    },
+    "calibracao_exclusiva_treino_normal": true,
+    "regra_predicao": "score > limiar",
+    "observacoes_validacao": 7661,
+    "cobertura_validacao_pct": 100,
+    "rotulos_validacao_carregados": false,
+    "avaliacao_rotulada_realizada": false,
+    "persistencia_temporal": false,
+    "teste_utilizado": false,
+    "anomaly_free_utilizado": false,
+    "sklearn_version": "1.6.1"
+}

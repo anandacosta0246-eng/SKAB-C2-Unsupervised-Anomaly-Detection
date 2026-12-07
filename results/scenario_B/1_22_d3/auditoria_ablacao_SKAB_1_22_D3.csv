@@ -1,0 +1,91 @@
+Modelo,Regime,Sensor,Fonte,Metricas_pontuais_OK,Eventos_OK,Referencia_OK,P95_recalculado
+Isolation_Forest,Normal,Accelerometer1RMS,D1,True,True,False,True
+Isolation_Forest,Normal,Accelerometer2RMS,D1,True,True,False,True
+Isolation_Forest,Normal,Current,D1,True,True,False,True
+Isolation_Forest,Normal,Nenhum,D1,True,True,True,False
+Isolation_Forest,Normal,Pressure,D1,True,True,False,True
+Isolation_Forest,Normal,Temperature,D1,True,True,False,True
+Isolation_Forest,Normal,Thermocouple,D1,True,True,False,True
+Isolation_Forest,Normal,Voltage,D1,True,True,False,True
+Isolation_Forest,Normal,Volume Flow RateRMS,D1,True,True,False,True
+Isolation_Forest,Original,Accelerometer1RMS,D1,True,True,False,True
+Isolation_Forest,Original,Accelerometer2RMS,D1,True,True,False,True
+Isolation_Forest,Original,Current,D1,True,True,False,True
+Isolation_Forest,Original,Nenhum,D1,True,True,True,False
+Isolation_Forest,Original,Pressure,D1,True,True,False,True
+Isolation_Forest,Original,Temperature,D1,True,True,False,True
+Isolation_Forest,Original,Thermocouple,D1,True,True,False,True
+Isolation_Forest,Original,Voltage,D1,True,True,False,True
+Isolation_Forest,Original,Volume Flow RateRMS,D1,True,True,False,True
+One_Class_SVM,Normal,Accelerometer1RMS,D1,True,True,False,True
+One_Class_SVM,Normal,Accelerometer2RMS,D1,True,True,False,True
+One_Class_SVM,Normal,Current,D1,True,True,False,True
+One_Class_SVM,Normal,Nenhum,D1,True,True,True,False
+One_Class_SVM,Normal,Pressure,D1,True,True,False,True
+One_Class_SVM,Normal,Temperature,D1,True,True,False,True
+One_Class_SVM,Normal,Thermocouple,D1,True,True,False,True
+One_Class_SVM,Normal,Voltage,D1,True,True,False,True
+One_Class_SVM,Normal,Volume Flow RateRMS,D1,True,True,False,True
+One_Class_SVM,Original,Accelerometer1RMS,D1,True,True,False,True
+One_Class_SVM,Original,Accelerometer2RMS,D1,True,True,False,True
+One_Class_SVM,Original,Current,D1,True,True,False,True
+One_Class_SVM,Original,Nenhum,D1,True,True,True,False
+One_Class_SVM,Original,Pressure,D1,True,True,False,True
+One_Class_SVM,Original,Temperature,D1,True,True,False,True
+One_Class_SVM,Original,Thermocouple,D1,True,True,False,True
+One_Class_SVM,Original,Voltage,D1,True,True,False,True
+One_Class_SVM,Original,Volume Flow RateRMS,D1,True,True,False,True
+PCA_SPE,Normal,Accelerometer1RMS,D1,True,True,False,True
+PCA_SPE,Normal,Accelerometer2RMS,D1,True,True,False,True
+PCA_SPE,Normal,Current,D1,True,True,False,True
+PCA_SPE,Normal,Nenhum,D1,True,True,True,False
+PCA_SPE,Normal,Pressure,D1,True,True,False,True
+PCA_SPE,Normal,Temperature,D1,True,True,False,True
+PCA_SPE,Normal,Thermocouple,D1,True,True,False,True
+PCA_SPE,Normal,Voltage,D1,True,True,False,True
+PCA_SPE,Normal,Volume Flow RateRMS,D1,True,True,False,True
+PCA_SPE,Original,Accelerometer1RMS,D1,True,True,False,True
+PCA_SPE,Original,Accelerometer2RMS,D1,True,True,False,True
+PCA_SPE,Original,Current,D1,True,True,False,True
+PCA_SPE,Original,Nenhum,D1,True,True,True,False
+PCA_SPE,Original,Pressure,D1,True,True,False,True
+PCA_SPE,Original,Temperature,D1,True,True,False,True
+PCA_SPE,Original,Thermocouple,D1,True,True,False,True
+PCA_SPE,Original,Voltage,D1,True,True,False,True
+PCA_SPE,Original,Volume Flow RateRMS,D1,True,True,False,True
+PCA_T2,Normal,Accelerometer1RMS,D1,True,True,False,True
+PCA_T2,Normal,Accelerometer2RMS,D1,True,True,False,True
+PCA_T2,Normal,Current,D1,True,True,False,True
+PCA_T2,Normal,Nenhum,D1,True,True,True,False
+PCA_T2,Normal,Pressure,D1,True,True,False,True
+PCA_T2,Normal,Temperature,D1,True,True,False,True
+PCA_T2,Normal,Thermocouple,D1,True,True,False,True
+PCA_T2,Normal,Voltage,D1,True,True,False,True
+PCA_T2,Normal,Volume Flow RateRMS,D1,True,True,False,True
+PCA_T2,Original,Accelerometer1RMS,D1,True,True,False,True
+PCA_T2,Original,Accelerometer2RMS,D1,True,True,False,True
+PCA_T2,Original,Current,D1,True,True,False,True
+PCA_T2,Original,Nenhum,D1,True,True,True,False
+PCA_T2,Original,Pressure,D1,True,True,False,True
+PCA_T2,Original,Temperature,D1,True,True,False,True
+PCA_T2,Original,Thermocouple,D1,True,True,False,True
+PCA_T2,Original,Voltage,D1,True,True,False,True
+PCA_T2,Original,Volume Flow RateRMS,D1,True,True,False,True
+LSTM_Autoencoder,Normal,Accelerometer1RMS,D2,True,True,False,True
+LSTM_Autoencoder,Normal,Accelerometer2RMS,D2,True,True,False,True
+LSTM_Autoencoder,Normal,Current,D2,True,True,False,True
+LSTM_Autoencoder,Normal,Nenhum,D2,True,True,True,False
+LSTM_Autoencoder,Normal,Pressure,D2,True,True,False,True
+LSTM_Autoencoder,Normal,Temperature,D2,True,True,False,True
+LSTM_Autoencoder,Normal,Thermocouple,D2,True,True,False,True
+LSTM_Autoencoder,Normal,Voltage,D2,True,True,False,True
+LSTM_Autoencoder,Normal,Volume Flow RateRMS,D2,True,True,False,True
+LSTM_Autoencoder,Original,Accelerometer1RMS,D2,True,True,False,True
+LSTM_Autoencoder,Original,Accelerometer2RMS,D2,True,True,False,True
+LSTM_Autoencoder,Original,Current,D2,True,True,False,True
+LSTM_Autoencoder,Original,Nenhum,D2,True,True,True,False
+LSTM_Autoencoder,Original,Pressure,D2,True,True,False,True
+LSTM_Autoencoder,Original,Temperature,D2,True,True,False,True
+LSTM_Autoencoder,Original,Thermocouple,D2,True,True,False,True
+LSTM_Autoencoder,Original,Voltage,D2,True,True,False,True
+LSTM_Autoencoder,Original,Volume Flow RateRMS,D2,True,True,False,True

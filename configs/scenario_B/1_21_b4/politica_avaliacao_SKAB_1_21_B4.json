@@ -1,0 +1,68 @@
+{
+    "dataset": "SKAB V1",
+    "cenario": "B",
+    "etapa": "1.21.B.4",
+    "particao": "validation",
+    "modelos": [
+        "Isolation_Forest",
+        "One_Class_SVM",
+        "LSTM_Autoencoder"
+    ],
+    "regimes": [
+        "Original",
+        "Normal"
+    ],
+    "comprimentos": [
+        30,
+        60,
+        120
+    ],
+    "configuracoes": 18,
+    "percentil": 95,
+    "limiares_ajustados_no_treino": true,
+    "limiares_auditados": 18,
+    "observacoes_por_configuracao": 7661,
+    "previsoes_totais": 137898,
+    "observacoes_normais": 4987,
+    "observacoes_anomalas": 2674,
+    "eventos": 7,
+    "changepoints": 28,
+    "cobertura_integral_pct": 100,
+    "preenchimento": "Repetir_primeira",
+    "passo_treino": 10,
+    "passo_validacao": 1,
+    "lacuna_maxima_s": 2,
+    "referencia_60_preservada": true,
+    "subconjunto_comum": {
+        "criterio": "historico completo simultaneamente nos tres comprimentos",
+        "observacoes": 6401,
+        "normais": 3870,
+        "anomalas": 2531,
+        "mesmos_ids_todas_configuracoes": true,
+        "metricas_temporais_calculadas": false
+    },
+    "avaliador_oficial": true,
+    "hashes_avaliador": {
+        "SKAB_V1_evaluation.py": "e45f6f6ce12ebce2dc33b28bdd643126675feb1d313cf7fc25ec6ca533b2711e",
+        "SKAB_V1_official_metrics.py": "9d08a1bc655a044d911c7bb8bf258c59d43949b81532c84f5754ca0bee6ac7e7",
+        "SKAB_V1_metric_config.json": "80a7c0ea00eecc3030c57425211d6a3901314fcc33111fad75d6d89f5fb77bc0"
+    },
+    "metodo_CP": "Transicoes_observadas",
+    "janela_ADD_NAB": "60s",
+    "metricas_temporais_particao_integral": true,
+    "antecedencia_candidata": {
+        "janela_anterior_s": 60,
+        "lacuna_maxima_s": 2,
+        "alarme_continuo_ate_CP1": true,
+        "precursor_fisico_confirmado": false
+    },
+    "FA_dia": "episodios por dia equivalente de observacoes normais",
+    "persistencia_temporal": false,
+    "rotulos_validacao_usados_na_avaliacao": true,
+    "novo_treinamento": false,
+    "teste_utilizado": false,
+    "comprimento_final_selecionado": false,
+    "natureza": "comparacao exploratoria",
+    "limitacao": "comprimento altera numero de janelas, sobreposicao, contaminacao, preenchimento e treinamento dos modelos",
+    "erros_temporais": []
+}

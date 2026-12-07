@@ -1,0 +1,74 @@
+{
+    "dataset": "SKAB V1",
+    "cenario": "B",
+    "etapa": "1.22.C",
+    "particao": "validation",
+    "modelos": [
+        "Isolation_Forest",
+        "PCA_T2",
+        "PCA_SPE",
+        "One_Class_SVM",
+        "LSTM_Autoencoder"
+    ],
+    "regimes": [
+        "Original",
+        "Normal"
+    ],
+    "sensores": [
+        "Accelerometer1RMS",
+        "Accelerometer2RMS",
+        "Current",
+        "Pressure",
+        "Temperature",
+        "Thermocouple",
+        "Voltage",
+        "Volume Flow RateRMS"
+    ],
+    "intervencoes": [
+        "Indisponivel_mediana",
+        "Congelado_primeira"
+    ],
+    "janela_observacoes": 60,
+    "pca_entrada_pontual": true,
+    "percentil": 95,
+    "configuracoes": 170,
+    "referencias": 10,
+    "configuracoes_com_intervencao": 160,
+    "previsoes_auditadas": 1302370,
+    "observacoes_por_configuracao": 7661,
+    "cobertura_pct": 100,
+    "metricas_pontuais_recalculadas": true,
+    "metricas_familias_conferidas": true,
+    "metricas_eventos_conferidas": true,
+    "limiares_preservados": true,
+    "novo_treinamento": false,
+    "nova_inferencia": false,
+    "teste_utilizado": false,
+    "persistencia_temporal": false,
+    "exclusao_efetiva_de_sensor": false,
+    "metodo_CP": "Transicoes_observadas",
+    "janela_ADD_NAB": "60s",
+    "avaliacoes_temporais_OK": 170,
+    "referencias_temporais_OK": 10,
+    "saturacoes_positivas": 11,
+    "saturacoes_negativas": 0,
+    "FA_dia": "episodios por dia equivalente de observacoes normais",
+    "media_robustez": "mesmo peso para cada sensor dentro de cada intervencao",
+    "pesos_de_falhas_industriais_utilizados": false,
+    "modelo_final_selecionado": false,
+    "sensores_para_exclusao_selecionados": false,
+    "hashes_avaliador": {
+        "SKAB_V1_evaluation.py": "e45f6f6ce12ebce2dc33b28bdd643126675feb1d313cf7fc25ec6ca533b2711e",
+        "SKAB_V1_official_metrics.py": "9d08a1bc655a044d911c7bb8bf258c59d43949b81532c84f5754ca0bee6ac7e7",
+        "SKAB_V1_metric_config.json": "80a7c0ea00eecc3030c57425211d6a3901314fcc33111fad75d6d89f5fb77bc0"
+    },
+    "erros_temporais": [],
+    "limitacoes": [
+        "Falhas artificiais durante todo o experimento",
+        "Um sensor modificado por configuracao",
+        "Modelos temporais avaliados com 60 observacoes",
+        "Atrasos medios condicionados aos eventos detectados",
+        "F1 elevado nao implica capacidade discriminativa",
+        "Escores podem variar mesmo com predicoes saturadas"
+    ]
+}

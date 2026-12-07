@@ -1,0 +1,51 @@
+{
+    "dataset": "SKAB V1",
+    "cenario": "B",
+    "etapa": "1.21.B.1",
+    "natureza": "preparacao para sensibilidade ao comprimento",
+    "regimes": [
+        "Original",
+        "Normal"
+    ],
+    "comprimentos": [
+        30,
+        60,
+        120
+    ],
+    "sensores": [
+        "Accelerometer1RMS",
+        "Accelerometer2RMS",
+        "Current",
+        "Pressure",
+        "Temperature",
+        "Thermocouple",
+        "Voltage",
+        "Volume Flow RateRMS"
+    ],
+    "passo_treino": 10,
+    "passo_validacao": 1,
+    "lacuna_maxima_s": 2,
+    "preenchimento": "Repetir_primeira",
+    "normalizacoes_anteriores_preservadas": true,
+    "novo_ajuste_normalizacao": false,
+    "janelas_60_reproduzidas": true,
+    "referencia_60_reutilizada": true,
+    "comprimentos_novos_salvos": [
+        30,
+        120
+    ],
+    "regime_normal": "selecao assistida pelos rotulos do treinamento",
+    "janelas_normais_sem_anomalias": true,
+    "janelas_atravessam_lacunas": false,
+    "informacao_futura_utilizada": false,
+    "alinhamento": "ultima_observacao_da_janela",
+    "observacoes_validacao": 7661,
+    "cobertura_validacao_pct": 100,
+    "rotulos_validacao_carregados": false,
+    "teste_utilizado": false,
+    "anomaly_free_utilizado": false,
+    "novo_treinamento": false,
+    "avaliacao_rotulada_realizada": false,
+    "comprimento_final_selecionado": false,
+    "limitacao": "comprimento altera numero de janelas, sobreposicao e quantidade de preenchimento"
+}

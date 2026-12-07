@@ -1,0 +1,813 @@
+{
+  "dataset": "SKAB V1",
+  "cenario": "B",
+  "etapa": "1.22.D.2",
+  "particao": "validation",
+  "modelos": [
+    "LSTM_Autoencoder"
+  ],
+  "regimes": [
+    "Original",
+    "Normal"
+  ],
+  "sensores_originais": [
+    "Accelerometer1RMS",
+    "Accelerometer2RMS",
+    "Current",
+    "Pressure",
+    "Temperature",
+    "Thermocouple",
+    "Voltage",
+    "Volume Flow RateRMS"
+  ],
+  "sensores_por_novo_modelo": 7,
+  "exclusao_efetiva": true,
+  "janela_observacoes": 60,
+  "percentil": 95,
+  "novos_ajustes": 16,
+  "novas_configuracoes": 16,
+  "referencias": 2,
+  "configuracoes_totais": 18,
+  "previsoes_totais": 137898,
+  "avaliacoes_temporais_OK": 18,
+  "erros_temporais": [],
+  "hashes_avaliador": {
+    "SKAB_V1_evaluation.py": "e45f6f6ce12ebce2dc33b28bdd643126675feb1d313cf7fc25ec6ca533b2711e",
+    "SKAB_V1_official_metrics.py": "9d08a1bc655a044d911c7bb8bf258c59d43949b81532c84f5754ca0bee6ac7e7",
+    "SKAB_V1_metric_config.json": "80a7c0ea00eecc3030c57425211d6a3901314fcc33111fad75d6d89f5fb77bc0"
+  },
+  "protocolo": {
+    "versao": 1,
+    "fontes_sha256": {
+      "Original": {
+        "t": "fa69dddacef95ae75b836b99c674c08cabfd263013efc8dfa7252e8dbe90314d",
+        "v": "54951354676e0150cdb6c9c749e67ad02ef03fc0efc5d3e6097d4e9ccd1ea66d",
+        "meta": "b9988e39d53c75927bd4c93357a6cdbf781175fdf333eeb282bb0553904063f7",
+        "modelo": "4a9a8aa192248dcb4bd4d21cfbb75b5c2e5a0922604773ad2ef4f3b5d6349cb4",
+        "pol": "0b11f7792123e26cf71edb1cfee2a16bc0d89b13c8daa45a56af47cdd1141aa2",
+        "st": "1729aed6f7ca8c5ce677f41412173f87c96467aedf2bf9410dd19c8b22509e71"
+      },
+      "Normal": {
+        "t": "08765832d9f3c496564d34127cea016761921262f5c7d7920e37d6ec689d2b50",
+        "v": "280f514a2d507fc2a43d29368cb24f7c35348908f1c46242a372c3dfefa86cd0",
+        "meta": "b9988e39d53c75927bd4c93357a6cdbf781175fdf333eeb282bb0553904063f7",
+        "modelo": "b6ee8fb5db95d7d38f90f8a034e79adac13e1098c16951cb6deed2827b61dac7",
+        "pol": "2206c7f89f2e85156e39a4851ceb0789f5124a5e84915a7618eb25534f875f1f",
+        "st": "95623bbeadd927081538f9f252a5aa6014c277f3500e8990d09e8736ea1d14b2"
+      },
+      "referencia": "ab2a2a4901085e1d67b047e1326e211d6052dbf0ad58b71127b7f387fe891f68",
+      "normal_meta": "04723d72bd069a54a4250b13c1bdba5c9f3438f030fefa81b5947ed4c4f41bf5"
+    },
+    "sensores": [
+      "Accelerometer1RMS",
+      "Accelerometer2RMS",
+      "Current",
+      "Pressure",
+      "Temperature",
+      "Thermocouple",
+      "Voltage",
+      "Volume Flow RateRMS"
+    ],
+    "regimes": [
+      "Original",
+      "Normal"
+    ],
+    "janela": 60,
+    "seed": 42,
+    "batch_size": 32,
+    "epocas_maximas": 200,
+    "patience": 25,
+    "learning_rate": 0.001,
+    "clipnorm": 1.0,
+    "monitoramento": [
+      "other/1.csv",
+      "other/11.csv",
+      "valve1/7.csv",
+      "valve1/9.csv"
+    ],
+    "percentil": 95,
+    "parametros": 64455
+  },
+  "normalizacao_robusta_preservada": true,
+  "normalizacao_interna_independente": false,
+  "selecao_normal_assistida_por_rotulos_treino": true,
+  "rotulos_validacao_usados_somente_na_avaliacao": true,
+  "teste_utilizado": false,
+  "persistencia_temporal": false,
+  "limiar_recalibrado_no_treino": true,
+  "score": "MSE medio dos sensores restantes e de toda a janela",
+  "sensores_finais_selecionados": false,
+  "limitacoes": [
+    "Ablacao altera a dimensao e a funcao de erro",
+    "Treino e limiar reajustados; nao e falha operacional",
+    "Uma seed; diferencas numericas por hardware",
+    "Avaliacao exploratoria na validacao",
+    "Normalizacao herdada do treino completo inclusive monitoramento interno"
+  ],
+  "registros_treinamento": [
+    {
+      "Regime": "Original",
+      "Sensor_retirado": "Pressure",
+      "Novo_treinamento": true,
+      "Sensores": [
+        "Accelerometer1RMS",
+        "Accelerometer2RMS",
+        "Current",
+        "Temperature",
+        "Thermocouple",
+        "Voltage",
+        "Volume Flow RateRMS"
+      ],
+      "Parametros_treinaveis": 64455,
+      "Melhor_epoca": 196,
+      "Epocas_internas": 200,
+      "Menor_val_loss": 0.11963886022567749,
+      "Loss_inicial": 0.2229088991880417,
+      "Loss_final": 0.10867435485124588,
+      "Janelas_ajuste_interno": 1664,
+      "Janelas_monitoramento": 390,
+      "sha256_scores": "140c0bbdae8a132e8b58b87a9871ddf046059c2d167b14a6b60728dab7679ee6",
+      "sha256_modelo": "e4f110af8af0c97240b4b2be269bb93aec016afc1e839fd63922bb2220ff73df",
+      "sha256_hist_interno": "f8fc0c78ec226ae4aed69b4a279e5e8c51ed66cca0e733e096fe67c8a2a54015",
+      "sha256_hist_final": "f56e69b1d50a8894d5630e418423f51ad5cf18fbcf2882853a659eb03638edbb",
+      "ambiente_interno": {
+        "tensorflow": "2.21.0",
+        "keras": "3.13.2",
+        "gpus": [],
+        "determinismo_solicitado": true
+      },
+      "ambiente_final": {
+        "tensorflow": "2.21.0",
+        "keras": "3.13.2",
+        "gpus": [],
+        "determinismo_solicitado": true
+      },
+      "ambiente_inferencia": {
+        "tensorflow": "2.21.0",
+        "keras": "3.13.2",
+        "gpus": [],
+        "determinismo_solicitado": true
+      }
+    },
+    {
+      "Regime": "Normal",
+      "Sensor_retirado": "Pressure",
+      "Novo_treinamento": true,
+      "Sensores": [
+        "Accelerometer1RMS",
+        "Accelerometer2RMS",
+        "Current",
+        "Temperature",
+        "Thermocouple",
+        "Voltage",
+        "Volume Flow RateRMS"
+      ],
+      "Parametros_treinaveis": 64455,
+      "Melhor_epoca": 179,
+      "Epocas_internas": 200,
+      "Menor_val_loss": 0.1300382912158966,
+      "Loss_inicial": 0.2081870585680008,
+      "Loss_final": 0.1119016483426094,
+      "Janelas_ajuste_interno": 973,
+      "Janelas_monitoramento": 231,
+      "sha256_scores": "7eecc5d8cd4eea5382250f075005a52f5f4371ccd759eb0dfbfad58c87884890",
+      "sha256_modelo": "653eb709af0ba531589fd320dc6a44587567bd05a110eaeb11021035c3309445",
+      "sha256_hist_interno": "1c50ae006d9d2e8c75c77214e8486e27d411541e3d02f0f70193be3387c2be9e",
+      "sha256_hist_final": "b92f964f5014fae7a8ecf300db0249f1fffe4ff59cbf3338e77047b7e3e03837",
+      "ambiente_interno": {
+        "tensorflow": "2.21.0",
+        "keras": "3.13.2",
+        "gpus": [],
+        "determinismo_solicitado": true
+      },
+      "ambiente_final": {
+        "tensorflow": "2.21.0",
+        "keras": "3.13.2",
+        "gpus": [],
+        "determinismo_solicitado": true
+      },
+      "ambiente_inferencia": {
+        "tensorflow": "2.21.0",
+        "keras": "3.13.2",
+        "gpus": [],
+        "determinismo_solicitado": true
+      }
+    },
+    {
+      "Regime": "Original",
+      "Sensor_retirado": "Voltage",
+      "Novo_treinamento": true,
+      "Sensores": [
+        "Accelerometer1RMS",
+        "Accelerometer2RMS",
+        "Current",
+        "Pressure",
+        "Temperature",
+        "Thermocouple",
+        "Volume Flow RateRMS"
+      ],
+      "Parametros_treinaveis": 64455,
+      "Melhor_epoca": 182,
+      "Epocas_internas": 200,
+      "Menor_val_loss": 0.10349620878696442,
+      "Loss_inicial": 0.20578332245349884,
+      "Loss_final": 0.09038077294826508,
+      "Janelas_ajuste_interno": 1664,
+      "Janelas_monitoramento": 390,
+      "sha256_scores": "50b0ee08deeb903bd3383fcaf27d6bd562d52c08013facfd25c635d986ccca27",
+      "sha256_modelo": "4cbd8ce8a71487922fac523fe147f0fc47cb758e512b3be9a908c39721a8f7c8",
+      "sha256_hist_interno": "86c3bf0703aafadda6b7b743b9c711680f9ef911f8f7538274bba2d65786b0bf",
+      "sha256_hist_final": "213ccdb3a25a87e42eaddb7c26e5d08be16ee3360c0f682e7ecb7e40f1ee2093",
+      "ambiente_interno": {
+        "tensorflow": "2.21.0",
+        "keras": "3.13.2",
+        "gpus": [],
+        "determinismo_solicitado": true
+      },
+      "ambiente_final": {
+        "tensorflow": "2.21.0",
+        "keras": "3.13.2",
+        "gpus": [],
+        "determinismo_solicitado": true
+      },
+      "ambiente_inferencia": {
+        "tensorflow": "2.21.0",
+        "keras": "3.13.2",
+        "gpus": [],
+        "determinismo_solicitado": true
+      }
+    },
+    {
+      "Regime": "Normal",
+      "Sensor_retirado": "Voltage",
+      "Novo_treinamento": true,
+      "Sensores": [
+        "Accelerometer1RMS",
+        "Accelerometer2RMS",
+        "Current",
+        "Pressure",
+        "Temperature",
+        "Thermocouple",
+        "Volume Flow RateRMS"
+      ],
+      "Parametros_treinaveis": 64455,
+      "Melhor_epoca": 195,
+      "Epocas_internas": 200,
+      "Menor_val_loss": 0.11050444841384888,
+      "Loss_inicial": 0.18466000258922577,
+      "Loss_final": 0.0931757315993309,
+      "Janelas_ajuste_interno": 973,
+      "Janelas_monitoramento": 231,
+      "sha256_scores": "42afd13dfd785f16b9f5a96a88859194730b8126b87251ebe13d8fd24964c0f7",
+      "sha256_modelo": "ab6ac06079b90f25e3a852bd6595c49e107f632d1b5348116b98d041e2621e7b",
+      "sha256_hist_interno": "ffd0061793fbfe557f76a30f245a500b6dc51c532f0c70fabb0a553f43f71037",
+      "sha256_hist_final": "12d8cd93cb4153232f3461eefe9d2aa5027ffb93e901732629905db209fb62b2",
+      "ambiente_interno": {
+        "tensorflow": "2.21.0",
+        "keras": "3.13.2",
+        "gpus": [],
+        "determinismo_solicitado": true
+      },
+      "ambiente_final": {
+        "tensorflow": "2.21.0",
+        "keras": "3.13.2",
+        "gpus": [],
+        "determinismo_solicitado": true
+      },
+      "ambiente_inferencia": {
+        "tensorflow": "2.21.0",
+        "keras": "3.13.2",
+        "gpus": [],
+        "determinismo_solicitado": true
+      }
+    },
+    {
+      "Regime": "Original",
+      "Sensor_retirado": "Accelerometer1RMS",
+      "Novo_treinamento": true,
+      "Sensores": [
+        "Accelerometer2RMS",
+        "Current",
+        "Pressure",
+        "Temperature",
+        "Thermocouple",
+        "Voltage",
+        "Volume Flow RateRMS"
+      ],
+      "Parametros_treinaveis": 64455,
+      "Melhor_epoca": 186,
+      "Epocas_internas": 200,
+      "Menor_val_loss": 0.21268436312675476,
+      "Loss_inicial": 0.28053876757621765,
+      "Loss_final": 0.1896313726902008,
+      "Janelas_ajuste_interno": 1664,
+      "Janelas_monitoramento": 390,
+      "sha256_scores": "dff3030980d55a17d65733a6f492697827d07ae7326a190efb73efb302bd8f26",
+      "sha256_modelo": "ececbd26a6f3b721b8bfd7494cf7a44aabcc90d7aa38a871bc0911e85e95880a",
+      "sha256_hist_interno": "2a0906d6fb06ca4f678e60c2db1f563bcaf9b8613b8fd188986d7bb3fc1c8465",
+      "sha256_hist_final": "7a0297fbf6d786ecddc0ab42a7805b3ae2f40054d72881c29ffa860ad8e7e080",
+      "ambiente_interno": {
+        "tensorflow": "2.21.0",
+        "keras": "3.13.2",
+        "gpus": [],
+        "determinismo_solicitado": true
+      },
+      "ambiente_final": {
+        "tensorflow": "2.21.0",
+        "keras": "3.13.2",
+        "gpus": [],
+        "determinismo_solicitado": true
+      },
+      "ambiente_inferencia": {
+        "tensorflow": "2.21.0",
+        "keras": "3.13.2",
+        "gpus": [],
+        "determinismo_solicitado": true
+      }
+    },
+    {
+      "Regime": "Normal",
+      "Sensor_retirado": "Accelerometer1RMS",
+      "Novo_treinamento": true,
+      "Sensores": [
+        "Accelerometer2RMS",
+        "Current",
+        "Pressure",
+        "Temperature",
+        "Thermocouple",
+        "Voltage",
+        "Volume Flow RateRMS"
+      ],
+      "Parametros_treinaveis": 64455,
+      "Melhor_epoca": 150,
+      "Epocas_internas": 175,
+      "Menor_val_loss": 0.2251358926296234,
+      "Loss_inicial": 0.2844174802303314,
+      "Loss_final": 0.1990499198436737,
+      "Janelas_ajuste_interno": 973,
+      "Janelas_monitoramento": 231,
+      "sha256_scores": "d4f2cbc8369726c07f280f314ca7185d78c530c9e5e4eb92556623ee6cdba121",
+      "sha256_modelo": "7dffa857d25477905b6d840a3efa65d8e80e2766055b63f7c35b3c37e599f449",
+      "sha256_hist_interno": "8dcbaccc77b6e1f4cb17c1188767bbc35262365a34d653cd8bd876b4782f97ad",
+      "sha256_hist_final": "e9798a3336bce619435e92c251470e6f3eb9ba9d7dc613ac6cb10e8df3db7edb",
+      "ambiente_interno": {
+        "tensorflow": "2.21.0",
+        "keras": "3.13.2",
+        "gpus": [],
+        "determinismo_solicitado": true
+      },
+      "ambiente_final": {
+        "tensorflow": "2.21.0",
+        "keras": "3.13.2",
+        "gpus": [],
+        "determinismo_solicitado": true
+      },
+      "ambiente_inferencia": {
+        "tensorflow": "2.21.0",
+        "keras": "3.13.2",
+        "gpus": [],
+        "determinismo_solicitado": true
+      }
+    },
+    {
+      "Regime": "Original",
+      "Sensor_retirado": "Accelerometer2RMS",
+      "Novo_treinamento": true,
+      "Sensores": [
+        "Accelerometer1RMS",
+        "Current",
+        "Pressure",
+        "Temperature",
+        "Thermocouple",
+        "Voltage",
+        "Volume Flow RateRMS"
+      ],
+      "Parametros_treinaveis": 64455,
+      "Melhor_epoca": 178,
+      "Epocas_internas": 200,
+      "Menor_val_loss": 0.21149320900440216,
+      "Loss_inicial": 0.283044695854187,
+      "Loss_final": 0.191084086894989,
+      "Janelas_ajuste_interno": 1664,
+      "Janelas_monitoramento": 390,
+      "sha256_scores": "486ab4d273ec3ab30e46868a1fd100530f66ad65ba5d91262641d65675156dc9",
+      "sha256_modelo": "37b71a7ec330cc52c0b27ce240ea87f623139c4e8d63a282e680be9922816ee2",
+      "sha256_hist_interno": "950440f2bfc59c81e6fe3c535954ebf2fba3374c885d4656832e4ab977364b76",
+      "sha256_hist_final": "a527c0715beae4cd3fc0ef1e5b6a8125ae69c4abfb5a3f37597ddeb9f37dd08f",
+      "ambiente_interno": {
+        "tensorflow": "2.21.0",
+        "keras": "3.13.2",
+        "gpus": [],
+        "determinismo_solicitado": true
+      },
+      "ambiente_final": {
+        "tensorflow": "2.21.0",
+        "keras": "3.13.2",
+        "gpus": [],
+        "determinismo_solicitado": true
+      },
+      "ambiente_inferencia": {
+        "tensorflow": "2.21.0",
+        "keras": "3.13.2",
+        "gpus": [],
+        "determinismo_solicitado": true
+      }
+    },
+    {
+      "Regime": "Normal",
+      "Sensor_retirado": "Accelerometer2RMS",
+      "Novo_treinamento": true,
+      "Sensores": [
+        "Accelerometer1RMS",
+        "Current",
+        "Pressure",
+        "Temperature",
+        "Thermocouple",
+        "Voltage",
+        "Volume Flow RateRMS"
+      ],
+      "Parametros_treinaveis": 64455,
+      "Melhor_epoca": 192,
+      "Epocas_internas": 200,
+      "Menor_val_loss": 0.22543226182460785,
+      "Loss_inicial": 0.28552085161209106,
+      "Loss_final": 0.19776716828346252,
+      "Janelas_ajuste_interno": 973,
+      "Janelas_monitoramento": 231,
+      "sha256_scores": "1e6432c95336f9ac0fc1a0b14138217d8be86ca11ecbe19d503e3213a10d863b",
+      "sha256_modelo": "7f00d7d57eb455d522474772cd1cb3cea6d9f3ab700c7c73349b82a35fe13169",
+      "sha256_hist_interno": "4f4deff504fa9ceb1f44df863ba98afe1ca1f07832944239e140bf4baa2bb443",
+      "sha256_hist_final": "52a6f90cb74b3f6ada9cdb481068c76267e80d556136831db00123c7b40062fa",
+      "ambiente_interno": {
+        "tensorflow": "2.21.0",
+        "keras": "3.13.2",
+        "gpus": [],
+        "determinismo_solicitado": true
+      },
+      "ambiente_final": {
+        "tensorflow": "2.21.0",
+        "keras": "3.13.2",
+        "gpus": [],
+        "determinismo_solicitado": true
+      },
+      "ambiente_inferencia": {
+        "tensorflow": "2.21.0",
+        "keras": "3.13.2",
+        "gpus": [],
+        "determinismo_solicitado": true
+      }
+    },
+    {
+      "Regime": "Original",
+      "Sensor_retirado": "Current",
+      "Novo_treinamento": true,
+      "Sensores": [
+        "Accelerometer1RMS",
+        "Accelerometer2RMS",
+        "Pressure",
+        "Temperature",
+        "Thermocouple",
+        "Voltage",
+        "Volume Flow RateRMS"
+      ],
+      "Parametros_treinaveis": 64455,
+      "Melhor_epoca": 193,
+      "Epocas_internas": 200,
+      "Menor_val_loss": 0.1933802217245102,
+      "Loss_inicial": 0.27877578139305115,
+      "Loss_final": 0.1725921332836151,
+      "Janelas_ajuste_interno": 1664,
+      "Janelas_monitoramento": 390,
+      "sha256_scores": "ec20074a44c636e70082f654327785984de5b7db71e7dd6a38880dcad96b0332",
+      "sha256_modelo": "8eaed5c3f71797a3d2cd4a3ebc94fcceefe0b81b27eace130b6430eb0fca0abc",
+      "sha256_hist_interno": "403526e82c1ca260d4700ac80a7c569f83db1cf6d30d15abb072df42a73e4735",
+      "sha256_hist_final": "324789fa98b03c3ded596d2852034b7beb78a7330712ddfeb1d3867210d06b28",
+      "ambiente_interno": {
+        "tensorflow": "2.21.0",
+        "keras": "3.13.2",
+        "gpus": [],
+        "determinismo_solicitado": true
+      },
+      "ambiente_final": {
+        "tensorflow": "2.21.0",
+        "keras": "3.13.2",
+        "gpus": [],
+        "determinismo_solicitado": true
+      },
+      "ambiente_inferencia": {
+        "tensorflow": "2.21.0",
+        "keras": "3.13.2",
+        "gpus": [],
+        "determinismo_solicitado": true
+      }
+    },
+    {
+      "Regime": "Normal",
+      "Sensor_retirado": "Current",
+      "Novo_treinamento": true,
+      "Sensores": [
+        "Accelerometer1RMS",
+        "Accelerometer2RMS",
+        "Pressure",
+        "Temperature",
+        "Thermocouple",
+        "Voltage",
+        "Volume Flow RateRMS"
+      ],
+      "Parametros_treinaveis": 64455,
+      "Melhor_epoca": 94,
+      "Epocas_internas": 119,
+      "Menor_val_loss": 0.20846843719482422,
+      "Loss_inicial": 0.2631244957447052,
+      "Loss_final": 0.18879684805870056,
+      "Janelas_ajuste_interno": 973,
+      "Janelas_monitoramento": 231,
+      "sha256_scores": "753ec53ee444278cddde5fadb837982486f7b1cf6c43216f1e7e1615df80d4ec",
+      "sha256_modelo": "cfd8af2f5b59df15a3880438079b6d4f324ccea38d99e61f4e2587f19165ab6f",
+      "sha256_hist_interno": "b77194c0934f6cf6bff86790bc036144469df7ff3d44365863ea15003ff81e0e",
+      "sha256_hist_final": "1a27418b7b90c69564b2ace48ef94311c43b0b1d2de31e1e19772fe11a50ca56",
+      "ambiente_interno": {
+        "tensorflow": "2.21.0",
+        "keras": "3.13.2",
+        "gpus": [],
+        "determinismo_solicitado": true
+      },
+      "ambiente_final": {
+        "tensorflow": "2.21.0",
+        "keras": "3.13.2",
+        "gpus": [],
+        "determinismo_solicitado": true
+      },
+      "ambiente_inferencia": {
+        "tensorflow": "2.21.0",
+        "keras": "3.13.2",
+        "gpus": [],
+        "determinismo_solicitado": true
+      }
+    },
+    {
+      "Regime": "Original",
+      "Sensor_retirado": "Temperature",
+      "Novo_treinamento": true,
+      "Sensores": [
+        "Accelerometer1RMS",
+        "Accelerometer2RMS",
+        "Current",
+        "Pressure",
+        "Thermocouple",
+        "Voltage",
+        "Volume Flow RateRMS"
+      ],
+      "Parametros_treinaveis": 64455,
+      "Melhor_epoca": 190,
+      "Epocas_internas": 200,
+      "Menor_val_loss": 0.20762963593006134,
+      "Loss_inicial": 0.30205947160720825,
+      "Loss_final": 0.1909535676240921,
+      "Janelas_ajuste_interno": 1664,
+      "Janelas_monitoramento": 390,
+      "sha256_scores": "186b326145fb38bf16deeee0dfad63191a3a5e8f92bb80c90c8db2d3bd78a7d7",
+      "sha256_modelo": "d6829dfc5c912f3a34dcf47db5cc13e815fffa142c365aed1a61b6ffea4eac55",
+      "sha256_hist_interno": "5491fe2b14eef658ae7a5a8deb06c758e4a6968c71dbbcbe559a6cde24fc94dd",
+      "sha256_hist_final": "887220a1254da0fa17702e7a5d7576e325e77ead3e1c091968f8e542d6d1e1eb",
+      "ambiente_interno": {
+        "tensorflow": "2.21.0",
+        "keras": "3.13.2",
+        "gpus": [],
+        "determinismo_solicitado": true
+      },
+      "ambiente_final": {
+        "tensorflow": "2.21.0",
+        "keras": "3.13.2",
+        "gpus": [],
+        "determinismo_solicitado": true
+      },
+      "ambiente_inferencia": {
+        "tensorflow": "2.21.0",
+        "keras": "3.13.2",
+        "gpus": [],
+        "determinismo_solicitado": true
+      }
+    },
+    {
+      "Regime": "Normal",
+      "Sensor_retirado": "Temperature",
+      "Novo_treinamento": true,
+      "Sensores": [
+        "Accelerometer1RMS",
+        "Accelerometer2RMS",
+        "Current",
+        "Pressure",
+        "Thermocouple",
+        "Voltage",
+        "Volume Flow RateRMS"
+      ],
+      "Parametros_treinaveis": 64455,
+      "Melhor_epoca": 159,
+      "Epocas_internas": 184,
+      "Menor_val_loss": 0.21884486079216003,
+      "Loss_inicial": 0.2819706201553345,
+      "Loss_final": 0.19612669944763184,
+      "Janelas_ajuste_interno": 973,
+      "Janelas_monitoramento": 231,
+      "sha256_scores": "d6862c9959a1d990af60e181788eceadd9443ac2f28b9882dcad2c6c37639492",
+      "sha256_modelo": "3725acb0e340ab6b8fe569f9add6be411d6299110f27df1ceed9178be1ac03f6",
+      "sha256_hist_interno": "bf628dfcb513f1a29d9f6b1a0954bf33903853be12b77a162173912819379e7d",
+      "sha256_hist_final": "00bb5b8e850a2055df88dbd1edf3fe0170526c0765f09e2182aa59ff350d3ac7",
+      "ambiente_interno": {
+        "tensorflow": "2.21.0",
+        "keras": "3.13.2",
+        "gpus": [],
+        "determinismo_solicitado": true
+      },
+      "ambiente_final": {
+        "tensorflow": "2.21.0",
+        "keras": "3.13.2",
+        "gpus": [],
+        "determinismo_solicitado": true
+      },
+      "ambiente_inferencia": {
+        "tensorflow": "2.21.0",
+        "keras": "3.13.2",
+        "gpus": [],
+        "determinismo_solicitado": true
+      }
+    },
+    {
+      "Regime": "Original",
+      "Sensor_retirado": "Thermocouple",
+      "Novo_treinamento": true,
+      "Sensores": [
+        "Accelerometer1RMS",
+        "Accelerometer2RMS",
+        "Current",
+        "Pressure",
+        "Temperature",
+        "Voltage",
+        "Volume Flow RateRMS"
+      ],
+      "Parametros_treinaveis": 64455,
+      "Melhor_epoca": 196,
+      "Epocas_internas": 200,
+      "Menor_val_loss": 0.20620882511138916,
+      "Loss_inicial": 0.3048739433288574,
+      "Loss_final": 0.1868332326412201,
+      "Janelas_ajuste_interno": 1664,
+      "Janelas_monitoramento": 390,
+      "sha256_scores": "bfdf9a8f4d253fcd45d2190ae3729fb42f65ed16ff762f3f4b10ca7512df9135",
+      "sha256_modelo": "419c46ff2914f73720cdcefa303b29d9634f524a1bf25e58f649149bc4af8233",
+      "sha256_hist_interno": "27581164d19f09aca06e6957bdf16b5c6411b5ad317b53adb84db45ae2c043e0",
+      "sha256_hist_final": "be71d55c5be4aca0b31ca8d8e82a6aac5e22395153c67a671dfa8ad3f17b4d32",
+      "ambiente_interno": {
+        "tensorflow": "2.21.0",
+        "keras": "3.13.2",
+        "gpus": [],
+        "determinismo_solicitado": true
+      },
+      "ambiente_final": {
+        "tensorflow": "2.21.0",
+        "keras": "3.13.2",
+        "gpus": [],
+        "determinismo_solicitado": true
+      },
+      "ambiente_inferencia": {
+        "tensorflow": "2.21.0",
+        "keras": "3.13.2",
+        "gpus": [],
+        "determinismo_solicitado": true
+      }
+    },
+    {
+      "Regime": "Normal",
+      "Sensor_retirado": "Thermocouple",
+      "Novo_treinamento": true,
+      "Sensores": [
+        "Accelerometer1RMS",
+        "Accelerometer2RMS",
+        "Current",
+        "Pressure",
+        "Temperature",
+        "Voltage",
+        "Volume Flow RateRMS"
+      ],
+      "Parametros_treinaveis": 64455,
+      "Melhor_epoca": 152,
+      "Epocas_internas": 177,
+      "Menor_val_loss": 0.2204378843307495,
+      "Loss_inicial": 0.28633785247802734,
+      "Loss_final": 0.19852884113788605,
+      "Janelas_ajuste_interno": 973,
+      "Janelas_monitoramento": 231,
+      "sha256_scores": "5bff9a2e6b116855ac634ec8f37404a41771c55cf28d5848d05a0794714bb9d4",
+      "sha256_modelo": "75ff48334265a74d629bd5d50b67dbd230571832741c9a1ea11e83d74c5efc86",
+      "sha256_hist_interno": "d60d64ca4357e4e6082759f744aa33e80f11ebe9c85ccc7e8155c8b6c9f4d36d",
+      "sha256_hist_final": "fc91086e02ad738f885cecbf5b08b428788e413a8bfde65e958a558873df5826",
+      "ambiente_interno": {
+        "tensorflow": "2.21.0",
+        "keras": "3.13.2",
+        "gpus": [],
+        "determinismo_solicitado": true
+      },
+      "ambiente_final": {
+        "tensorflow": "2.21.0",
+        "keras": "3.13.2",
+        "gpus": [],
+        "determinismo_solicitado": true
+      },
+      "ambiente_inferencia": {
+        "tensorflow": "2.21.0",
+        "keras": "3.13.2",
+        "gpus": [],
+        "determinismo_solicitado": true
+      }
+    },
+    {
+      "Regime": "Original",
+      "Sensor_retirado": "Volume Flow RateRMS",
+      "Novo_treinamento": true,
+      "Sensores": [
+        "Accelerometer1RMS",
+        "Accelerometer2RMS",
+        "Current",
+        "Pressure",
+        "Temperature",
+        "Thermocouple",
+        "Voltage"
+      ],
+      "Parametros_treinaveis": 64455,
+      "Melhor_epoca": 178,
+      "Epocas_internas": 200,
+      "Menor_val_loss": 0.21223969757556915,
+      "Loss_inicial": 0.3100205659866333,
+      "Loss_final": 0.19101105630397797,
+      "Janelas_ajuste_interno": 1664,
+      "Janelas_monitoramento": 390,
+      "sha256_scores": "a724eac4c521b4fce6ef8fcd46cc4647d55448b8b8aa541edcf80e040107dd5e",
+      "sha256_modelo": "d4bbedcdadfe4e057dfdf6dbffc2e7df4bf8ebf7765f1fe03e4991b01b86ea6d",
+      "sha256_hist_interno": "2bdbbf13c89ef6516f4473670e9e8db47b1011f0f5cd1a5e581de4db8dac0181",
+      "sha256_hist_final": "ca64e556b311fd7ac021182897b500fa52c7d27fc471672b8864e175e26e3f74",
+      "ambiente_interno": {
+        "tensorflow": "2.21.0",
+        "keras": "3.13.2",
+        "gpus": [],
+        "determinismo_solicitado": true
+      },
+      "ambiente_final": {
+        "tensorflow": "2.21.0",
+        "keras": "3.13.2",
+        "gpus": [],
+        "determinismo_solicitado": true
+      },
+      "ambiente_inferencia": {
+        "tensorflow": "2.21.0",
+        "keras": "3.13.2",
+        "gpus": [],
+        "determinismo_solicitado": true
+      }
+    },
+    {
+      "Regime": "Normal",
+      "Sensor_retirado": "Volume Flow RateRMS",
+      "Novo_treinamento": true,
+      "Sensores": [
+        "Accelerometer1RMS",
+        "Accelerometer2RMS",
+        "Current",
+        "Pressure",
+        "Temperature",
+        "Thermocouple",
+        "Voltage"
+      ],
+      "Parametros_treinaveis": 64455,
+      "Melhor_epoca": 132,
+      "Epocas_internas": 157,
+      "Menor_val_loss": 0.22670388221740723,
+      "Loss_inicial": 0.29205259680747986,
+      "Loss_final": 0.20123422145843506,
+      "Janelas_ajuste_interno": 973,
+      "Janelas_monitoramento": 231,
+      "sha256_scores": "9e9317399a589e2d6d59dc7b46f80b75cc8c4975ec6d1795ab672c0137eaa785",
+      "sha256_modelo": "547514d38282ff27e084cd141a0a9d2047906a386c9c50001992ab283c817631",
+      "sha256_hist_interno": "78c5647cfb195b32d7cca318a0fdab886385cdc4c247baf0ab37c0c8a9163320",
+      "sha256_hist_final": "92333b5fd5ea6f0c29d877eaa0225dfacb6f8c2d1a6ccc0b74f88a8be7c05f0c",
+      "ambiente_interno": {
+        "tensorflow": "2.21.0",
+        "keras": "3.13.2",
+        "gpus": [],
+        "determinismo_solicitado": true
+      },
+      "ambiente_final": {
+        "tensorflow": "2.21.0",
+        "keras": "3.13.2",
+        "gpus": [],
+        "determinismo_solicitado": true
+      },
+      "ambiente_inferencia": {
+        "tensorflow": "2.21.0",
+        "keras": "3.13.2",
+        "gpus": [],
+        "determinismo_solicitado": true
+      }
+    }
+  ]
+}

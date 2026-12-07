@@ -1,0 +1,953 @@
+Modelo,Regime,Intervencao,Sensor,experiment,Evento_detectado,TP_evento,Atraso_s,Episodios_falsos,Episodios_falsos_estritos,Exposicao_normal_s
+Isolation_Forest,Normal,Congelado_primeira,Accelerometer1RMS,other/13.csv,True,162,0.0,42,103,658
+Isolation_Forest,Normal,Congelado_primeira,Accelerometer1RMS,other/6.csv,True,285,4.0,8,10,745
+Isolation_Forest,Normal,Congelado_primeira,Accelerometer1RMS,other/9.csv,True,337,0.0,45,49,743
+Isolation_Forest,Normal,Congelado_primeira,Accelerometer1RMS,valve1/15.csv,False,0,,1,1,746
+Isolation_Forest,Normal,Congelado_primeira,Accelerometer1RMS,valve1/3.csv,False,0,,0,0,744
+Isolation_Forest,Normal,Congelado_primeira,Accelerometer1RMS,valve1/5.csv,False,0,,3,3,751
+Isolation_Forest,Normal,Congelado_primeira,Accelerometer1RMS,valve2/3.csv,False,0,,0,0,600
+Isolation_Forest,Normal,Congelado_primeira,Accelerometer2RMS,other/13.csv,True,129,0.0,34,93,658
+Isolation_Forest,Normal,Congelado_primeira,Accelerometer2RMS,other/6.csv,True,172,4.0,12,14,745
+Isolation_Forest,Normal,Congelado_primeira,Accelerometer2RMS,other/9.csv,True,269,0.0,43,47,743
+Isolation_Forest,Normal,Congelado_primeira,Accelerometer2RMS,valve1/15.csv,False,0,,2,2,746
+Isolation_Forest,Normal,Congelado_primeira,Accelerometer2RMS,valve1/3.csv,False,0,,0,0,744
+Isolation_Forest,Normal,Congelado_primeira,Accelerometer2RMS,valve1/5.csv,False,0,,3,3,751
+Isolation_Forest,Normal,Congelado_primeira,Accelerometer2RMS,valve2/3.csv,False,0,,1,1,600
+Isolation_Forest,Normal,Congelado_primeira,Current,other/13.csv,True,182,0.0,37,99,658
+Isolation_Forest,Normal,Congelado_primeira,Current,other/6.csv,True,401,1.0,7,12,745
+Isolation_Forest,Normal,Congelado_primeira,Current,other/9.csv,True,398,0.0,45,52,743
+Isolation_Forest,Normal,Congelado_primeira,Current,valve1/15.csv,False,0,,2,2,746
+Isolation_Forest,Normal,Congelado_primeira,Current,valve1/3.csv,False,0,,0,0,744
+Isolation_Forest,Normal,Congelado_primeira,Current,valve1/5.csv,False,0,,2,2,751
+Isolation_Forest,Normal,Congelado_primeira,Current,valve2/3.csv,False,0,,0,0,600
+Isolation_Forest,Normal,Congelado_primeira,Pressure,other/13.csv,True,218,0.0,24,90,658
+Isolation_Forest,Normal,Congelado_primeira,Pressure,other/6.csv,True,401,1.0,5,10,745
+Isolation_Forest,Normal,Congelado_primeira,Pressure,other/9.csv,True,401,0.0,39,46,743
+Isolation_Forest,Normal,Congelado_primeira,Pressure,valve1/15.csv,False,0,,1,1,746
+Isolation_Forest,Normal,Congelado_primeira,Pressure,valve1/3.csv,False,0,,0,0,744
+Isolation_Forest,Normal,Congelado_primeira,Pressure,valve1/5.csv,False,0,,2,2,751
+Isolation_Forest,Normal,Congelado_primeira,Pressure,valve2/3.csv,False,0,,0,0,600
+Isolation_Forest,Normal,Congelado_primeira,Temperature,other/13.csv,True,179,0.0,49,112,658
+Isolation_Forest,Normal,Congelado_primeira,Temperature,other/6.csv,True,399,1.0,3,8,745
+Isolation_Forest,Normal,Congelado_primeira,Temperature,other/9.csv,True,394,0.0,43,49,743
+Isolation_Forest,Normal,Congelado_primeira,Temperature,valve1/15.csv,False,0,,1,1,746
+Isolation_Forest,Normal,Congelado_primeira,Temperature,valve1/3.csv,False,0,,0,0,744
+Isolation_Forest,Normal,Congelado_primeira,Temperature,valve1/5.csv,False,0,,3,3,751
+Isolation_Forest,Normal,Congelado_primeira,Temperature,valve2/3.csv,False,0,,0,0,600
+Isolation_Forest,Normal,Congelado_primeira,Thermocouple,other/13.csv,True,149,0.0,38,96,658
+Isolation_Forest,Normal,Congelado_primeira,Thermocouple,other/6.csv,True,384,1.0,4,9,745
+Isolation_Forest,Normal,Congelado_primeira,Thermocouple,other/9.csv,True,383,0.0,16,20,743
+Isolation_Forest,Normal,Congelado_primeira,Thermocouple,valve1/15.csv,False,0,,1,1,746
+Isolation_Forest,Normal,Congelado_primeira,Thermocouple,valve1/3.csv,False,0,,0,0,744
+Isolation_Forest,Normal,Congelado_primeira,Thermocouple,valve1/5.csv,False,0,,3,3,751
+Isolation_Forest,Normal,Congelado_primeira,Thermocouple,valve2/3.csv,False,0,,0,0,600
+Isolation_Forest,Normal,Congelado_primeira,Voltage,other/13.csv,True,262,0.0,3,72,658
+Isolation_Forest,Normal,Congelado_primeira,Voltage,other/6.csv,True,401,1.0,48,54,745
+Isolation_Forest,Normal,Congelado_primeira,Voltage,other/9.csv,True,391,0.0,33,41,743
+Isolation_Forest,Normal,Congelado_primeira,Voltage,valve1/15.csv,False,0,,0,0,746
+Isolation_Forest,Normal,Congelado_primeira,Voltage,valve1/3.csv,False,0,,0,0,744
+Isolation_Forest,Normal,Congelado_primeira,Voltage,valve1/5.csv,False,0,,2,2,751
+Isolation_Forest,Normal,Congelado_primeira,Voltage,valve2/3.csv,False,0,,0,0,600
+Isolation_Forest,Normal,Congelado_primeira,Volume Flow RateRMS,other/13.csv,True,228,0.0,18,84,658
+Isolation_Forest,Normal,Congelado_primeira,Volume Flow RateRMS,other/6.csv,True,390,1.0,8,13,745
+Isolation_Forest,Normal,Congelado_primeira,Volume Flow RateRMS,other/9.csv,True,394,0.0,52,60,743
+Isolation_Forest,Normal,Congelado_primeira,Volume Flow RateRMS,valve1/15.csv,False,0,,2,2,746
+Isolation_Forest,Normal,Congelado_primeira,Volume Flow RateRMS,valve1/3.csv,False,0,,0,0,744
+Isolation_Forest,Normal,Congelado_primeira,Volume Flow RateRMS,valve1/5.csv,False,0,,2,2,751
+Isolation_Forest,Normal,Congelado_primeira,Volume Flow RateRMS,valve2/3.csv,False,0,,0,0,600
+Isolation_Forest,Normal,Indisponivel_mediana,Accelerometer1RMS,other/13.csv,True,169,0.0,36,98,658
+Isolation_Forest,Normal,Indisponivel_mediana,Accelerometer1RMS,other/6.csv,True,363,3.0,20,24,745
+Isolation_Forest,Normal,Indisponivel_mediana,Accelerometer1RMS,other/9.csv,True,389,0.0,47,59,743
+Isolation_Forest,Normal,Indisponivel_mediana,Accelerometer1RMS,valve1/15.csv,False,0,,1,1,746
+Isolation_Forest,Normal,Indisponivel_mediana,Accelerometer1RMS,valve1/3.csv,False,0,,0,0,744
+Isolation_Forest,Normal,Indisponivel_mediana,Accelerometer1RMS,valve1/5.csv,False,0,,2,2,751
+Isolation_Forest,Normal,Indisponivel_mediana,Accelerometer1RMS,valve2/3.csv,False,0,,0,0,600
+Isolation_Forest,Normal,Indisponivel_mediana,Accelerometer2RMS,other/13.csv,True,138,0.0,42,104,658
+Isolation_Forest,Normal,Indisponivel_mediana,Accelerometer2RMS,other/6.csv,True,272,2.0,31,36,745
+Isolation_Forest,Normal,Indisponivel_mediana,Accelerometer2RMS,other/9.csv,True,339,0.0,59,69,743
+Isolation_Forest,Normal,Indisponivel_mediana,Accelerometer2RMS,valve1/15.csv,False,0,,1,1,746
+Isolation_Forest,Normal,Indisponivel_mediana,Accelerometer2RMS,valve1/3.csv,False,0,,0,0,744
+Isolation_Forest,Normal,Indisponivel_mediana,Accelerometer2RMS,valve1/5.csv,False,0,,3,3,751
+Isolation_Forest,Normal,Indisponivel_mediana,Accelerometer2RMS,valve2/3.csv,False,0,,0,0,600
+Isolation_Forest,Normal,Indisponivel_mediana,Current,other/13.csv,True,245,0.0,21,87,658
+Isolation_Forest,Normal,Indisponivel_mediana,Current,other/6.csv,True,401,1.0,29,35,745
+Isolation_Forest,Normal,Indisponivel_mediana,Current,other/9.csv,True,401,0.0,70,88,743
+Isolation_Forest,Normal,Indisponivel_mediana,Current,valve1/15.csv,False,0,,1,1,746
+Isolation_Forest,Normal,Indisponivel_mediana,Current,valve1/3.csv,False,0,,0,0,744
+Isolation_Forest,Normal,Indisponivel_mediana,Current,valve1/5.csv,False,0,,3,3,751
+Isolation_Forest,Normal,Indisponivel_mediana,Current,valve2/3.csv,False,0,,1,1,600
+Isolation_Forest,Normal,Indisponivel_mediana,Pressure,other/13.csv,True,178,0.0,38,100,658
+Isolation_Forest,Normal,Indisponivel_mediana,Pressure,other/6.csv,True,401,1.0,5,10,745
+Isolation_Forest,Normal,Indisponivel_mediana,Pressure,other/9.csv,True,401,0.0,39,46,743
+Isolation_Forest,Normal,Indisponivel_mediana,Pressure,valve1/15.csv,False,0,,0,0,746
+Isolation_Forest,Normal,Indisponivel_mediana,Pressure,valve1/3.csv,False,0,,0,0,744
+Isolation_Forest,Normal,Indisponivel_mediana,Pressure,valve1/5.csv,False,0,,2,2,751
+Isolation_Forest,Normal,Indisponivel_mediana,Pressure,valve2/3.csv,False,0,,0,0,600
+Isolation_Forest,Normal,Indisponivel_mediana,Temperature,other/13.csv,True,244,0.0,5,74,658
+Isolation_Forest,Normal,Indisponivel_mediana,Temperature,other/6.csv,True,401,1.0,49,55,745
+Isolation_Forest,Normal,Indisponivel_mediana,Temperature,other/9.csv,True,401,0.0,76,91,743
+Isolation_Forest,Normal,Indisponivel_mediana,Temperature,valve1/15.csv,False,0,,1,1,746
+Isolation_Forest,Normal,Indisponivel_mediana,Temperature,valve1/3.csv,False,0,,0,0,744
+Isolation_Forest,Normal,Indisponivel_mediana,Temperature,valve1/5.csv,False,0,,3,3,751
+Isolation_Forest,Normal,Indisponivel_mediana,Temperature,valve2/3.csv,False,0,,0,0,600
+Isolation_Forest,Normal,Indisponivel_mediana,Thermocouple,other/13.csv,True,181,0.0,45,108,658
+Isolation_Forest,Normal,Indisponivel_mediana,Thermocouple,other/6.csv,True,401,1.0,7,12,745
+Isolation_Forest,Normal,Indisponivel_mediana,Thermocouple,other/9.csv,True,399,0.0,26,30,743
+Isolation_Forest,Normal,Indisponivel_mediana,Thermocouple,valve1/15.csv,False,0,,1,1,746
+Isolation_Forest,Normal,Indisponivel_mediana,Thermocouple,valve1/3.csv,False,0,,0,0,744
+Isolation_Forest,Normal,Indisponivel_mediana,Thermocouple,valve1/5.csv,False,0,,2,2,751
+Isolation_Forest,Normal,Indisponivel_mediana,Thermocouple,valve2/3.csv,False,0,,0,0,600
+Isolation_Forest,Normal,Indisponivel_mediana,Voltage,other/13.csv,True,209,0.0,36,99,658
+Isolation_Forest,Normal,Indisponivel_mediana,Voltage,other/6.csv,True,400,1.0,10,15,745
+Isolation_Forest,Normal,Indisponivel_mediana,Voltage,other/9.csv,True,400,0.0,41,49,743
+Isolation_Forest,Normal,Indisponivel_mediana,Voltage,valve1/15.csv,False,0,,0,0,746
+Isolation_Forest,Normal,Indisponivel_mediana,Voltage,valve1/3.csv,False,0,,0,0,744
+Isolation_Forest,Normal,Indisponivel_mediana,Voltage,valve1/5.csv,False,0,,0,0,751
+Isolation_Forest,Normal,Indisponivel_mediana,Voltage,valve2/3.csv,False,0,,0,0,600
+Isolation_Forest,Normal,Indisponivel_mediana,Volume Flow RateRMS,other/13.csv,True,235,0.0,18,84,658
+Isolation_Forest,Normal,Indisponivel_mediana,Volume Flow RateRMS,other/6.csv,True,402,0.0,90,99,745
+Isolation_Forest,Normal,Indisponivel_mediana,Volume Flow RateRMS,other/9.csv,True,401,0.0,56,81,743
+Isolation_Forest,Normal,Indisponivel_mediana,Volume Flow RateRMS,valve1/15.csv,False,0,,2,2,746
+Isolation_Forest,Normal,Indisponivel_mediana,Volume Flow RateRMS,valve1/3.csv,False,0,,1,1,744
+Isolation_Forest,Normal,Indisponivel_mediana,Volume Flow RateRMS,valve1/5.csv,False,0,,2,2,751
+Isolation_Forest,Normal,Indisponivel_mediana,Volume Flow RateRMS,valve2/3.csv,False,0,,1,1,600
+Isolation_Forest,Normal,Referencia,Nenhum,other/13.csv,True,137,0.0,35,93,658
+Isolation_Forest,Normal,Referencia,Nenhum,other/6.csv,True,365,1.0,7,12,745
+Isolation_Forest,Normal,Referencia,Nenhum,other/9.csv,True,369,0.0,29,33,743
+Isolation_Forest,Normal,Referencia,Nenhum,valve1/15.csv,False,0,,1,1,746
+Isolation_Forest,Normal,Referencia,Nenhum,valve1/3.csv,False,0,,0,0,744
+Isolation_Forest,Normal,Referencia,Nenhum,valve1/5.csv,False,0,,3,3,751
+Isolation_Forest,Normal,Referencia,Nenhum,valve2/3.csv,False,0,,0,0,600
+Isolation_Forest,Original,Congelado_primeira,Accelerometer1RMS,other/13.csv,True,80,4.0,6,55,658
+Isolation_Forest,Original,Congelado_primeira,Accelerometer1RMS,other/6.csv,True,155,49.0,3,4,745
+Isolation_Forest,Original,Congelado_primeira,Accelerometer1RMS,other/9.csv,True,179,21.0,13,13,743
+Isolation_Forest,Original,Congelado_primeira,Accelerometer1RMS,valve1/15.csv,False,0,,0,0,746
+Isolation_Forest,Original,Congelado_primeira,Accelerometer1RMS,valve1/3.csv,False,0,,0,0,744
+Isolation_Forest,Original,Congelado_primeira,Accelerometer1RMS,valve1/5.csv,False,0,,0,0,751
+Isolation_Forest,Original,Congelado_primeira,Accelerometer1RMS,valve2/3.csv,False,0,,0,0,600
+Isolation_Forest,Original,Congelado_primeira,Accelerometer2RMS,other/13.csv,True,78,4.0,10,59,658
+Isolation_Forest,Original,Congelado_primeira,Accelerometer2RMS,other/6.csv,True,107,49.0,2,3,745
+Isolation_Forest,Original,Congelado_primeira,Accelerometer2RMS,other/9.csv,True,157,21.0,8,8,743
+Isolation_Forest,Original,Congelado_primeira,Accelerometer2RMS,valve1/15.csv,False,0,,0,0,746
+Isolation_Forest,Original,Congelado_primeira,Accelerometer2RMS,valve1/3.csv,False,0,,0,0,744
+Isolation_Forest,Original,Congelado_primeira,Accelerometer2RMS,valve1/5.csv,False,0,,0,0,751
+Isolation_Forest,Original,Congelado_primeira,Accelerometer2RMS,valve2/3.csv,False,0,,0,0,600
+Isolation_Forest,Original,Congelado_primeira,Current,other/13.csv,True,89,3.0,14,63,658
+Isolation_Forest,Original,Congelado_primeira,Current,other/6.csv,True,378,23.0,5,7,745
+Isolation_Forest,Original,Congelado_primeira,Current,other/9.csv,True,386,12.0,8,11,743
+Isolation_Forest,Original,Congelado_primeira,Current,valve1/15.csv,False,0,,0,0,746
+Isolation_Forest,Original,Congelado_primeira,Current,valve1/3.csv,False,0,,0,0,744
+Isolation_Forest,Original,Congelado_primeira,Current,valve1/5.csv,False,0,,0,0,751
+Isolation_Forest,Original,Congelado_primeira,Current,valve2/3.csv,False,0,,0,0,600
+Isolation_Forest,Original,Congelado_primeira,Pressure,other/13.csv,True,118,3.0,31,81,658
+Isolation_Forest,Original,Congelado_primeira,Pressure,other/6.csv,True,375,27.0,3,5,745
+Isolation_Forest,Original,Congelado_primeira,Pressure,other/9.csv,True,388,9.0,5,8,743
+Isolation_Forest,Original,Congelado_primeira,Pressure,valve1/15.csv,False,0,,0,0,746
+Isolation_Forest,Original,Congelado_primeira,Pressure,valve1/3.csv,False,0,,0,0,744
+Isolation_Forest,Original,Congelado_primeira,Pressure,valve1/5.csv,False,0,,0,0,751
+Isolation_Forest,Original,Congelado_primeira,Pressure,valve2/3.csv,False,0,,0,0,600
+Isolation_Forest,Original,Congelado_primeira,Temperature,other/13.csv,True,82,4.0,14,64,658
+Isolation_Forest,Original,Congelado_primeira,Temperature,other/6.csv,True,377,26.0,3,5,745
+Isolation_Forest,Original,Congelado_primeira,Temperature,other/9.csv,True,382,12.0,7,9,743
+Isolation_Forest,Original,Congelado_primeira,Temperature,valve1/15.csv,False,0,,0,0,746
+Isolation_Forest,Original,Congelado_primeira,Temperature,valve1/3.csv,False,0,,0,0,744
+Isolation_Forest,Original,Congelado_primeira,Temperature,valve1/5.csv,False,0,,0,0,751
+Isolation_Forest,Original,Congelado_primeira,Temperature,valve2/3.csv,False,0,,0,0,600
+Isolation_Forest,Original,Congelado_primeira,Thermocouple,other/13.csv,True,75,4.0,4,53,658
+Isolation_Forest,Original,Congelado_primeira,Thermocouple,other/6.csv,True,371,28.0,4,6,745
+Isolation_Forest,Original,Congelado_primeira,Thermocouple,other/9.csv,True,376,16.0,8,10,743
+Isolation_Forest,Original,Congelado_primeira,Thermocouple,valve1/15.csv,False,0,,0,0,746
+Isolation_Forest,Original,Congelado_primeira,Thermocouple,valve1/3.csv,False,0,,0,0,744
+Isolation_Forest,Original,Congelado_primeira,Thermocouple,valve1/5.csv,False,0,,0,0,751
+Isolation_Forest,Original,Congelado_primeira,Thermocouple,valve2/3.csv,False,0,,0,0,600
+Isolation_Forest,Original,Congelado_primeira,Voltage,other/13.csv,True,120,3.0,23,76,658
+Isolation_Forest,Original,Congelado_primeira,Voltage,other/6.csv,True,389,7.0,5,7,745
+Isolation_Forest,Original,Congelado_primeira,Voltage,other/9.csv,True,372,21.0,8,11,743
+Isolation_Forest,Original,Congelado_primeira,Voltage,valve1/15.csv,False,0,,0,0,746
+Isolation_Forest,Original,Congelado_primeira,Voltage,valve1/3.csv,False,0,,0,0,744
+Isolation_Forest,Original,Congelado_primeira,Voltage,valve1/5.csv,False,0,,0,0,751
+Isolation_Forest,Original,Congelado_primeira,Voltage,valve2/3.csv,False,0,,0,0,600
+Isolation_Forest,Original,Congelado_primeira,Volume Flow RateRMS,other/13.csv,True,68,9.0,13,60,658
+Isolation_Forest,Original,Congelado_primeira,Volume Flow RateRMS,other/6.csv,True,376,27.0,5,7,745
+Isolation_Forest,Original,Congelado_primeira,Volume Flow RateRMS,other/9.csv,True,383,12.0,8,10,743
+Isolation_Forest,Original,Congelado_primeira,Volume Flow RateRMS,valve1/15.csv,False,0,,1,1,746
+Isolation_Forest,Original,Congelado_primeira,Volume Flow RateRMS,valve1/3.csv,False,0,,0,0,744
+Isolation_Forest,Original,Congelado_primeira,Volume Flow RateRMS,valve1/5.csv,False,0,,0,0,751
+Isolation_Forest,Original,Congelado_primeira,Volume Flow RateRMS,valve2/3.csv,False,0,,0,0,600
+Isolation_Forest,Original,Indisponivel_mediana,Accelerometer1RMS,other/13.csv,True,81,4.0,11,60,658
+Isolation_Forest,Original,Indisponivel_mediana,Accelerometer1RMS,other/6.csv,True,217,49.0,2,3,745
+Isolation_Forest,Original,Indisponivel_mediana,Accelerometer1RMS,other/9.csv,True,247,21.0,10,11,743
+Isolation_Forest,Original,Indisponivel_mediana,Accelerometer1RMS,valve1/15.csv,False,0,,0,0,746
+Isolation_Forest,Original,Indisponivel_mediana,Accelerometer1RMS,valve1/3.csv,False,0,,0,0,744
+Isolation_Forest,Original,Indisponivel_mediana,Accelerometer1RMS,valve1/5.csv,False,0,,0,0,751
+Isolation_Forest,Original,Indisponivel_mediana,Accelerometer1RMS,valve2/3.csv,False,0,,0,0,600
+Isolation_Forest,Original,Indisponivel_mediana,Accelerometer2RMS,other/13.csv,True,83,4.0,14,63,658
+Isolation_Forest,Original,Indisponivel_mediana,Accelerometer2RMS,other/6.csv,True,147,39.0,1,2,745
+Isolation_Forest,Original,Indisponivel_mediana,Accelerometer2RMS,other/9.csv,True,188,16.0,9,9,743
+Isolation_Forest,Original,Indisponivel_mediana,Accelerometer2RMS,valve1/15.csv,False,0,,0,0,746
+Isolation_Forest,Original,Indisponivel_mediana,Accelerometer2RMS,valve1/3.csv,False,0,,0,0,744
+Isolation_Forest,Original,Indisponivel_mediana,Accelerometer2RMS,valve1/5.csv,False,0,,0,0,751
+Isolation_Forest,Original,Indisponivel_mediana,Accelerometer2RMS,valve2/3.csv,False,0,,0,0,600
+Isolation_Forest,Original,Indisponivel_mediana,Current,other/13.csv,True,120,3.0,18,72,658
+Isolation_Forest,Original,Indisponivel_mediana,Current,other/6.csv,True,388,14.0,5,8,745
+Isolation_Forest,Original,Indisponivel_mediana,Current,other/9.csv,True,392,6.0,19,24,743
+Isolation_Forest,Original,Indisponivel_mediana,Current,valve1/15.csv,False,0,,0,0,746
+Isolation_Forest,Original,Indisponivel_mediana,Current,valve1/3.csv,False,0,,0,0,744
+Isolation_Forest,Original,Indisponivel_mediana,Current,valve1/5.csv,False,0,,0,0,751
+Isolation_Forest,Original,Indisponivel_mediana,Current,valve2/3.csv,False,0,,0,0,600
+Isolation_Forest,Original,Indisponivel_mediana,Pressure,other/13.csv,True,86,3.0,8,57,658
+Isolation_Forest,Original,Indisponivel_mediana,Pressure,other/6.csv,True,375,27.0,3,5,745
+Isolation_Forest,Original,Indisponivel_mediana,Pressure,other/9.csv,True,388,9.0,5,8,743
+Isolation_Forest,Original,Indisponivel_mediana,Pressure,valve1/15.csv,False,0,,0,0,746
+Isolation_Forest,Original,Indisponivel_mediana,Pressure,valve1/3.csv,False,0,,0,0,744
+Isolation_Forest,Original,Indisponivel_mediana,Pressure,valve1/5.csv,False,0,,0,0,751
+Isolation_Forest,Original,Indisponivel_mediana,Pressure,valve2/3.csv,False,0,,0,0,600
+Isolation_Forest,Original,Indisponivel_mediana,Temperature,other/13.csv,True,104,3.0,24,74,658
+Isolation_Forest,Original,Indisponivel_mediana,Temperature,other/6.csv,True,378,14.0,5,7,745
+Isolation_Forest,Original,Indisponivel_mediana,Temperature,other/9.csv,True,393,6.0,6,10,743
+Isolation_Forest,Original,Indisponivel_mediana,Temperature,valve1/15.csv,False,0,,0,0,746
+Isolation_Forest,Original,Indisponivel_mediana,Temperature,valve1/3.csv,False,0,,0,0,744
+Isolation_Forest,Original,Indisponivel_mediana,Temperature,valve1/5.csv,False,0,,0,0,751
+Isolation_Forest,Original,Indisponivel_mediana,Temperature,valve2/3.csv,False,0,,0,0,600
+Isolation_Forest,Original,Indisponivel_mediana,Thermocouple,other/13.csv,True,78,3.0,10,59,658
+Isolation_Forest,Original,Indisponivel_mediana,Thermocouple,other/6.csv,True,377,26.0,4,6,745
+Isolation_Forest,Original,Indisponivel_mediana,Thermocouple,other/9.csv,True,385,9.0,9,11,743
+Isolation_Forest,Original,Indisponivel_mediana,Thermocouple,valve1/15.csv,False,0,,0,0,746
+Isolation_Forest,Original,Indisponivel_mediana,Thermocouple,valve1/3.csv,False,0,,0,0,744
+Isolation_Forest,Original,Indisponivel_mediana,Thermocouple,valve1/5.csv,False,0,,0,0,751
+Isolation_Forest,Original,Indisponivel_mediana,Thermocouple,valve2/3.csv,False,0,,0,0,600
+Isolation_Forest,Original,Indisponivel_mediana,Voltage,other/13.csv,True,98,3.0,18,68,658
+Isolation_Forest,Original,Indisponivel_mediana,Voltage,other/6.csv,True,378,24.0,3,5,745
+Isolation_Forest,Original,Indisponivel_mediana,Voltage,other/9.csv,True,376,18.0,8,11,743
+Isolation_Forest,Original,Indisponivel_mediana,Voltage,valve1/15.csv,False,0,,0,0,746
+Isolation_Forest,Original,Indisponivel_mediana,Voltage,valve1/3.csv,False,0,,0,0,744
+Isolation_Forest,Original,Indisponivel_mediana,Voltage,valve1/5.csv,False,0,,0,0,751
+Isolation_Forest,Original,Indisponivel_mediana,Voltage,valve2/3.csv,False,0,,0,0,600
+Isolation_Forest,Original,Indisponivel_mediana,Volume Flow RateRMS,other/13.csv,True,68,9.0,13,60,658
+Isolation_Forest,Original,Indisponivel_mediana,Volume Flow RateRMS,other/6.csv,True,381,14.0,8,10,745
+Isolation_Forest,Original,Indisponivel_mediana,Volume Flow RateRMS,other/9.csv,True,399,0.0,18,22,743
+Isolation_Forest,Original,Indisponivel_mediana,Volume Flow RateRMS,valve1/15.csv,False,0,,0,0,746
+Isolation_Forest,Original,Indisponivel_mediana,Volume Flow RateRMS,valve1/3.csv,False,0,,0,0,744
+Isolation_Forest,Original,Indisponivel_mediana,Volume Flow RateRMS,valve1/5.csv,False,0,,0,0,751
+Isolation_Forest,Original,Indisponivel_mediana,Volume Flow RateRMS,valve2/3.csv,False,0,,0,0,600
+Isolation_Forest,Original,Referencia,Nenhum,other/13.csv,True,78,4.0,7,56,658
+Isolation_Forest,Original,Referencia,Nenhum,other/6.csv,True,368,28.0,3,5,745
+Isolation_Forest,Original,Referencia,Nenhum,other/9.csv,True,374,16.0,7,9,743
+Isolation_Forest,Original,Referencia,Nenhum,valve1/15.csv,False,0,,0,0,746
+Isolation_Forest,Original,Referencia,Nenhum,valve1/3.csv,False,0,,0,0,744
+Isolation_Forest,Original,Referencia,Nenhum,valve1/5.csv,False,0,,0,0,751
+Isolation_Forest,Original,Referencia,Nenhum,valve2/3.csv,False,0,,0,0,600
+One_Class_SVM,Normal,Congelado_primeira,Accelerometer1RMS,other/13.csv,True,169,0.0,54,112,658
+One_Class_SVM,Normal,Congelado_primeira,Accelerometer1RMS,other/6.csv,True,401,1.0,73,85,745
+One_Class_SVM,Normal,Congelado_primeira,Accelerometer1RMS,other/9.csv,True,401,0.0,80,99,743
+One_Class_SVM,Normal,Congelado_primeira,Accelerometer1RMS,valve1/15.csv,True,146,0.0,8,12,746
+One_Class_SVM,Normal,Congelado_primeira,Accelerometer1RMS,valve1/3.csv,True,11,38.0,14,19,744
+One_Class_SVM,Normal,Congelado_primeira,Accelerometer1RMS,valve1/5.csv,True,90,60.0,26,28,751
+One_Class_SVM,Normal,Congelado_primeira,Accelerometer1RMS,valve2/3.csv,True,107,29.0,20,24,600
+One_Class_SVM,Normal,Congelado_primeira,Accelerometer2RMS,other/13.csv,True,153,0.0,44,103,658
+One_Class_SVM,Normal,Congelado_primeira,Accelerometer2RMS,other/6.csv,True,402,0.0,80,94,745
+One_Class_SVM,Normal,Congelado_primeira,Accelerometer2RMS,other/9.csv,True,401,0.0,69,90,743
+One_Class_SVM,Normal,Congelado_primeira,Accelerometer2RMS,valve1/15.csv,True,153,0.0,18,22,746
+One_Class_SVM,Normal,Congelado_primeira,Accelerometer2RMS,valve1/3.csv,True,19,1.0,20,25,744
+One_Class_SVM,Normal,Congelado_primeira,Accelerometer2RMS,valve1/5.csv,True,95,60.0,33,35,751
+One_Class_SVM,Normal,Congelado_primeira,Accelerometer2RMS,valve2/3.csv,True,112,29.0,22,27,600
+One_Class_SVM,Normal,Congelado_primeira,Current,other/13.csv,True,265,0.0,2,71,658
+One_Class_SVM,Normal,Congelado_primeira,Current,other/6.csv,True,402,0.0,2,37,745
+One_Class_SVM,Normal,Congelado_primeira,Current,other/9.csv,True,401,0.0,2,38,743
+One_Class_SVM,Normal,Congelado_primeira,Current,valve1/15.csv,True,369,0.0,102,119,746
+One_Class_SVM,Normal,Congelado_primeira,Current,valve1/3.csv,True,219,0.0,87,102,744
+One_Class_SVM,Normal,Congelado_primeira,Current,valve1/5.csv,True,222,22.0,79,90,751
+One_Class_SVM,Normal,Congelado_primeira,Current,valve2/3.csv,True,232,3.0,70,87,600
+One_Class_SVM,Normal,Congelado_primeira,Pressure,other/13.csv,True,265,0.0,2,71,658
+One_Class_SVM,Normal,Congelado_primeira,Pressure,other/6.csv,True,402,0.0,2,37,745
+One_Class_SVM,Normal,Congelado_primeira,Pressure,other/9.csv,True,401,0.0,2,38,743
+One_Class_SVM,Normal,Congelado_primeira,Pressure,valve1/15.csv,True,404,0.0,2,36,746
+One_Class_SVM,Normal,Congelado_primeira,Pressure,valve1/3.csv,True,404,0.0,2,38,744
+One_Class_SVM,Normal,Congelado_primeira,Pressure,valve1/5.csv,True,403,0.0,2,31,751
+One_Class_SVM,Normal,Congelado_primeira,Pressure,valve2/3.csv,True,395,0.0,2,40,600
+One_Class_SVM,Normal,Congelado_primeira,Temperature,other/13.csv,True,257,0.0,13,79,658
+One_Class_SVM,Normal,Congelado_primeira,Temperature,other/6.csv,True,402,0.0,40,70,745
+One_Class_SVM,Normal,Congelado_primeira,Temperature,other/9.csv,True,401,0.0,29,62,743
+One_Class_SVM,Normal,Congelado_primeira,Temperature,valve1/15.csv,True,289,0.0,101,111,746
+One_Class_SVM,Normal,Congelado_primeira,Temperature,valve1/3.csv,True,184,0.0,67,79,744
+One_Class_SVM,Normal,Congelado_primeira,Temperature,valve1/5.csv,True,190,22.0,78,88,751
+One_Class_SVM,Normal,Congelado_primeira,Temperature,valve2/3.csv,True,210,10.0,68,82,600
+One_Class_SVM,Normal,Congelado_primeira,Thermocouple,other/13.csv,True,265,0.0,2,71,658
+One_Class_SVM,Normal,Congelado_primeira,Thermocouple,other/6.csv,True,402,0.0,2,37,745
+One_Class_SVM,Normal,Congelado_primeira,Thermocouple,other/9.csv,True,401,0.0,2,38,743
+One_Class_SVM,Normal,Congelado_primeira,Thermocouple,valve1/15.csv,True,404,0.0,2,36,746
+One_Class_SVM,Normal,Congelado_primeira,Thermocouple,valve1/3.csv,True,404,0.0,2,38,744
+One_Class_SVM,Normal,Congelado_primeira,Thermocouple,valve1/5.csv,True,403,0.0,2,31,751
+One_Class_SVM,Normal,Congelado_primeira,Thermocouple,valve2/3.csv,True,395,0.0,2,40,600
+One_Class_SVM,Normal,Congelado_primeira,Voltage,other/13.csv,True,265,0.0,2,71,658
+One_Class_SVM,Normal,Congelado_primeira,Voltage,other/6.csv,True,402,0.0,2,37,745
+One_Class_SVM,Normal,Congelado_primeira,Voltage,other/9.csv,True,401,0.0,2,38,743
+One_Class_SVM,Normal,Congelado_primeira,Voltage,valve1/15.csv,True,404,0.0,2,36,746
+One_Class_SVM,Normal,Congelado_primeira,Voltage,valve1/3.csv,True,404,0.0,2,38,744
+One_Class_SVM,Normal,Congelado_primeira,Voltage,valve1/5.csv,True,403,0.0,2,31,751
+One_Class_SVM,Normal,Congelado_primeira,Voltage,valve2/3.csv,True,395,0.0,2,40,600
+One_Class_SVM,Normal,Congelado_primeira,Volume Flow RateRMS,other/13.csv,True,265,0.0,2,71,658
+One_Class_SVM,Normal,Congelado_primeira,Volume Flow RateRMS,other/6.csv,True,402,0.0,2,37,745
+One_Class_SVM,Normal,Congelado_primeira,Volume Flow RateRMS,other/9.csv,True,401,0.0,3,39,743
+One_Class_SVM,Normal,Congelado_primeira,Volume Flow RateRMS,valve1/15.csv,True,404,0.0,2,36,746
+One_Class_SVM,Normal,Congelado_primeira,Volume Flow RateRMS,valve1/3.csv,True,404,0.0,2,38,744
+One_Class_SVM,Normal,Congelado_primeira,Volume Flow RateRMS,valve1/5.csv,True,403,0.0,2,31,751
+One_Class_SVM,Normal,Congelado_primeira,Volume Flow RateRMS,valve2/3.csv,True,395,0.0,2,40,600
+One_Class_SVM,Normal,Indisponivel_mediana,Accelerometer1RMS,other/13.csv,True,229,0.0,24,89,658
+One_Class_SVM,Normal,Indisponivel_mediana,Accelerometer1RMS,other/6.csv,True,402,0.0,94,115,745
+One_Class_SVM,Normal,Indisponivel_mediana,Accelerometer1RMS,other/9.csv,True,401,0.0,45,75,743
+One_Class_SVM,Normal,Indisponivel_mediana,Accelerometer1RMS,valve1/15.csv,True,146,0.0,8,12,746
+One_Class_SVM,Normal,Indisponivel_mediana,Accelerometer1RMS,valve1/3.csv,True,11,38.0,14,19,744
+One_Class_SVM,Normal,Indisponivel_mediana,Accelerometer1RMS,valve1/5.csv,True,90,60.0,27,29,751
+One_Class_SVM,Normal,Indisponivel_mediana,Accelerometer1RMS,valve2/3.csv,True,107,29.0,20,24,600
+One_Class_SVM,Normal,Indisponivel_mediana,Accelerometer2RMS,other/13.csv,True,241,0.0,16,81,658
+One_Class_SVM,Normal,Indisponivel_mediana,Accelerometer2RMS,other/6.csv,True,402,0.0,47,78,745
+One_Class_SVM,Normal,Indisponivel_mediana,Accelerometer2RMS,other/9.csv,True,401,0.0,22,56,743
+One_Class_SVM,Normal,Indisponivel_mediana,Accelerometer2RMS,valve1/15.csv,True,153,0.0,18,22,746
+One_Class_SVM,Normal,Indisponivel_mediana,Accelerometer2RMS,valve1/3.csv,True,19,1.0,20,25,744
+One_Class_SVM,Normal,Indisponivel_mediana,Accelerometer2RMS,valve1/5.csv,True,95,60.0,33,35,751
+One_Class_SVM,Normal,Indisponivel_mediana,Accelerometer2RMS,valve2/3.csv,True,112,29.0,22,27,600
+One_Class_SVM,Normal,Indisponivel_mediana,Current,other/13.csv,True,265,0.0,2,71,658
+One_Class_SVM,Normal,Indisponivel_mediana,Current,other/6.csv,True,402,0.0,2,37,745
+One_Class_SVM,Normal,Indisponivel_mediana,Current,other/9.csv,True,401,0.0,2,38,743
+One_Class_SVM,Normal,Indisponivel_mediana,Current,valve1/15.csv,True,340,0.0,95,107,746
+One_Class_SVM,Normal,Indisponivel_mediana,Current,valve1/3.csv,True,212,0.0,85,100,744
+One_Class_SVM,Normal,Indisponivel_mediana,Current,valve1/5.csv,True,218,22.0,80,91,751
+One_Class_SVM,Normal,Indisponivel_mediana,Current,valve2/3.csv,True,225,3.0,68,85,600
+One_Class_SVM,Normal,Indisponivel_mediana,Pressure,other/13.csv,True,265,0.0,2,71,658
+One_Class_SVM,Normal,Indisponivel_mediana,Pressure,other/6.csv,True,402,0.0,2,37,745
+One_Class_SVM,Normal,Indisponivel_mediana,Pressure,other/9.csv,True,401,0.0,2,38,743
+One_Class_SVM,Normal,Indisponivel_mediana,Pressure,valve1/15.csv,True,404,0.0,2,36,746
+One_Class_SVM,Normal,Indisponivel_mediana,Pressure,valve1/3.csv,True,404,0.0,2,38,744
+One_Class_SVM,Normal,Indisponivel_mediana,Pressure,valve1/5.csv,True,403,0.0,2,31,751
+One_Class_SVM,Normal,Indisponivel_mediana,Pressure,valve2/3.csv,True,395,0.0,2,40,600
+One_Class_SVM,Normal,Indisponivel_mediana,Temperature,other/13.csv,True,265,0.0,2,71,658
+One_Class_SVM,Normal,Indisponivel_mediana,Temperature,other/6.csv,True,402,0.0,2,37,745
+One_Class_SVM,Normal,Indisponivel_mediana,Temperature,other/9.csv,True,401,0.0,2,38,743
+One_Class_SVM,Normal,Indisponivel_mediana,Temperature,valve1/15.csv,True,275,0.0,92,101,746
+One_Class_SVM,Normal,Indisponivel_mediana,Temperature,valve1/3.csv,True,200,0.0,72,85,744
+One_Class_SVM,Normal,Indisponivel_mediana,Temperature,valve1/5.csv,True,195,22.0,76,86,751
+One_Class_SVM,Normal,Indisponivel_mediana,Temperature,valve2/3.csv,True,199,10.0,64,78,600
+One_Class_SVM,Normal,Indisponivel_mediana,Thermocouple,other/13.csv,True,265,0.0,2,71,658
+One_Class_SVM,Normal,Indisponivel_mediana,Thermocouple,other/6.csv,True,402,0.0,2,37,745
+One_Class_SVM,Normal,Indisponivel_mediana,Thermocouple,other/9.csv,True,401,0.0,2,38,743
+One_Class_SVM,Normal,Indisponivel_mediana,Thermocouple,valve1/15.csv,True,404,0.0,2,36,746
+One_Class_SVM,Normal,Indisponivel_mediana,Thermocouple,valve1/3.csv,True,404,0.0,2,38,744
+One_Class_SVM,Normal,Indisponivel_mediana,Thermocouple,valve1/5.csv,True,403,0.0,2,31,751
+One_Class_SVM,Normal,Indisponivel_mediana,Thermocouple,valve2/3.csv,True,395,0.0,2,40,600
+One_Class_SVM,Normal,Indisponivel_mediana,Voltage,other/13.csv,True,265,0.0,2,71,658
+One_Class_SVM,Normal,Indisponivel_mediana,Voltage,other/6.csv,True,402,0.0,2,37,745
+One_Class_SVM,Normal,Indisponivel_mediana,Voltage,other/9.csv,True,401,0.0,2,38,743
+One_Class_SVM,Normal,Indisponivel_mediana,Voltage,valve1/15.csv,True,404,0.0,2,36,746
+One_Class_SVM,Normal,Indisponivel_mediana,Voltage,valve1/3.csv,True,404,0.0,2,38,744
+One_Class_SVM,Normal,Indisponivel_mediana,Voltage,valve1/5.csv,True,403,0.0,2,31,751
+One_Class_SVM,Normal,Indisponivel_mediana,Voltage,valve2/3.csv,True,395,0.0,2,40,600
+One_Class_SVM,Normal,Indisponivel_mediana,Volume Flow RateRMS,other/13.csv,True,265,0.0,2,71,658
+One_Class_SVM,Normal,Indisponivel_mediana,Volume Flow RateRMS,other/6.csv,True,402,0.0,2,37,745
+One_Class_SVM,Normal,Indisponivel_mediana,Volume Flow RateRMS,other/9.csv,True,401,0.0,2,38,743
+One_Class_SVM,Normal,Indisponivel_mediana,Volume Flow RateRMS,valve1/15.csv,True,404,0.0,2,36,746
+One_Class_SVM,Normal,Indisponivel_mediana,Volume Flow RateRMS,valve1/3.csv,True,404,0.0,2,38,744
+One_Class_SVM,Normal,Indisponivel_mediana,Volume Flow RateRMS,valve1/5.csv,True,403,0.0,2,31,751
+One_Class_SVM,Normal,Indisponivel_mediana,Volume Flow RateRMS,valve2/3.csv,True,395,0.0,2,40,600
+One_Class_SVM,Normal,Referencia,Nenhum,other/13.csv,True,139,3.0,17,73,658
+One_Class_SVM,Normal,Referencia,Nenhum,other/6.csv,True,402,0.0,31,36,745
+One_Class_SVM,Normal,Referencia,Nenhum,other/9.csv,True,401,0.0,59,69,743
+One_Class_SVM,Normal,Referencia,Nenhum,valve1/15.csv,True,142,0.0,6,10,746
+One_Class_SVM,Normal,Referencia,Nenhum,valve1/3.csv,True,8,38.0,11,16,744
+One_Class_SVM,Normal,Referencia,Nenhum,valve1/5.csv,True,87,60.0,22,24,751
+One_Class_SVM,Normal,Referencia,Nenhum,valve2/3.csv,True,107,29.0,20,24,600
+One_Class_SVM,Original,Congelado_primeira,Accelerometer1RMS,other/13.csv,True,124,3.0,15,68,658
+One_Class_SVM,Original,Congelado_primeira,Accelerometer1RMS,other/6.csv,True,379,23.0,23,27,745
+One_Class_SVM,Original,Congelado_primeira,Accelerometer1RMS,other/9.csv,True,367,0.0,26,32,743
+One_Class_SVM,Original,Congelado_primeira,Accelerometer1RMS,valve1/15.csv,True,121,60.0,5,9,746
+One_Class_SVM,Original,Congelado_primeira,Accelerometer1RMS,valve1/3.csv,False,0,,12,14,744
+One_Class_SVM,Original,Congelado_primeira,Accelerometer1RMS,valve1/5.csv,False,0,,18,20,751
+One_Class_SVM,Original,Congelado_primeira,Accelerometer1RMS,valve2/3.csv,True,3,29.0,8,11,600
+One_Class_SVM,Original,Congelado_primeira,Accelerometer2RMS,other/13.csv,True,125,3.0,19,73,658
+One_Class_SVM,Original,Congelado_primeira,Accelerometer2RMS,other/6.csv,True,390,4.0,28,32,745
+One_Class_SVM,Original,Congelado_primeira,Accelerometer2RMS,other/9.csv,True,399,0.0,30,37,743
+One_Class_SVM,Original,Congelado_primeira,Accelerometer2RMS,valve1/15.csv,True,121,60.0,5,9,746
+One_Class_SVM,Original,Congelado_primeira,Accelerometer2RMS,valve1/3.csv,False,0,,15,17,744
+One_Class_SVM,Original,Congelado_primeira,Accelerometer2RMS,valve1/5.csv,False,0,,18,20,751
+One_Class_SVM,Original,Congelado_primeira,Accelerometer2RMS,valve2/3.csv,True,3,29.0,7,11,600
+One_Class_SVM,Original,Congelado_primeira,Current,other/13.csv,True,265,0.0,2,71,658
+One_Class_SVM,Original,Congelado_primeira,Current,other/6.csv,True,402,0.0,2,37,745
+One_Class_SVM,Original,Congelado_primeira,Current,other/9.csv,True,401,0.0,2,38,743
+One_Class_SVM,Original,Congelado_primeira,Current,valve1/15.csv,True,325,0.0,107,122,746
+One_Class_SVM,Original,Congelado_primeira,Current,valve1/3.csv,True,131,0.0,84,95,744
+One_Class_SVM,Original,Congelado_primeira,Current,valve1/5.csv,True,132,27.0,71,82,751
+One_Class_SVM,Original,Congelado_primeira,Current,valve2/3.csv,True,150,0.0,72,87,600
+One_Class_SVM,Original,Congelado_primeira,Pressure,other/13.csv,True,265,0.0,2,71,658
+One_Class_SVM,Original,Congelado_primeira,Pressure,other/6.csv,True,402,0.0,2,37,745
+One_Class_SVM,Original,Congelado_primeira,Pressure,other/9.csv,True,401,0.0,2,38,743
+One_Class_SVM,Original,Congelado_primeira,Pressure,valve1/15.csv,True,404,0.0,2,36,746
+One_Class_SVM,Original,Congelado_primeira,Pressure,valve1/3.csv,True,404,0.0,2,38,744
+One_Class_SVM,Original,Congelado_primeira,Pressure,valve1/5.csv,True,403,0.0,2,31,751
+One_Class_SVM,Original,Congelado_primeira,Pressure,valve2/3.csv,True,395,0.0,2,40,600
+One_Class_SVM,Original,Congelado_primeira,Temperature,other/13.csv,True,217,0.0,27,92,658
+One_Class_SVM,Original,Congelado_primeira,Temperature,other/6.csv,True,402,0.0,23,57,745
+One_Class_SVM,Original,Congelado_primeira,Temperature,other/9.csv,True,401,0.0,30,63,743
+One_Class_SVM,Original,Congelado_primeira,Temperature,valve1/15.csv,True,221,0.0,90,98,746
+One_Class_SVM,Original,Congelado_primeira,Temperature,valve1/3.csv,True,90,0.0,55,64,744
+One_Class_SVM,Original,Congelado_primeira,Temperature,valve1/5.csv,True,100,27.0,63,74,751
+One_Class_SVM,Original,Congelado_primeira,Temperature,valve2/3.csv,True,113,4.0,50,60,600
+One_Class_SVM,Original,Congelado_primeira,Thermocouple,other/13.csv,True,125,3.0,16,70,658
+One_Class_SVM,Original,Congelado_primeira,Thermocouple,other/6.csv,True,364,4.0,27,31,745
+One_Class_SVM,Original,Congelado_primeira,Thermocouple,other/9.csv,True,270,0.0,27,34,743
+One_Class_SVM,Original,Congelado_primeira,Thermocouple,valve1/15.csv,True,123,60.0,8,12,746
+One_Class_SVM,Original,Congelado_primeira,Thermocouple,valve1/3.csv,True,3,1.0,22,25,744
+One_Class_SVM,Original,Congelado_primeira,Thermocouple,valve1/5.csv,True,4,192.0,20,22,751
+One_Class_SVM,Original,Congelado_primeira,Thermocouple,valve2/3.csv,True,5,29.0,13,17,600
+One_Class_SVM,Original,Congelado_primeira,Voltage,other/13.csv,True,265,0.0,2,71,658
+One_Class_SVM,Original,Congelado_primeira,Voltage,other/6.csv,True,402,0.0,2,37,745
+One_Class_SVM,Original,Congelado_primeira,Voltage,other/9.csv,True,401,0.0,2,38,743
+One_Class_SVM,Original,Congelado_primeira,Voltage,valve1/15.csv,True,404,0.0,2,36,746
+One_Class_SVM,Original,Congelado_primeira,Voltage,valve1/3.csv,True,404,0.0,2,38,744
+One_Class_SVM,Original,Congelado_primeira,Voltage,valve1/5.csv,True,403,0.0,2,31,751
+One_Class_SVM,Original,Congelado_primeira,Voltage,valve2/3.csv,True,395,0.0,2,40,600
+One_Class_SVM,Original,Congelado_primeira,Volume Flow RateRMS,other/13.csv,True,265,0.0,2,71,658
+One_Class_SVM,Original,Congelado_primeira,Volume Flow RateRMS,other/6.csv,True,397,1.0,96,119,745
+One_Class_SVM,Original,Congelado_primeira,Volume Flow RateRMS,other/9.csv,True,397,0.0,78,99,743
+One_Class_SVM,Original,Congelado_primeira,Volume Flow RateRMS,valve1/15.csv,True,372,0.0,58,83,746
+One_Class_SVM,Original,Congelado_primeira,Volume Flow RateRMS,valve1/3.csv,True,301,0.0,96,116,744
+One_Class_SVM,Original,Congelado_primeira,Volume Flow RateRMS,valve1/5.csv,True,250,0.0,91,106,751
+One_Class_SVM,Original,Congelado_primeira,Volume Flow RateRMS,valve2/3.csv,True,316,0.0,42,73,600
+One_Class_SVM,Original,Indisponivel_mediana,Accelerometer1RMS,other/13.csv,True,134,0.0,39,95,658
+One_Class_SVM,Original,Indisponivel_mediana,Accelerometer1RMS,other/6.csv,True,391,4.0,94,103,745
+One_Class_SVM,Original,Indisponivel_mediana,Accelerometer1RMS,other/9.csv,True,401,0.0,95,106,743
+One_Class_SVM,Original,Indisponivel_mediana,Accelerometer1RMS,valve1/15.csv,True,121,60.0,5,9,746
+One_Class_SVM,Original,Indisponivel_mediana,Accelerometer1RMS,valve1/3.csv,False,0,,12,14,744
+One_Class_SVM,Original,Indisponivel_mediana,Accelerometer1RMS,valve1/5.csv,False,0,,18,20,751
+One_Class_SVM,Original,Indisponivel_mediana,Accelerometer1RMS,valve2/3.csv,True,3,29.0,8,11,600
+One_Class_SVM,Original,Indisponivel_mediana,Accelerometer2RMS,other/13.csv,True,138,0.0,39,95,658
+One_Class_SVM,Original,Indisponivel_mediana,Accelerometer2RMS,other/6.csv,True,396,4.0,100,112,745
+One_Class_SVM,Original,Indisponivel_mediana,Accelerometer2RMS,other/9.csv,True,401,0.0,108,122,743
+One_Class_SVM,Original,Indisponivel_mediana,Accelerometer2RMS,valve1/15.csv,True,121,60.0,5,9,746
+One_Class_SVM,Original,Indisponivel_mediana,Accelerometer2RMS,valve1/3.csv,False,0,,15,17,744
+One_Class_SVM,Original,Indisponivel_mediana,Accelerometer2RMS,valve1/5.csv,False,0,,18,20,751
+One_Class_SVM,Original,Indisponivel_mediana,Accelerometer2RMS,valve2/3.csv,True,3,29.0,6,10,600
+One_Class_SVM,Original,Indisponivel_mediana,Current,other/13.csv,True,265,0.0,2,71,658
+One_Class_SVM,Original,Indisponivel_mediana,Current,other/6.csv,True,402,0.0,2,37,745
+One_Class_SVM,Original,Indisponivel_mediana,Current,other/9.csv,True,401,0.0,2,38,743
+One_Class_SVM,Original,Indisponivel_mediana,Current,valve1/15.csv,True,286,0.0,94,105,746
+One_Class_SVM,Original,Indisponivel_mediana,Current,valve1/3.csv,True,130,0.0,84,95,744
+One_Class_SVM,Original,Indisponivel_mediana,Current,valve1/5.csv,True,124,27.0,70,81,751
+One_Class_SVM,Original,Indisponivel_mediana,Current,valve2/3.csv,True,138,5.0,71,85,600
+One_Class_SVM,Original,Indisponivel_mediana,Pressure,other/13.csv,True,265,0.0,2,71,658
+One_Class_SVM,Original,Indisponivel_mediana,Pressure,other/6.csv,True,402,0.0,2,37,745
+One_Class_SVM,Original,Indisponivel_mediana,Pressure,other/9.csv,True,401,0.0,2,38,743
+One_Class_SVM,Original,Indisponivel_mediana,Pressure,valve1/15.csv,True,404,0.0,2,36,746
+One_Class_SVM,Original,Indisponivel_mediana,Pressure,valve1/3.csv,True,404,0.0,2,38,744
+One_Class_SVM,Original,Indisponivel_mediana,Pressure,valve1/5.csv,True,403,0.0,2,31,751
+One_Class_SVM,Original,Indisponivel_mediana,Pressure,valve2/3.csv,True,395,0.0,2,40,600
+One_Class_SVM,Original,Indisponivel_mediana,Temperature,other/13.csv,True,265,0.0,2,71,658
+One_Class_SVM,Original,Indisponivel_mediana,Temperature,other/6.csv,True,402,0.0,2,37,745
+One_Class_SVM,Original,Indisponivel_mediana,Temperature,other/9.csv,True,401,0.0,2,38,743
+One_Class_SVM,Original,Indisponivel_mediana,Temperature,valve1/15.csv,True,204,0.0,82,90,746
+One_Class_SVM,Original,Indisponivel_mediana,Temperature,valve1/3.csv,True,103,0.0,59,68,744
+One_Class_SVM,Original,Indisponivel_mediana,Temperature,valve1/5.csv,True,104,27.0,62,73,751
+One_Class_SVM,Original,Indisponivel_mediana,Temperature,valve2/3.csv,True,99,4.0,45,55,600
+One_Class_SVM,Original,Indisponivel_mediana,Thermocouple,other/13.csv,True,126,3.0,31,85,658
+One_Class_SVM,Original,Indisponivel_mediana,Thermocouple,other/6.csv,True,392,4.0,44,51,745
+One_Class_SVM,Original,Indisponivel_mediana,Thermocouple,other/9.csv,True,397,0.0,42,49,743
+One_Class_SVM,Original,Indisponivel_mediana,Thermocouple,valve1/15.csv,True,123,60.0,8,12,746
+One_Class_SVM,Original,Indisponivel_mediana,Thermocouple,valve1/3.csv,True,1,1.0,22,25,744
+One_Class_SVM,Original,Indisponivel_mediana,Thermocouple,valve1/5.csv,True,4,192.0,20,22,751
+One_Class_SVM,Original,Indisponivel_mediana,Thermocouple,valve2/3.csv,True,5,29.0,11,15,600
+One_Class_SVM,Original,Indisponivel_mediana,Voltage,other/13.csv,True,265,0.0,2,71,658
+One_Class_SVM,Original,Indisponivel_mediana,Voltage,other/6.csv,True,402,0.0,2,37,745
+One_Class_SVM,Original,Indisponivel_mediana,Voltage,other/9.csv,True,401,0.0,2,38,743
+One_Class_SVM,Original,Indisponivel_mediana,Voltage,valve1/15.csv,True,404,0.0,2,36,746
+One_Class_SVM,Original,Indisponivel_mediana,Voltage,valve1/3.csv,True,404,0.0,2,38,744
+One_Class_SVM,Original,Indisponivel_mediana,Voltage,valve1/5.csv,True,403,0.0,2,31,751
+One_Class_SVM,Original,Indisponivel_mediana,Voltage,valve2/3.csv,True,395,0.0,2,40,600
+One_Class_SVM,Original,Indisponivel_mediana,Volume Flow RateRMS,other/13.csv,True,262,0.0,3,72,658
+One_Class_SVM,Original,Indisponivel_mediana,Volume Flow RateRMS,other/6.csv,True,402,0.0,2,37,745
+One_Class_SVM,Original,Indisponivel_mediana,Volume Flow RateRMS,other/9.csv,True,401,0.0,6,42,743
+One_Class_SVM,Original,Indisponivel_mediana,Volume Flow RateRMS,valve1/15.csv,True,373,0.0,58,84,746
+One_Class_SVM,Original,Indisponivel_mediana,Volume Flow RateRMS,valve1/3.csv,True,301,0.0,96,116,744
+One_Class_SVM,Original,Indisponivel_mediana,Volume Flow RateRMS,valve1/5.csv,True,254,0.0,89,104,751
+One_Class_SVM,Original,Indisponivel_mediana,Volume Flow RateRMS,valve2/3.csv,True,316,0.0,42,73,600
+One_Class_SVM,Original,Referencia,Nenhum,other/13.csv,True,124,3.0,16,69,658
+One_Class_SVM,Original,Referencia,Nenhum,other/6.csv,True,339,14.0,15,19,745
+One_Class_SVM,Original,Referencia,Nenhum,other/9.csv,True,222,0.0,21,26,743
+One_Class_SVM,Original,Referencia,Nenhum,valve1/15.csv,True,120,60.0,5,9,746
+One_Class_SVM,Original,Referencia,Nenhum,valve1/3.csv,False,0,,11,13,744
+One_Class_SVM,Original,Referencia,Nenhum,valve1/5.csv,False,0,,16,18,751
+One_Class_SVM,Original,Referencia,Nenhum,valve2/3.csv,True,3,29.0,8,11,600
+PCA_SPE,Normal,Congelado_primeira,Accelerometer1RMS,other/13.csv,True,59,3.0,64,107,658
+PCA_SPE,Normal,Congelado_primeira,Accelerometer1RMS,other/6.csv,True,374,7.0,56,56,745
+PCA_SPE,Normal,Congelado_primeira,Accelerometer1RMS,other/9.csv,True,385,0.0,55,55,743
+PCA_SPE,Normal,Congelado_primeira,Accelerometer1RMS,valve1/15.csv,True,1,262.0,2,2,746
+PCA_SPE,Normal,Congelado_primeira,Accelerometer1RMS,valve1/3.csv,False,0,,0,0,744
+PCA_SPE,Normal,Congelado_primeira,Accelerometer1RMS,valve1/5.csv,False,0,,1,1,751
+PCA_SPE,Normal,Congelado_primeira,Accelerometer1RMS,valve2/3.csv,False,0,,1,1,600
+PCA_SPE,Normal,Congelado_primeira,Accelerometer2RMS,other/13.csv,True,58,3.0,62,105,658
+PCA_SPE,Normal,Congelado_primeira,Accelerometer2RMS,other/6.csv,True,378,7.0,56,56,745
+PCA_SPE,Normal,Congelado_primeira,Accelerometer2RMS,other/9.csv,True,388,0.0,55,55,743
+PCA_SPE,Normal,Congelado_primeira,Accelerometer2RMS,valve1/15.csv,True,1,262.0,2,2,746
+PCA_SPE,Normal,Congelado_primeira,Accelerometer2RMS,valve1/3.csv,False,0,,0,0,744
+PCA_SPE,Normal,Congelado_primeira,Accelerometer2RMS,valve1/5.csv,False,0,,1,1,751
+PCA_SPE,Normal,Congelado_primeira,Accelerometer2RMS,valve2/3.csv,False,0,,1,1,600
+PCA_SPE,Normal,Congelado_primeira,Current,other/13.csv,True,30,3.0,2,45,658
+PCA_SPE,Normal,Congelado_primeira,Current,other/6.csv,True,371,11.0,0,0,745
+PCA_SPE,Normal,Congelado_primeira,Current,other/9.csv,True,385,15.0,0,0,743
+PCA_SPE,Normal,Congelado_primeira,Current,valve1/15.csv,False,0,,0,0,746
+PCA_SPE,Normal,Congelado_primeira,Current,valve1/3.csv,False,0,,0,0,744
+PCA_SPE,Normal,Congelado_primeira,Current,valve1/5.csv,False,0,,0,0,751
+PCA_SPE,Normal,Congelado_primeira,Current,valve2/3.csv,False,0,,0,0,600
+PCA_SPE,Normal,Congelado_primeira,Pressure,other/13.csv,True,58,3.0,64,107,658
+PCA_SPE,Normal,Congelado_primeira,Pressure,other/6.csv,True,377,7.0,57,57,745
+PCA_SPE,Normal,Congelado_primeira,Pressure,other/9.csv,True,387,0.0,56,56,743
+PCA_SPE,Normal,Congelado_primeira,Pressure,valve1/15.csv,True,1,262.0,2,2,746
+PCA_SPE,Normal,Congelado_primeira,Pressure,valve1/3.csv,False,0,,0,0,744
+PCA_SPE,Normal,Congelado_primeira,Pressure,valve1/5.csv,False,0,,1,1,751
+PCA_SPE,Normal,Congelado_primeira,Pressure,valve2/3.csv,False,0,,1,1,600
+PCA_SPE,Normal,Congelado_primeira,Temperature,other/13.csv,True,58,3.0,64,107,658
+PCA_SPE,Normal,Congelado_primeira,Temperature,other/6.csv,True,377,7.0,57,57,745
+PCA_SPE,Normal,Congelado_primeira,Temperature,other/9.csv,True,387,0.0,57,57,743
+PCA_SPE,Normal,Congelado_primeira,Temperature,valve1/15.csv,False,0,,2,2,746
+PCA_SPE,Normal,Congelado_primeira,Temperature,valve1/3.csv,False,0,,1,1,744
+PCA_SPE,Normal,Congelado_primeira,Temperature,valve1/5.csv,False,0,,1,1,751
+PCA_SPE,Normal,Congelado_primeira,Temperature,valve2/3.csv,False,0,,1,1,600
+PCA_SPE,Normal,Congelado_primeira,Thermocouple,other/13.csv,True,55,3.0,59,102,658
+PCA_SPE,Normal,Congelado_primeira,Thermocouple,other/6.csv,True,378,7.0,56,56,745
+PCA_SPE,Normal,Congelado_primeira,Thermocouple,other/9.csv,True,387,0.0,56,56,743
+PCA_SPE,Normal,Congelado_primeira,Thermocouple,valve1/15.csv,True,1,262.0,2,2,746
+PCA_SPE,Normal,Congelado_primeira,Thermocouple,valve1/3.csv,False,0,,0,0,744
+PCA_SPE,Normal,Congelado_primeira,Thermocouple,valve1/5.csv,False,0,,1,1,751
+PCA_SPE,Normal,Congelado_primeira,Thermocouple,valve2/3.csv,False,0,,1,1,600
+PCA_SPE,Normal,Congelado_primeira,Voltage,other/13.csv,True,82,3.0,85,129,658
+PCA_SPE,Normal,Congelado_primeira,Voltage,other/6.csv,True,378,6.0,74,75,745
+PCA_SPE,Normal,Congelado_primeira,Voltage,other/9.csv,True,388,0.0,71,72,743
+PCA_SPE,Normal,Congelado_primeira,Voltage,valve1/15.csv,False,0,,0,0,746
+PCA_SPE,Normal,Congelado_primeira,Voltage,valve1/3.csv,False,0,,0,0,744
+PCA_SPE,Normal,Congelado_primeira,Voltage,valve1/5.csv,False,0,,0,0,751
+PCA_SPE,Normal,Congelado_primeira,Voltage,valve2/3.csv,False,0,,0,0,600
+PCA_SPE,Normal,Congelado_primeira,Volume Flow RateRMS,other/13.csv,True,265,0.0,2,71,658
+PCA_SPE,Normal,Congelado_primeira,Volume Flow RateRMS,other/6.csv,True,377,7.0,56,56,745
+PCA_SPE,Normal,Congelado_primeira,Volume Flow RateRMS,other/9.csv,True,387,0.0,56,56,743
+PCA_SPE,Normal,Congelado_primeira,Volume Flow RateRMS,valve1/15.csv,True,1,69.0,2,2,746
+PCA_SPE,Normal,Congelado_primeira,Volume Flow RateRMS,valve1/3.csv,False,0,,0,0,744
+PCA_SPE,Normal,Congelado_primeira,Volume Flow RateRMS,valve1/5.csv,False,0,,1,1,751
+PCA_SPE,Normal,Congelado_primeira,Volume Flow RateRMS,valve2/3.csv,False,0,,1,1,600
+PCA_SPE,Normal,Indisponivel_mediana,Accelerometer1RMS,other/13.csv,True,265,0.0,2,71,658
+PCA_SPE,Normal,Indisponivel_mediana,Accelerometer1RMS,other/6.csv,True,402,0.0,2,37,745
+PCA_SPE,Normal,Indisponivel_mediana,Accelerometer1RMS,other/9.csv,True,401,0.0,2,38,743
+PCA_SPE,Normal,Indisponivel_mediana,Accelerometer1RMS,valve1/15.csv,True,1,262.0,2,2,746
+PCA_SPE,Normal,Indisponivel_mediana,Accelerometer1RMS,valve1/3.csv,False,0,,0,0,744
+PCA_SPE,Normal,Indisponivel_mediana,Accelerometer1RMS,valve1/5.csv,False,0,,1,1,751
+PCA_SPE,Normal,Indisponivel_mediana,Accelerometer1RMS,valve2/3.csv,False,0,,1,1,600
+PCA_SPE,Normal,Indisponivel_mediana,Accelerometer2RMS,other/13.csv,True,265,0.0,2,71,658
+PCA_SPE,Normal,Indisponivel_mediana,Accelerometer2RMS,other/6.csv,True,402,0.0,2,37,745
+PCA_SPE,Normal,Indisponivel_mediana,Accelerometer2RMS,other/9.csv,True,401,0.0,2,38,743
+PCA_SPE,Normal,Indisponivel_mediana,Accelerometer2RMS,valve1/15.csv,True,1,262.0,2,2,746
+PCA_SPE,Normal,Indisponivel_mediana,Accelerometer2RMS,valve1/3.csv,False,0,,0,0,744
+PCA_SPE,Normal,Indisponivel_mediana,Accelerometer2RMS,valve1/5.csv,False,0,,1,1,751
+PCA_SPE,Normal,Indisponivel_mediana,Accelerometer2RMS,valve2/3.csv,False,0,,1,1,600
+PCA_SPE,Normal,Indisponivel_mediana,Current,other/13.csv,True,265,0.0,2,71,658
+PCA_SPE,Normal,Indisponivel_mediana,Current,other/6.csv,True,402,0.0,2,37,745
+PCA_SPE,Normal,Indisponivel_mediana,Current,other/9.csv,True,401,0.0,2,38,743
+PCA_SPE,Normal,Indisponivel_mediana,Current,valve1/15.csv,True,4,45.0,0,0,746
+PCA_SPE,Normal,Indisponivel_mediana,Current,valve1/3.csv,False,0,,0,0,744
+PCA_SPE,Normal,Indisponivel_mediana,Current,valve1/5.csv,False,0,,0,0,751
+PCA_SPE,Normal,Indisponivel_mediana,Current,valve2/3.csv,False,0,,2,2,600
+PCA_SPE,Normal,Indisponivel_mediana,Pressure,other/13.csv,True,58,3.0,63,106,658
+PCA_SPE,Normal,Indisponivel_mediana,Pressure,other/6.csv,True,377,7.0,57,57,745
+PCA_SPE,Normal,Indisponivel_mediana,Pressure,other/9.csv,True,387,0.0,56,56,743
+PCA_SPE,Normal,Indisponivel_mediana,Pressure,valve1/15.csv,True,1,262.0,2,2,746
+PCA_SPE,Normal,Indisponivel_mediana,Pressure,valve1/3.csv,False,0,,0,0,744
+PCA_SPE,Normal,Indisponivel_mediana,Pressure,valve1/5.csv,False,0,,1,1,751
+PCA_SPE,Normal,Indisponivel_mediana,Pressure,valve2/3.csv,False,0,,1,1,600
+PCA_SPE,Normal,Indisponivel_mediana,Temperature,other/13.csv,True,265,0.0,2,71,658
+PCA_SPE,Normal,Indisponivel_mediana,Temperature,other/6.csv,True,402,0.0,2,37,745
+PCA_SPE,Normal,Indisponivel_mediana,Temperature,other/9.csv,True,401,0.0,2,38,743
+PCA_SPE,Normal,Indisponivel_mediana,Temperature,valve1/15.csv,True,1,69.0,2,2,746
+PCA_SPE,Normal,Indisponivel_mediana,Temperature,valve1/3.csv,False,0,,0,0,744
+PCA_SPE,Normal,Indisponivel_mediana,Temperature,valve1/5.csv,False,0,,1,1,751
+PCA_SPE,Normal,Indisponivel_mediana,Temperature,valve2/3.csv,False,0,,0,0,600
+PCA_SPE,Normal,Indisponivel_mediana,Thermocouple,other/13.csv,True,265,0.0,2,71,658
+PCA_SPE,Normal,Indisponivel_mediana,Thermocouple,other/6.csv,True,401,0.0,152,169,745
+PCA_SPE,Normal,Indisponivel_mediana,Thermocouple,other/9.csv,True,401,0.0,2,38,743
+PCA_SPE,Normal,Indisponivel_mediana,Thermocouple,valve1/15.csv,False,0,,2,2,746
+PCA_SPE,Normal,Indisponivel_mediana,Thermocouple,valve1/3.csv,False,0,,0,0,744
+PCA_SPE,Normal,Indisponivel_mediana,Thermocouple,valve1/5.csv,False,0,,1,1,751
+PCA_SPE,Normal,Indisponivel_mediana,Thermocouple,valve2/3.csv,False,0,,0,0,600
+PCA_SPE,Normal,Indisponivel_mediana,Voltage,other/13.csv,True,61,3.0,78,122,658
+PCA_SPE,Normal,Indisponivel_mediana,Voltage,other/6.csv,True,377,7.0,61,61,745
+PCA_SPE,Normal,Indisponivel_mediana,Voltage,other/9.csv,True,387,0.0,71,72,743
+PCA_SPE,Normal,Indisponivel_mediana,Voltage,valve1/15.csv,False,0,,0,0,746
+PCA_SPE,Normal,Indisponivel_mediana,Voltage,valve1/3.csv,False,0,,0,0,744
+PCA_SPE,Normal,Indisponivel_mediana,Voltage,valve1/5.csv,False,0,,0,0,751
+PCA_SPE,Normal,Indisponivel_mediana,Voltage,valve2/3.csv,False,0,,0,0,600
+PCA_SPE,Normal,Indisponivel_mediana,Volume Flow RateRMS,other/13.csv,True,265,0.0,2,71,658
+PCA_SPE,Normal,Indisponivel_mediana,Volume Flow RateRMS,other/6.csv,True,402,0.0,2,37,745
+PCA_SPE,Normal,Indisponivel_mediana,Volume Flow RateRMS,other/9.csv,True,401,0.0,2,38,743
+PCA_SPE,Normal,Indisponivel_mediana,Volume Flow RateRMS,valve1/15.csv,True,1,69.0,2,2,746
+PCA_SPE,Normal,Indisponivel_mediana,Volume Flow RateRMS,valve1/3.csv,False,0,,0,0,744
+PCA_SPE,Normal,Indisponivel_mediana,Volume Flow RateRMS,valve1/5.csv,False,0,,1,1,751
+PCA_SPE,Normal,Indisponivel_mediana,Volume Flow RateRMS,valve2/3.csv,False,0,,1,1,600
+PCA_SPE,Normal,Referencia,Nenhum,other/13.csv,True,58,3.0,62,105,658
+PCA_SPE,Normal,Referencia,Nenhum,other/6.csv,True,377,7.0,57,57,745
+PCA_SPE,Normal,Referencia,Nenhum,other/9.csv,True,387,0.0,56,56,743
+PCA_SPE,Normal,Referencia,Nenhum,valve1/15.csv,True,1,262.0,2,2,746
+PCA_SPE,Normal,Referencia,Nenhum,valve1/3.csv,False,0,,0,0,744
+PCA_SPE,Normal,Referencia,Nenhum,valve1/5.csv,False,0,,1,1,751
+PCA_SPE,Normal,Referencia,Nenhum,valve2/3.csv,False,0,,1,1,600
+PCA_SPE,Original,Congelado_primeira,Accelerometer1RMS,other/13.csv,True,45,3.0,52,95,658
+PCA_SPE,Original,Congelado_primeira,Accelerometer1RMS,other/6.csv,True,359,7.0,61,61,745
+PCA_SPE,Original,Congelado_primeira,Accelerometer1RMS,other/9.csv,True,370,0.0,61,61,743
+PCA_SPE,Original,Congelado_primeira,Accelerometer1RMS,valve1/15.csv,True,4,108.0,2,2,746
+PCA_SPE,Original,Congelado_primeira,Accelerometer1RMS,valve1/3.csv,False,0,,2,2,744
+PCA_SPE,Original,Congelado_primeira,Accelerometer1RMS,valve1/5.csv,True,1,49.0,1,1,751
+PCA_SPE,Original,Congelado_primeira,Accelerometer1RMS,valve2/3.csv,False,0,,1,1,600
+PCA_SPE,Original,Congelado_primeira,Accelerometer2RMS,other/13.csv,True,45,3.0,52,95,658
+PCA_SPE,Original,Congelado_primeira,Accelerometer2RMS,other/6.csv,True,371,7.0,61,61,745
+PCA_SPE,Original,Congelado_primeira,Accelerometer2RMS,other/9.csv,True,380,0.0,61,61,743
+PCA_SPE,Original,Congelado_primeira,Accelerometer2RMS,valve1/15.csv,True,4,108.0,2,2,746
+PCA_SPE,Original,Congelado_primeira,Accelerometer2RMS,valve1/3.csv,False,0,,2,2,744
+PCA_SPE,Original,Congelado_primeira,Accelerometer2RMS,valve1/5.csv,True,1,49.0,1,1,751
+PCA_SPE,Original,Congelado_primeira,Accelerometer2RMS,valve2/3.csv,False,0,,1,1,600
+PCA_SPE,Original,Congelado_primeira,Current,other/13.csv,True,27,3.0,2,45,658
+PCA_SPE,Original,Congelado_primeira,Current,other/6.csv,True,65,40.0,0,0,745
+PCA_SPE,Original,Congelado_primeira,Current,other/9.csv,True,32,62.0,0,0,743
+PCA_SPE,Original,Congelado_primeira,Current,valve1/15.csv,False,0,,0,0,746
+PCA_SPE,Original,Congelado_primeira,Current,valve1/3.csv,False,0,,0,0,744
+PCA_SPE,Original,Congelado_primeira,Current,valve1/5.csv,False,0,,0,0,751
+PCA_SPE,Original,Congelado_primeira,Current,valve2/3.csv,False,0,,0,0,600
+PCA_SPE,Original,Congelado_primeira,Pressure,other/13.csv,True,45,3.0,53,96,658
+PCA_SPE,Original,Congelado_primeira,Pressure,other/6.csv,True,62,7.0,61,61,745
+PCA_SPE,Original,Congelado_primeira,Pressure,other/9.csv,True,126,0.0,59,59,743
+PCA_SPE,Original,Congelado_primeira,Pressure,valve1/15.csv,True,5,108.0,2,2,746
+PCA_SPE,Original,Congelado_primeira,Pressure,valve1/3.csv,False,0,,2,2,744
+PCA_SPE,Original,Congelado_primeira,Pressure,valve1/5.csv,True,1,49.0,1,1,751
+PCA_SPE,Original,Congelado_primeira,Pressure,valve2/3.csv,False,0,,1,1,600
+PCA_SPE,Original,Congelado_primeira,Temperature,other/13.csv,True,46,3.0,53,96,658
+PCA_SPE,Original,Congelado_primeira,Temperature,other/6.csv,True,56,7.0,63,63,745
+PCA_SPE,Original,Congelado_primeira,Temperature,other/9.csv,True,111,0.0,63,63,743
+PCA_SPE,Original,Congelado_primeira,Temperature,valve1/15.csv,True,1,262.0,2,2,746
+PCA_SPE,Original,Congelado_primeira,Temperature,valve1/3.csv,False,0,,4,4,744
+PCA_SPE,Original,Congelado_primeira,Temperature,valve1/5.csv,True,1,49.0,1,1,751
+PCA_SPE,Original,Congelado_primeira,Temperature,valve2/3.csv,False,0,,1,1,600
+PCA_SPE,Original,Congelado_primeira,Thermocouple,other/13.csv,True,44,3.0,52,95,658
+PCA_SPE,Original,Congelado_primeira,Thermocouple,other/6.csv,True,66,7.0,60,60,745
+PCA_SPE,Original,Congelado_primeira,Thermocouple,other/9.csv,True,116,0.0,60,60,743
+PCA_SPE,Original,Congelado_primeira,Thermocouple,valve1/15.csv,True,4,108.0,2,2,746
+PCA_SPE,Original,Congelado_primeira,Thermocouple,valve1/3.csv,False,0,,2,2,744
+PCA_SPE,Original,Congelado_primeira,Thermocouple,valve1/5.csv,True,1,49.0,1,1,751
+PCA_SPE,Original,Congelado_primeira,Thermocouple,valve2/3.csv,False,0,,1,1,600
+PCA_SPE,Original,Congelado_primeira,Voltage,other/13.csv,True,79,3.0,80,124,658
+PCA_SPE,Original,Congelado_primeira,Voltage,other/6.csv,True,115,6.0,57,57,745
+PCA_SPE,Original,Congelado_primeira,Voltage,other/9.csv,True,135,0.0,70,71,743
+PCA_SPE,Original,Congelado_primeira,Voltage,valve1/15.csv,True,4,22.0,0,0,746
+PCA_SPE,Original,Congelado_primeira,Voltage,valve1/3.csv,False,0,,0,0,744
+PCA_SPE,Original,Congelado_primeira,Voltage,valve1/5.csv,False,0,,0,0,751
+PCA_SPE,Original,Congelado_primeira,Voltage,valve2/3.csv,False,0,,0,0,600
+PCA_SPE,Original,Congelado_primeira,Volume Flow RateRMS,other/13.csv,True,265,0.0,2,71,658
+PCA_SPE,Original,Congelado_primeira,Volume Flow RateRMS,other/6.csv,True,56,7.0,62,62,745
+PCA_SPE,Original,Congelado_primeira,Volume Flow RateRMS,other/9.csv,True,122,0.0,60,60,743
+PCA_SPE,Original,Congelado_primeira,Volume Flow RateRMS,valve1/15.csv,True,1,262.0,2,2,746
+PCA_SPE,Original,Congelado_primeira,Volume Flow RateRMS,valve1/3.csv,False,0,,2,2,744
+PCA_SPE,Original,Congelado_primeira,Volume Flow RateRMS,valve1/5.csv,True,1,49.0,1,1,751
+PCA_SPE,Original,Congelado_primeira,Volume Flow RateRMS,valve2/3.csv,False,0,,1,1,600
+PCA_SPE,Original,Indisponivel_mediana,Accelerometer1RMS,other/13.csv,True,265,0.0,2,71,658
+PCA_SPE,Original,Indisponivel_mediana,Accelerometer1RMS,other/6.csv,True,402,0.0,2,37,745
+PCA_SPE,Original,Indisponivel_mediana,Accelerometer1RMS,other/9.csv,True,401,0.0,2,38,743
+PCA_SPE,Original,Indisponivel_mediana,Accelerometer1RMS,valve1/15.csv,True,4,108.0,2,2,746
+PCA_SPE,Original,Indisponivel_mediana,Accelerometer1RMS,valve1/3.csv,False,0,,2,2,744
+PCA_SPE,Original,Indisponivel_mediana,Accelerometer1RMS,valve1/5.csv,True,1,49.0,1,1,751
+PCA_SPE,Original,Indisponivel_mediana,Accelerometer1RMS,valve2/3.csv,False,0,,1,1,600
+PCA_SPE,Original,Indisponivel_mediana,Accelerometer2RMS,other/13.csv,True,265,0.0,2,71,658
+PCA_SPE,Original,Indisponivel_mediana,Accelerometer2RMS,other/6.csv,True,402,0.0,2,37,745
+PCA_SPE,Original,Indisponivel_mediana,Accelerometer2RMS,other/9.csv,True,401,0.0,2,38,743
+PCA_SPE,Original,Indisponivel_mediana,Accelerometer2RMS,valve1/15.csv,True,4,108.0,2,2,746
+PCA_SPE,Original,Indisponivel_mediana,Accelerometer2RMS,valve1/3.csv,False,0,,2,2,744
+PCA_SPE,Original,Indisponivel_mediana,Accelerometer2RMS,valve1/5.csv,True,1,49.0,1,1,751
+PCA_SPE,Original,Indisponivel_mediana,Accelerometer2RMS,valve2/3.csv,False,0,,1,1,600
+PCA_SPE,Original,Indisponivel_mediana,Current,other/13.csv,True,262,0.0,3,72,658
+PCA_SPE,Original,Indisponivel_mediana,Current,other/6.csv,True,376,0.0,2,37,745
+PCA_SPE,Original,Indisponivel_mediana,Current,other/9.csv,True,237,0.0,2,38,743
+PCA_SPE,Original,Indisponivel_mediana,Current,valve1/15.csv,True,20,27.0,1,1,746
+PCA_SPE,Original,Indisponivel_mediana,Current,valve1/3.csv,False,0,,0,0,744
+PCA_SPE,Original,Indisponivel_mediana,Current,valve1/5.csv,False,0,,0,0,751
+PCA_SPE,Original,Indisponivel_mediana,Current,valve2/3.csv,True,2,115.0,11,11,600
+PCA_SPE,Original,Indisponivel_mediana,Pressure,other/13.csv,True,46,3.0,53,96,658
+PCA_SPE,Original,Indisponivel_mediana,Pressure,other/6.csv,True,62,7.0,61,61,745
+PCA_SPE,Original,Indisponivel_mediana,Pressure,other/9.csv,True,126,0.0,59,59,743
+PCA_SPE,Original,Indisponivel_mediana,Pressure,valve1/15.csv,True,4,108.0,2,2,746
+PCA_SPE,Original,Indisponivel_mediana,Pressure,valve1/3.csv,False,0,,2,2,744
+PCA_SPE,Original,Indisponivel_mediana,Pressure,valve1/5.csv,True,1,49.0,1,1,751
+PCA_SPE,Original,Indisponivel_mediana,Pressure,valve2/3.csv,False,0,,1,1,600
+PCA_SPE,Original,Indisponivel_mediana,Temperature,other/13.csv,True,261,0.0,14,82,658
+PCA_SPE,Original,Indisponivel_mediana,Temperature,other/6.csv,True,402,0.0,2,37,745
+PCA_SPE,Original,Indisponivel_mediana,Temperature,other/9.csv,True,401,0.0,2,38,743
+PCA_SPE,Original,Indisponivel_mediana,Temperature,valve1/15.csv,False,0,,2,2,746
+PCA_SPE,Original,Indisponivel_mediana,Temperature,valve1/3.csv,False,0,,0,0,744
+PCA_SPE,Original,Indisponivel_mediana,Temperature,valve1/5.csv,False,0,,1,1,751
+PCA_SPE,Original,Indisponivel_mediana,Temperature,valve2/3.csv,False,0,,0,0,600
+PCA_SPE,Original,Indisponivel_mediana,Thermocouple,other/13.csv,True,191,0.0,81,139,658
+PCA_SPE,Original,Indisponivel_mediana,Thermocouple,other/6.csv,True,303,0.0,169,182,745
+PCA_SPE,Original,Indisponivel_mediana,Thermocouple,other/9.csv,True,320,0.0,153,166,743
+PCA_SPE,Original,Indisponivel_mediana,Thermocouple,valve1/15.csv,True,2,192.0,2,2,746
+PCA_SPE,Original,Indisponivel_mediana,Thermocouple,valve1/3.csv,False,0,,0,0,744
+PCA_SPE,Original,Indisponivel_mediana,Thermocouple,valve1/5.csv,False,0,,1,1,751
+PCA_SPE,Original,Indisponivel_mediana,Thermocouple,valve2/3.csv,False,0,,0,0,600
+PCA_SPE,Original,Indisponivel_mediana,Voltage,other/13.csv,True,56,3.0,68,112,658
+PCA_SPE,Original,Indisponivel_mediana,Voltage,other/6.csv,True,87,7.0,78,78,745
+PCA_SPE,Original,Indisponivel_mediana,Voltage,other/9.csv,True,128,0.0,72,73,743
+PCA_SPE,Original,Indisponivel_mediana,Voltage,valve1/15.csv,True,7,22.0,0,0,746
+PCA_SPE,Original,Indisponivel_mediana,Voltage,valve1/3.csv,False,0,,0,0,744
+PCA_SPE,Original,Indisponivel_mediana,Voltage,valve1/5.csv,False,0,,0,0,751
+PCA_SPE,Original,Indisponivel_mediana,Voltage,valve2/3.csv,False,0,,2,2,600
+PCA_SPE,Original,Indisponivel_mediana,Volume Flow RateRMS,other/13.csv,True,265,0.0,2,71,658
+PCA_SPE,Original,Indisponivel_mediana,Volume Flow RateRMS,other/6.csv,True,402,0.0,2,37,745
+PCA_SPE,Original,Indisponivel_mediana,Volume Flow RateRMS,other/9.csv,True,401,0.0,2,38,743
+PCA_SPE,Original,Indisponivel_mediana,Volume Flow RateRMS,valve1/15.csv,True,2,108.0,2,2,746
+PCA_SPE,Original,Indisponivel_mediana,Volume Flow RateRMS,valve1/3.csv,False,0,,2,2,744
+PCA_SPE,Original,Indisponivel_mediana,Volume Flow RateRMS,valve1/5.csv,True,1,49.0,1,1,751
+PCA_SPE,Original,Indisponivel_mediana,Volume Flow RateRMS,valve2/3.csv,False,0,,1,1,600
+PCA_SPE,Original,Referencia,Nenhum,other/13.csv,True,45,3.0,52,95,658
+PCA_SPE,Original,Referencia,Nenhum,other/6.csv,True,62,7.0,61,61,745
+PCA_SPE,Original,Referencia,Nenhum,other/9.csv,True,127,0.0,59,59,743
+PCA_SPE,Original,Referencia,Nenhum,valve1/15.csv,True,4,108.0,2,2,746
+PCA_SPE,Original,Referencia,Nenhum,valve1/3.csv,False,0,,2,2,744
+PCA_SPE,Original,Referencia,Nenhum,valve1/5.csv,True,1,49.0,1,1,751
+PCA_SPE,Original,Referencia,Nenhum,valve2/3.csv,False,0,,1,1,600
+PCA_T2,Normal,Congelado_primeira,Accelerometer1RMS,other/13.csv,True,11,20.0,22,23,658
+PCA_T2,Normal,Congelado_primeira,Accelerometer1RMS,other/6.csv,True,46,26.0,20,20,745
+PCA_T2,Normal,Congelado_primeira,Accelerometer1RMS,other/9.csv,True,76,27.0,11,11,743
+PCA_T2,Normal,Congelado_primeira,Accelerometer1RMS,valve1/15.csv,True,5,0.0,5,5,746
+PCA_T2,Normal,Congelado_primeira,Accelerometer1RMS,valve1/3.csv,False,0,,6,6,744
+PCA_T2,Normal,Congelado_primeira,Accelerometer1RMS,valve1/5.csv,True,3,149.0,6,6,751
+PCA_T2,Normal,Congelado_primeira,Accelerometer1RMS,valve2/3.csv,True,5,23.0,1,1,600
+PCA_T2,Normal,Congelado_primeira,Accelerometer2RMS,other/13.csv,True,10,20.0,21,22,658
+PCA_T2,Normal,Congelado_primeira,Accelerometer2RMS,other/6.csv,True,83,26.0,19,19,745
+PCA_T2,Normal,Congelado_primeira,Accelerometer2RMS,other/9.csv,True,125,21.0,12,12,743
+PCA_T2,Normal,Congelado_primeira,Accelerometer2RMS,valve1/15.csv,True,5,0.0,5,5,746
+PCA_T2,Normal,Congelado_primeira,Accelerometer2RMS,valve1/3.csv,False,0,,6,6,744
+PCA_T2,Normal,Congelado_primeira,Accelerometer2RMS,valve1/5.csv,True,3,149.0,6,6,751
+PCA_T2,Normal,Congelado_primeira,Accelerometer2RMS,valve2/3.csv,True,5,23.0,1,1,600
+PCA_T2,Normal,Congelado_primeira,Current,other/13.csv,True,10,20.0,20,21,658
+PCA_T2,Normal,Congelado_primeira,Current,other/6.csv,True,312,14.0,21,21,745
+PCA_T2,Normal,Congelado_primeira,Current,other/9.csv,True,330,21.0,13,13,743
+PCA_T2,Normal,Congelado_primeira,Current,valve1/15.csv,True,3,0.0,5,5,746
+PCA_T2,Normal,Congelado_primeira,Current,valve1/3.csv,False,0,,7,7,744
+PCA_T2,Normal,Congelado_primeira,Current,valve1/5.csv,True,3,149.0,6,6,751
+PCA_T2,Normal,Congelado_primeira,Current,valve2/3.csv,True,4,23.0,1,1,600
+PCA_T2,Normal,Congelado_primeira,Pressure,other/13.csv,True,1,348.0,0,0,658
+PCA_T2,Normal,Congelado_primeira,Pressure,other/6.csv,True,301,28.0,0,0,745
+PCA_T2,Normal,Congelado_primeira,Pressure,other/9.csv,True,323,27.0,0,0,743
+PCA_T2,Normal,Congelado_primeira,Pressure,valve1/15.csv,False,0,,0,0,746
+PCA_T2,Normal,Congelado_primeira,Pressure,valve1/3.csv,False,0,,0,0,744
+PCA_T2,Normal,Congelado_primeira,Pressure,valve1/5.csv,False,0,,0,0,751
+PCA_T2,Normal,Congelado_primeira,Pressure,valve2/3.csv,False,0,,0,0,600
+PCA_T2,Normal,Congelado_primeira,Temperature,other/13.csv,True,10,20.0,20,21,658
+PCA_T2,Normal,Congelado_primeira,Temperature,other/6.csv,True,310,14.0,19,19,745
+PCA_T2,Normal,Congelado_primeira,Temperature,other/9.csv,True,333,21.0,12,12,743
+PCA_T2,Normal,Congelado_primeira,Temperature,valve1/15.csv,True,4,0.0,6,6,746
+PCA_T2,Normal,Congelado_primeira,Temperature,valve1/3.csv,False,0,,6,6,744
+PCA_T2,Normal,Congelado_primeira,Temperature,valve1/5.csv,True,3,149.0,6,6,751
+PCA_T2,Normal,Congelado_primeira,Temperature,valve2/3.csv,True,4,29.0,1,1,600
+PCA_T2,Normal,Congelado_primeira,Thermocouple,other/13.csv,True,12,20.0,22,23,658
+PCA_T2,Normal,Congelado_primeira,Thermocouple,other/6.csv,True,310,14.0,18,18,745
+PCA_T2,Normal,Congelado_primeira,Thermocouple,other/9.csv,True,336,21.0,15,15,743
+PCA_T2,Normal,Congelado_primeira,Thermocouple,valve1/15.csv,True,5,0.0,5,5,746
+PCA_T2,Normal,Congelado_primeira,Thermocouple,valve1/3.csv,True,1,232.0,6,6,744
+PCA_T2,Normal,Congelado_primeira,Thermocouple,valve1/5.csv,True,3,149.0,6,6,751
+PCA_T2,Normal,Congelado_primeira,Thermocouple,valve2/3.csv,True,5,23.0,1,1,600
+PCA_T2,Normal,Congelado_primeira,Voltage,other/13.csv,True,7,129.0,16,16,658
+PCA_T2,Normal,Congelado_primeira,Voltage,other/6.csv,True,303,26.0,15,15,745
+PCA_T2,Normal,Congelado_primeira,Voltage,other/9.csv,True,321,34.0,3,3,743
+PCA_T2,Normal,Congelado_primeira,Voltage,valve1/15.csv,False,0,,2,2,746
+PCA_T2,Normal,Congelado_primeira,Voltage,valve1/3.csv,False,0,,1,1,744
+PCA_T2,Normal,Congelado_primeira,Voltage,valve1/5.csv,True,1,309.0,1,1,751
+PCA_T2,Normal,Congelado_primeira,Voltage,valve2/3.csv,True,1,29.0,0,0,600
+PCA_T2,Normal,Congelado_primeira,Volume Flow RateRMS,other/13.csv,True,3,20.0,13,13,658
+PCA_T2,Normal,Congelado_primeira,Volume Flow RateRMS,other/6.csv,True,311,14.0,19,19,745
+PCA_T2,Normal,Congelado_primeira,Volume Flow RateRMS,other/9.csv,True,333,21.0,12,12,743
+PCA_T2,Normal,Congelado_primeira,Volume Flow RateRMS,valve1/15.csv,True,4,0.0,5,5,746
+PCA_T2,Normal,Congelado_primeira,Volume Flow RateRMS,valve1/3.csv,False,0,,6,6,744
+PCA_T2,Normal,Congelado_primeira,Volume Flow RateRMS,valve1/5.csv,True,3,149.0,6,6,751
+PCA_T2,Normal,Congelado_primeira,Volume Flow RateRMS,valve2/3.csv,True,5,23.0,1,1,600
+PCA_T2,Normal,Indisponivel_mediana,Accelerometer1RMS,other/13.csv,True,2,20.0,11,11,658
+PCA_T2,Normal,Indisponivel_mediana,Accelerometer1RMS,other/6.csv,True,16,26.0,12,12,745
+PCA_T2,Normal,Indisponivel_mediana,Accelerometer1RMS,other/9.csv,True,30,34.0,3,3,743
+PCA_T2,Normal,Indisponivel_mediana,Accelerometer1RMS,valve1/15.csv,True,5,0.0,5,5,746
+PCA_T2,Normal,Indisponivel_mediana,Accelerometer1RMS,valve1/3.csv,False,0,,6,6,744
+PCA_T2,Normal,Indisponivel_mediana,Accelerometer1RMS,valve1/5.csv,True,3,149.0,6,6,751
+PCA_T2,Normal,Indisponivel_mediana,Accelerometer1RMS,valve2/3.csv,True,5,23.0,1,1,600
+PCA_T2,Normal,Indisponivel_mediana,Accelerometer2RMS,other/13.csv,True,3,20.0,12,12,658
+PCA_T2,Normal,Indisponivel_mediana,Accelerometer2RMS,other/6.csv,True,37,26.0,12,12,745
+PCA_T2,Normal,Indisponivel_mediana,Accelerometer2RMS,other/9.csv,True,63,27.0,5,5,743
+PCA_T2,Normal,Indisponivel_mediana,Accelerometer2RMS,valve1/15.csv,True,5,0.0,5,5,746
+PCA_T2,Normal,Indisponivel_mediana,Accelerometer2RMS,valve1/3.csv,False,0,,6,6,744
+PCA_T2,Normal,Indisponivel_mediana,Accelerometer2RMS,valve1/5.csv,True,3,149.0,6,6,751
+PCA_T2,Normal,Indisponivel_mediana,Accelerometer2RMS,valve2/3.csv,True,5,23.0,1,1,600
+PCA_T2,Normal,Indisponivel_mediana,Current,other/13.csv,True,3,20.0,14,14,658
+PCA_T2,Normal,Indisponivel_mediana,Current,other/6.csv,True,298,8.0,8,8,745
+PCA_T2,Normal,Indisponivel_mediana,Current,other/9.csv,True,314,21.0,10,10,743
+PCA_T2,Normal,Indisponivel_mediana,Current,valve1/15.csv,True,4,0.0,5,5,746
+PCA_T2,Normal,Indisponivel_mediana,Current,valve1/3.csv,False,0,,7,7,744
+PCA_T2,Normal,Indisponivel_mediana,Current,valve1/5.csv,True,3,149.0,6,6,751
+PCA_T2,Normal,Indisponivel_mediana,Current,valve2/3.csv,True,3,29.0,1,1,600
+PCA_T2,Normal,Indisponivel_mediana,Pressure,other/13.csv,False,0,,0,0,658
+PCA_T2,Normal,Indisponivel_mediana,Pressure,other/6.csv,True,301,28.0,0,0,745
+PCA_T2,Normal,Indisponivel_mediana,Pressure,other/9.csv,True,323,27.0,0,0,743
+PCA_T2,Normal,Indisponivel_mediana,Pressure,valve1/15.csv,False,0,,0,0,746
+PCA_T2,Normal,Indisponivel_mediana,Pressure,valve1/3.csv,False,0,,0,0,744
+PCA_T2,Normal,Indisponivel_mediana,Pressure,valve1/5.csv,False,0,,0,0,751
+PCA_T2,Normal,Indisponivel_mediana,Pressure,valve2/3.csv,False,0,,0,0,600
+PCA_T2,Normal,Indisponivel_mediana,Temperature,other/13.csv,True,26,12.0,62,63,658
+PCA_T2,Normal,Indisponivel_mediana,Temperature,other/6.csv,True,345,6.0,79,79,745
+PCA_T2,Normal,Indisponivel_mediana,Temperature,other/9.csv,True,365,6.0,82,83,743
+PCA_T2,Normal,Indisponivel_mediana,Temperature,valve1/15.csv,True,2,174.0,5,5,746
+PCA_T2,Normal,Indisponivel_mediana,Temperature,valve1/3.csv,True,1,232.0,7,7,744
+PCA_T2,Normal,Indisponivel_mediana,Temperature,valve1/5.csv,True,3,149.0,6,6,751
+PCA_T2,Normal,Indisponivel_mediana,Temperature,valve2/3.csv,True,4,29.0,1,1,600
+PCA_T2,Normal,Indisponivel_mediana,Thermocouple,other/13.csv,True,13,20.0,21,22,658
+PCA_T2,Normal,Indisponivel_mediana,Thermocouple,other/6.csv,True,307,6.0,54,54,745
+PCA_T2,Normal,Indisponivel_mediana,Thermocouple,other/9.csv,True,315,6.0,35,36,743
+PCA_T2,Normal,Indisponivel_mediana,Thermocouple,valve1/15.csv,True,5,0.0,6,6,746
+PCA_T2,Normal,Indisponivel_mediana,Thermocouple,valve1/3.csv,False,0,,6,6,744
+PCA_T2,Normal,Indisponivel_mediana,Thermocouple,valve1/5.csv,True,3,149.0,6,6,751
+PCA_T2,Normal,Indisponivel_mediana,Thermocouple,valve2/3.csv,True,5,23.0,1,1,600
+PCA_T2,Normal,Indisponivel_mediana,Voltage,other/13.csv,True,6,129.0,11,11,658
+PCA_T2,Normal,Indisponivel_mediana,Voltage,other/6.csv,True,299,26.0,11,11,745
+PCA_T2,Normal,Indisponivel_mediana,Voltage,other/9.csv,True,321,34.0,3,3,743
+PCA_T2,Normal,Indisponivel_mediana,Voltage,valve1/15.csv,False,0,,2,2,746
+PCA_T2,Normal,Indisponivel_mediana,Voltage,valve1/3.csv,False,0,,1,1,744
+PCA_T2,Normal,Indisponivel_mediana,Voltage,valve1/5.csv,True,1,309.0,1,1,751
+PCA_T2,Normal,Indisponivel_mediana,Voltage,valve2/3.csv,True,1,29.0,0,0,600
+PCA_T2,Normal,Indisponivel_mediana,Volume Flow RateRMS,other/13.csv,True,3,20.0,14,14,658
+PCA_T2,Normal,Indisponivel_mediana,Volume Flow RateRMS,other/6.csv,True,276,26.0,12,12,745
+PCA_T2,Normal,Indisponivel_mediana,Volume Flow RateRMS,other/9.csv,True,297,27.0,5,5,743
+PCA_T2,Normal,Indisponivel_mediana,Volume Flow RateRMS,valve1/15.csv,True,4,0.0,5,5,746
+PCA_T2,Normal,Indisponivel_mediana,Volume Flow RateRMS,valve1/3.csv,False,0,,6,6,744
+PCA_T2,Normal,Indisponivel_mediana,Volume Flow RateRMS,valve1/5.csv,True,3,149.0,6,6,751
+PCA_T2,Normal,Indisponivel_mediana,Volume Flow RateRMS,valve2/3.csv,True,5,23.0,1,1,600
+PCA_T2,Normal,Referencia,Nenhum,other/13.csv,True,10,20.0,20,21,658
+PCA_T2,Normal,Referencia,Nenhum,other/6.csv,True,310,14.0,19,19,745
+PCA_T2,Normal,Referencia,Nenhum,other/9.csv,True,333,21.0,12,12,743
+PCA_T2,Normal,Referencia,Nenhum,valve1/15.csv,True,5,0.0,5,5,746
+PCA_T2,Normal,Referencia,Nenhum,valve1/3.csv,False,0,,6,6,744
+PCA_T2,Normal,Referencia,Nenhum,valve1/5.csv,True,3,149.0,6,6,751
+PCA_T2,Normal,Referencia,Nenhum,valve2/3.csv,True,5,23.0,1,1,600
+PCA_T2,Original,Congelado_primeira,Accelerometer1RMS,other/13.csv,True,1,20.0,5,5,658
+PCA_T2,Original,Congelado_primeira,Accelerometer1RMS,other/6.csv,True,15,26.0,13,13,745
+PCA_T2,Original,Congelado_primeira,Accelerometer1RMS,other/9.csv,True,60,62.0,4,4,743
+PCA_T2,Original,Congelado_primeira,Accelerometer1RMS,valve1/15.csv,False,0,,2,2,746
+PCA_T2,Original,Congelado_primeira,Accelerometer1RMS,valve1/3.csv,False,0,,1,1,744
+PCA_T2,Original,Congelado_primeira,Accelerometer1RMS,valve1/5.csv,True,1,309.0,2,2,751
+PCA_T2,Original,Congelado_primeira,Accelerometer1RMS,valve2/3.csv,True,1,29.0,0,0,600
+PCA_T2,Original,Congelado_primeira,Accelerometer2RMS,other/13.csv,True,1,20.0,5,5,658
+PCA_T2,Original,Congelado_primeira,Accelerometer2RMS,other/6.csv,True,47,26.0,14,14,745
+PCA_T2,Original,Congelado_primeira,Accelerometer2RMS,other/9.csv,True,97,62.0,4,4,743
+PCA_T2,Original,Congelado_primeira,Accelerometer2RMS,valve1/15.csv,False,0,,2,2,746
+PCA_T2,Original,Congelado_primeira,Accelerometer2RMS,valve1/3.csv,False,0,,1,1,744
+PCA_T2,Original,Congelado_primeira,Accelerometer2RMS,valve1/5.csv,True,1,309.0,2,2,751
+PCA_T2,Original,Congelado_primeira,Accelerometer2RMS,valve2/3.csv,True,1,29.0,0,0,600
+PCA_T2,Original,Congelado_primeira,Current,other/13.csv,True,1,191.0,4,4,658
+PCA_T2,Original,Congelado_primeira,Current,other/6.csv,True,306,26.0,12,12,745
+PCA_T2,Original,Congelado_primeira,Current,other/9.csv,True,334,34.0,2,2,743
+PCA_T2,Original,Congelado_primeira,Current,valve1/15.csv,False,0,,2,2,746
+PCA_T2,Original,Congelado_primeira,Current,valve1/3.csv,False,0,,1,1,744
+PCA_T2,Original,Congelado_primeira,Current,valve1/5.csv,True,1,309.0,2,2,751
+PCA_T2,Original,Congelado_primeira,Current,valve2/3.csv,True,1,29.0,0,0,600
+PCA_T2,Original,Congelado_primeira,Pressure,other/13.csv,False,0,,0,0,658
+PCA_T2,Original,Congelado_primeira,Pressure,other/6.csv,True,307,28.0,0,0,745
+PCA_T2,Original,Congelado_primeira,Pressure,other/9.csv,True,330,27.0,0,0,743
+PCA_T2,Original,Congelado_primeira,Pressure,valve1/15.csv,False,0,,0,0,746
+PCA_T2,Original,Congelado_primeira,Pressure,valve1/3.csv,False,0,,0,0,744
+PCA_T2,Original,Congelado_primeira,Pressure,valve1/5.csv,False,0,,0,0,751
+PCA_T2,Original,Congelado_primeira,Pressure,valve2/3.csv,False,0,,0,0,600
+PCA_T2,Original,Congelado_primeira,Temperature,other/13.csv,True,1,20.0,5,5,658
+PCA_T2,Original,Congelado_primeira,Temperature,other/6.csv,True,309,26.0,15,15,745
+PCA_T2,Original,Congelado_primeira,Temperature,other/9.csv,True,333,27.0,4,4,743
+PCA_T2,Original,Congelado_primeira,Temperature,valve1/15.csv,False,0,,2,2,746
+PCA_T2,Original,Congelado_primeira,Temperature,valve1/3.csv,False,0,,1,1,744
+PCA_T2,Original,Congelado_primeira,Temperature,valve1/5.csv,True,1,309.0,2,2,751
+PCA_T2,Original,Congelado_primeira,Temperature,valve2/3.csv,True,1,29.0,0,0,600
+PCA_T2,Original,Congelado_primeira,Thermocouple,other/13.csv,True,2,20.0,6,6,658
+PCA_T2,Original,Congelado_primeira,Thermocouple,other/6.csv,True,310,26.0,14,14,745
+PCA_T2,Original,Congelado_primeira,Thermocouple,other/9.csv,True,333,27.0,3,3,743
+PCA_T2,Original,Congelado_primeira,Thermocouple,valve1/15.csv,False,0,,2,2,746
+PCA_T2,Original,Congelado_primeira,Thermocouple,valve1/3.csv,False,0,,1,1,744
+PCA_T2,Original,Congelado_primeira,Thermocouple,valve1/5.csv,True,1,309.0,2,2,751
+PCA_T2,Original,Congelado_primeira,Thermocouple,valve2/3.csv,True,1,29.0,0,0,600
+PCA_T2,Original,Congelado_primeira,Voltage,other/13.csv,False,0,,2,2,658
+PCA_T2,Original,Congelado_primeira,Voltage,other/6.csv,True,307,26.0,6,6,745
+PCA_T2,Original,Congelado_primeira,Voltage,other/9.csv,True,330,58.0,0,0,743
+PCA_T2,Original,Congelado_primeira,Voltage,valve1/15.csv,False,0,,2,2,746
+PCA_T2,Original,Congelado_primeira,Voltage,valve1/3.csv,False,0,,1,1,744
+PCA_T2,Original,Congelado_primeira,Voltage,valve1/5.csv,True,1,309.0,1,1,751
+PCA_T2,Original,Congelado_primeira,Voltage,valve2/3.csv,True,1,29.0,0,0,600
+PCA_T2,Original,Congelado_primeira,Volume Flow RateRMS,other/13.csv,True,1,20.0,5,5,658
+PCA_T2,Original,Congelado_primeira,Volume Flow RateRMS,other/6.csv,True,310,26.0,15,15,745
+PCA_T2,Original,Congelado_primeira,Volume Flow RateRMS,other/9.csv,True,333,27.0,4,4,743
+PCA_T2,Original,Congelado_primeira,Volume Flow RateRMS,valve1/15.csv,False,0,,2,2,746
+PCA_T2,Original,Congelado_primeira,Volume Flow RateRMS,valve1/3.csv,False,0,,1,1,744
+PCA_T2,Original,Congelado_primeira,Volume Flow RateRMS,valve1/5.csv,True,1,309.0,2,2,751
+PCA_T2,Original,Congelado_primeira,Volume Flow RateRMS,valve2/3.csv,True,1,29.0,0,0,600
+PCA_T2,Original,Indisponivel_mediana,Accelerometer1RMS,other/13.csv,True,20,75.0,34,35,658
+PCA_T2,Original,Indisponivel_mediana,Accelerometer1RMS,other/6.csv,True,7,6.0,95,95,745
+PCA_T2,Original,Indisponivel_mediana,Accelerometer1RMS,other/9.csv,True,7,6.0,84,85,743
+PCA_T2,Original,Indisponivel_mediana,Accelerometer1RMS,valve1/15.csv,False,0,,2,2,746
+PCA_T2,Original,Indisponivel_mediana,Accelerometer1RMS,valve1/3.csv,False,0,,1,1,744
+PCA_T2,Original,Indisponivel_mediana,Accelerometer1RMS,valve1/5.csv,True,1,309.0,2,2,751
+PCA_T2,Original,Indisponivel_mediana,Accelerometer1RMS,valve2/3.csv,True,1,29.0,0,0,600
+PCA_T2,Original,Indisponivel_mediana,Accelerometer2RMS,other/13.csv,True,17,75.0,31,31,658
+PCA_T2,Original,Indisponivel_mediana,Accelerometer2RMS,other/6.csv,True,8,6.0,96,96,745
+PCA_T2,Original,Indisponivel_mediana,Accelerometer2RMS,other/9.csv,True,12,6.0,75,76,743
+PCA_T2,Original,Indisponivel_mediana,Accelerometer2RMS,valve1/15.csv,False,0,,2,2,746
+PCA_T2,Original,Indisponivel_mediana,Accelerometer2RMS,valve1/3.csv,False,0,,1,1,744
+PCA_T2,Original,Indisponivel_mediana,Accelerometer2RMS,valve1/5.csv,True,1,309.0,2,2,751
+PCA_T2,Original,Indisponivel_mediana,Accelerometer2RMS,valve2/3.csv,True,1,29.0,0,0,600
+PCA_T2,Original,Indisponivel_mediana,Current,other/13.csv,True,2,20.0,7,7,658
+PCA_T2,Original,Indisponivel_mediana,Current,other/6.csv,True,328,26.0,3,3,745
+PCA_T2,Original,Indisponivel_mediana,Current,other/9.csv,True,349,21.0,2,2,743
+PCA_T2,Original,Indisponivel_mediana,Current,valve1/15.csv,False,0,,2,2,746
+PCA_T2,Original,Indisponivel_mediana,Current,valve1/3.csv,False,0,,1,1,744
+PCA_T2,Original,Indisponivel_mediana,Current,valve1/5.csv,True,1,309.0,2,2,751
+PCA_T2,Original,Indisponivel_mediana,Current,valve2/3.csv,True,1,29.0,0,0,600
+PCA_T2,Original,Indisponivel_mediana,Pressure,other/13.csv,False,0,,0,0,658
+PCA_T2,Original,Indisponivel_mediana,Pressure,other/6.csv,True,307,28.0,0,0,745
+PCA_T2,Original,Indisponivel_mediana,Pressure,other/9.csv,True,330,27.0,0,0,743
+PCA_T2,Original,Indisponivel_mediana,Pressure,valve1/15.csv,False,0,,0,0,746
+PCA_T2,Original,Indisponivel_mediana,Pressure,valve1/3.csv,False,0,,0,0,744
+PCA_T2,Original,Indisponivel_mediana,Pressure,valve1/5.csv,False,0,,0,0,751
+PCA_T2,Original,Indisponivel_mediana,Pressure,valve2/3.csv,False,0,,0,0,600
+PCA_T2,Original,Indisponivel_mediana,Temperature,other/13.csv,True,8,12.0,28,29,658
+PCA_T2,Original,Indisponivel_mediana,Temperature,other/6.csv,True,341,14.0,21,21,745
+PCA_T2,Original,Indisponivel_mediana,Temperature,other/9.csv,True,348,21.0,11,11,743
+PCA_T2,Original,Indisponivel_mediana,Temperature,valve1/15.csv,False,0,,2,2,746
+PCA_T2,Original,Indisponivel_mediana,Temperature,valve1/3.csv,False,0,,1,1,744
+PCA_T2,Original,Indisponivel_mediana,Temperature,valve1/5.csv,True,1,309.0,2,2,751
+PCA_T2,Original,Indisponivel_mediana,Temperature,valve2/3.csv,True,1,29.0,0,0,600
+PCA_T2,Original,Indisponivel_mediana,Thermocouple,other/13.csv,True,5,18.0,18,18,658
+PCA_T2,Original,Indisponivel_mediana,Thermocouple,other/6.csv,True,346,14.0,14,14,745
+PCA_T2,Original,Indisponivel_mediana,Thermocouple,other/9.csv,True,349,21.0,5,5,743
+PCA_T2,Original,Indisponivel_mediana,Thermocouple,valve1/15.csv,False,0,,2,2,746
+PCA_T2,Original,Indisponivel_mediana,Thermocouple,valve1/3.csv,False,0,,1,1,744
+PCA_T2,Original,Indisponivel_mediana,Thermocouple,valve1/5.csv,True,1,309.0,2,2,751
+PCA_T2,Original,Indisponivel_mediana,Thermocouple,valve2/3.csv,True,1,29.0,0,0,600
+PCA_T2,Original,Indisponivel_mediana,Voltage,other/13.csv,False,0,,2,2,658
+PCA_T2,Original,Indisponivel_mediana,Voltage,other/6.csv,True,307,26.0,5,5,745
+PCA_T2,Original,Indisponivel_mediana,Voltage,other/9.csv,True,330,58.0,0,0,743
+PCA_T2,Original,Indisponivel_mediana,Voltage,valve1/15.csv,False,0,,2,2,746
+PCA_T2,Original,Indisponivel_mediana,Voltage,valve1/3.csv,False,0,,1,1,744
+PCA_T2,Original,Indisponivel_mediana,Voltage,valve1/5.csv,True,1,309.0,1,1,751
+PCA_T2,Original,Indisponivel_mediana,Voltage,valve2/3.csv,True,1,29.0,0,0,600
+PCA_T2,Original,Indisponivel_mediana,Volume Flow RateRMS,other/13.csv,True,1,20.0,5,5,658
+PCA_T2,Original,Indisponivel_mediana,Volume Flow RateRMS,other/6.csv,True,322,14.0,5,5,745
+PCA_T2,Original,Indisponivel_mediana,Volume Flow RateRMS,other/9.csv,True,340,27.0,1,1,743
+PCA_T2,Original,Indisponivel_mediana,Volume Flow RateRMS,valve1/15.csv,False,0,,2,2,746
+PCA_T2,Original,Indisponivel_mediana,Volume Flow RateRMS,valve1/3.csv,False,0,,1,1,744
+PCA_T2,Original,Indisponivel_mediana,Volume Flow RateRMS,valve1/5.csv,True,1,309.0,2,2,751
+PCA_T2,Original,Indisponivel_mediana,Volume Flow RateRMS,valve2/3.csv,True,1,29.0,0,0,600
+PCA_T2,Original,Referencia,Nenhum,other/13.csv,True,1,20.0,5,5,658
+PCA_T2,Original,Referencia,Nenhum,other/6.csv,True,310,26.0,15,15,745
+PCA_T2,Original,Referencia,Nenhum,other/9.csv,True,333,27.0,4,4,743
+PCA_T2,Original,Referencia,Nenhum,valve1/15.csv,False,0,,2,2,746
+PCA_T2,Original,Referencia,Nenhum,valve1/3.csv,False,0,,1,1,744
+PCA_T2,Original,Referencia,Nenhum,valve1/5.csv,True,1,309.0,2,2,751
+PCA_T2,Original,Referencia,Nenhum,valve2/3.csv,True,1,29.0,0,0,600

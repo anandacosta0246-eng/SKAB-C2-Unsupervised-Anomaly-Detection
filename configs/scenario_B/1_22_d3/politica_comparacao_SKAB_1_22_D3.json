@@ -1,0 +1,39 @@
+{
+  "dataset": "SKAB V1",
+  "cenario": "B",
+  "particao": "validation",
+  "etapa": "1.22.D.3",
+  "configuracoes_totais": 250,
+  "referencias": 10,
+  "intervencoes_operacionais": 160,
+  "ablacoes": 80,
+  "previsoes_ablacao_auditadas": 689490,
+  "avaliacoes_pontuais_ablacao_recalculadas": 90,
+  "limiares_novos_recalculados": 80,
+  "avaliacoes_ADD_NAB_reutilizadas": 250,
+  "novo_treinamento": false,
+  "nova_inferencia": false,
+  "teste_utilizado": false,
+  "modelo_final_selecionado": false,
+  "sensores_finais_selecionados": false,
+  "janela_observacoes": 60,
+  "percentil": 95,
+  "hashes_avaliador": {
+    "SKAB_V1_evaluation.py": "e45f6f6ce12ebce2dc33b28bdd643126675feb1d313cf7fc25ec6ca533b2711e",
+    "SKAB_V1_official_metrics.py": "9d08a1bc655a044d911c7bb8bf258c59d43949b81532c84f5754ca0bee6ac7e7",
+    "SKAB_V1_metric_config.json": "80a7c0ea00eecc3030c57425211d6a3901314fcc33111fad75d6d89f5fb77bc0"
+  },
+  "hashes_entradas": {
+    "D1": "68276942fbe2722772427923176f88d6810c4810890357a0a2907f66d768af3e",
+    "D2": "44634199228e90e20f5382d2dcbb42f4bfff919cd4e67d36289b1c38f00e2f23",
+    "C": "dba7a9ae339bff7098f4e5b56bd41382fdd6fe8b6fdcd024574b90b3855cf741"
+  },
+  "limitacoes": [
+    "ADD/NAB reutilizados, nao recalculados",
+    "Predicoes operacionais auditadas anteriormente na etapa C; nao recarregadas",
+    "Ablacao altera dimensionalidade, ajuste e limiar simultaneamente",
+    "Comparacao exploratoria na validacao, pesos iguais entre sensores",
+    "FA/dia equivalente com exposicao nominal em segundos; nao dias reais de operacao",
+    "Sem inferencia causal nem escolha definitiva de sensor"
+  ]
+}

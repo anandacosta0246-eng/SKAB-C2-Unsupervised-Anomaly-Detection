@@ -1,0 +1,82 @@
+{
+  "etapa": "1.29.B",
+  "cenario": "B",
+  "particao": "test",
+  "teste_utilizado": true,
+  "novos_treinamentos": false,
+  "recalibracao": false,
+  "teste_pristine_blind": false,
+  "sha256_congelamento": "e4db1675898edaedcca749c59a4446552c59bd8fcedd3f9e7eb5f53bc7da5f06",
+  "sha256_reproducao": "8cbf4af7bb62a1619f7da09469f587f728b9c7b0423a0affa5864b5a4e680c2a",
+  "sha256_script": "a3b86cc0adfb7dc45af75ff8d5c5645aa151ce0f8f43fe6c9e81c73d8723edf5",
+  "hashes_raw_teste": {
+    "other/10.csv": "72683644f6f17689f619076a66a9ec02cbc0502bd669924c4c33951d1bdad9b0",
+    "other/12.csv": "b0882efbcf2669223ae78bee61c9f10074a9b2375f0e86b8957ae5ce4aad1e72",
+    "other/3.csv": "f3c19a89f74f62a475c246b9263f161f7a734dd88304de803939cebaa55c7ebd",
+    "valve1/1.csv": "fe4493bf805baef4e6dfb864094275d8cc2ea80a16b3735e2752b18b6aefd812",
+    "valve1/13.csv": "d6cb6a97437215d3066a87e1fcc5fa4e68017629c043c5315920e3cf1060841c",
+    "valve1/2.csv": "90492413469261886c8896c327241448df5da73fd7739cabfec8dd82de3c0ce4",
+    "valve2/1.csv": "b35d27f664eb0851ab73e5eb06633404c7eeaf532edff7e40c68eb9379f2012b"
+  },
+  "hashes_congelados_verificados": 47,
+  "versoes": {
+    "sklearn": "1.6.1",
+    "tensorflow": "2.21.0",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3"
+  },
+  "FA_dia": "episodios por dia equivalente: 1s nominal por observacao normal; nao dias reais",
+  "antecedencia": "alarme iniciado ate 60s antes e continuo ate CP1, lacunas <=2s; candidato, nao prova fisica",
+  "ADD_NAB_status": [
+    {
+      "Modelo": "Isolation_Forest",
+      "Regime": "Normal",
+      "Status": "OK"
+    },
+    {
+      "Modelo": "Isolation_Forest",
+      "Regime": "Original",
+      "Status": "OK"
+    },
+    {
+      "Modelo": "LSTM_Autoencoder",
+      "Regime": "Normal",
+      "Status": "OK"
+    },
+    {
+      "Modelo": "LSTM_Autoencoder",
+      "Regime": "Original",
+      "Status": "OK"
+    },
+    {
+      "Modelo": "One_Class_SVM",
+      "Regime": "Normal",
+      "Status": "OK"
+    },
+    {
+      "Modelo": "One_Class_SVM",
+      "Regime": "Original",
+      "Status": "OK"
+    },
+    {
+      "Modelo": "PCA_SPE",
+      "Regime": "Normal",
+      "Status": "OK"
+    },
+    {
+      "Modelo": "PCA_SPE",
+      "Regime": "Original",
+      "Status": "OK"
+    },
+    {
+      "Modelo": "PCA_T2",
+      "Regime": "Normal",
+      "Status": "OK"
+    },
+    {
+      "Modelo": "PCA_T2",
+      "Regime": "Original",
+      "Status": "OK"
+    }
+  ]
+}

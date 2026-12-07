@@ -1,0 +1,9 @@
+Modelo,Regime,Erro_maximo_reproducao,Previsoes_reproduzidas
+Isolation_Forest,Original,5.551115123125783e-17,True
+One_Class_SVM,Original,1.7763568394002505e-15,True
+PCA_T2,Original,1.7763568394002505e-14,True
+PCA_SPE,Original,2.6645352591003757e-15,True
+Isolation_Forest,Normal,5.551115123125783e-17,True
+One_Class_SVM,Normal,1.3322676295501878e-15,True
+PCA_T2,Normal,1.7763568394002505e-14,True
+PCA_SPE,Normal,1.4210854715202004e-14,True

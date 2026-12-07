@@ -1,0 +1,80 @@
+{
+    "dataset": "SKAB V1",
+    "cenario": "B",
+    "etapa": "1.21.B.2",
+    "particao": "validation",
+    "natureza": "sensibilidade exploratoria ao comprimento",
+    "modelos": [
+        "Isolation_Forest",
+        "One_Class_SVM"
+    ],
+    "regimes": [
+        "Original",
+        "Normal"
+    ],
+    "comprimentos": [
+        30,
+        60,
+        120
+    ],
+    "sensores": [
+        "Accelerometer1RMS",
+        "Accelerometer2RMS",
+        "Current",
+        "Pressure",
+        "Temperature",
+        "Thermocouple",
+        "Voltage",
+        "Volume Flow RateRMS"
+    ],
+    "estatisticas": [
+        "media",
+        "mediana",
+        "desvio_padrao",
+        "ultimo_valor",
+        "diferenca_fim_inicio",
+        "variacao_media_absoluta"
+    ],
+    "atributos_por_janela": 48,
+    "configuracoes": 12,
+    "novos_modelos": 8,
+    "modelos_reutilizados": 4,
+    "reproducao_60_confirmada": true,
+    "passo_treino": 10,
+    "passo_validacao": 1,
+    "preenchimento": "Repetir_primeira",
+    "lacuna_maxima_s": 2,
+    "normalizacoes_robustas_preservadas": true,
+    "standard_scaler_novos_modelos_ajustado_no_treino": true,
+    "standard_scaler_reajustado_na_validacao": false,
+    "hiperparametros_anteriores_preservados": true,
+    "isolation_forest": {
+        "n_estimators": 300,
+        "max_samples": 256,
+        "random_state": 42
+    },
+    "one_class_svm": {
+        "kernel": "rbf",
+        "nu": 0.05,
+        "gamma": "scale"
+    },
+    "percentil": 95,
+    "limiares_calibrados_no_treino": true,
+    "limiares_60_preservados": true,
+    "regra_predicao": "score > limiar",
+    "observacoes_por_configuracao": 7661,
+    "previsoes_totais": 91932,
+    "cobertura_validacao_pct": 100,
+    "persistencia_temporal": false,
+    "rotulos_validacao_carregados": false,
+    "rotulos_como_preditores": false,
+    "selecao_normal_assistida_por_rotulos_treino": true,
+    "avaliacao_rotulada_realizada": false,
+    "teste_utilizado": false,
+    "modelos_anteriores_preservados": true,
+    "comprimento_final_selecionado": false,
+    "limitacao": "comprimento altera numero de janelas, sobreposicao, atributos e preenchimento",
+    "pasta_preparacao": "/content/drive/MyDrive/Processamento_IA_Trabalho_C2/SKAB_V1_C2/02_resultados_C2/07_avaliacao_validacao/sensibilidade_comprimento_1_21_B/01_preparacao",
+    "sha256_modelos_novos": "e0ef8912db83c36e4c4499931c29b84f7c78a9a5c65d516dd52662990cc89ab3",
+    "sklearn_version": "1.6.1"
+}

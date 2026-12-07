@@ -1,0 +1,5 @@
+Modelo,Particao_reproducao,Erro_maximo,Reproduzido,Modo_SPE
+Isolation_Forest,train,0.0,True,
+One_Class_SVM,train,0.0,True,
+PCA_T2,validation,1.7763568394002505e-14,True,
+PCA_SPE,validation,3.552713678800501e-15,True,soma

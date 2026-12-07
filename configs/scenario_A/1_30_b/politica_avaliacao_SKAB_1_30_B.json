@@ -1,0 +1,51 @@
+{
+  "etapa": "1.30.B",
+  "cenario": "A",
+  "particao": "test",
+  "n_teste": 23801,
+  "n_previsoes": 119005,
+  "n_experimentos": 34,
+  "configuracoes": 5,
+  "teste_A_avaliado": true,
+  "ajuste_pelo_teste": false,
+  "rotulos_usados_no_ajuste": false,
+  "anomalias_treino": 296,
+  "pesos_B_reutilizados": false,
+  "limiares_B_reutilizados": false,
+  "sha256_politica_A": "cf156e56a6c920449a9f45a9207ab7f8f4925f8faeb0b6f5139771196ca62476",
+  "sha256_congelamento_A": "557e0ffe5e5d229bd10e0f5ed7aef181f3626b1296d780ac767f0f988fdd966c",
+  "sha256_politica_B": "5dc7630f16bd161319bcf9f74013332a1a531cd2c1567cfe93bf4ef197fc8ea6",
+  "sha256_script": "19e6836993b95191e0aca446c351730d9639b372277a7fdee933b9f7cd350cf5",
+  "versoes": {
+    "sklearn": "1.6.1",
+    "tensorflow": "2.21.0",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3"
+  },
+  "regra": "score > limiar P95; reinicio na linha 400; janela causal sem atravessar particoes",
+  "CP1": "primeiro changepoint do experimento completo; atraso/antecedencia ausentes quando CP1 anterior ao corte ou evento ja ativo no inicio; nao confundir CP posterior com inicio",
+  "FA_dia": "exposicao nominal 1s por observacao normal",
+  "ADD_NAB": "avaliador oficial no sufixo; transicoes com prepend=0 conforme B; pode incluir ativacao na fronteira; sem inventar metricas quando avaliador falha",
+  "limitacoes": [
+    "Cenarios compartilham observacoes; A nao e teste de experimentos independentes nem divisao aleatoria",
+    "Particao oficial nao garante equivalencia aos algoritmos do leaderboard",
+    "Monitoramento interno da LSTM usa normalizacao do treino A completo",
+    "Alarmes candidatos nao comprovam precursor fisico"
+  ],
+  "hashes_produtos": {
+    "FAR_MAR_SKAB_1_30_B.png": "07be520e7e3263b5b5507b3cd6218ae302f914f0cabc5ca9faaabe24ae8f2872",
+    "auditoria_preparacao_SKAB_1_30_B.csv": "7a73d7921a8f93ee1d8d89b175396c8c60f8471a45dc941fbd987d8b46b2764b",
+    "curva_LSTM_SKAB_1_30_B.png": "cada133fe360690631d19b78cab97e5990d61522e28f4fb37b7910770ff33c3e",
+    "eventos_temporais_SKAB_1_30_B.csv": "4a29e0502ad9ea1eb5777c1fecb5fa20cbf40996ce12c293d9779b71f31ad08f",
+    "historico_final_SKAB_1_30_B.csv": "736084276cf32dbad6b6b530c1e63ca28d100ad3268f4059f53a650fef99bb5f",
+    "historico_interno_SKAB_1_30_B.csv": "ed52fa48e1874d10bb1f1899662ca0bd061efa4f307e124ab1205fc11fb6bd1d",
+    "limiares_SKAB_1_30_B.csv": "5d188cd856f83f47a86810267138abac0cc1db24c3442b9b70e6e30597ae1eb6",
+    "metricas_ADD_NAB_SKAB_1_30_B.csv": "4e2befac7024c8224c6053e45d2c9b54f93e26582bfdd76230dd607d3bb7cb36",
+    "metricas_SKAB_1_30_B.png": "7c07d5f260dc0e80884f9df31191f8f8005e575e58cd3cae5c3cc2af7934fabe",
+    "metricas_experimentos_SKAB_1_30_B.csv": "dbd76a3e68e9c0fe33f3bfeb74cf812b96817ad63ec434390098c437b194d683",
+    "metricas_familias_SKAB_1_30_B.csv": "30a4c4a9285e50769b331c26e40908f7c9f6125ba8226a3710d465e2a778ec8c",
+    "metricas_gerais_SKAB_1_30_B.csv": "416d903492e558780e0ad971fc7d82667ef93e591d27416bad492eb74903745f",
+    "politica_congelamento_A_SKAB_1_30_B.json": "557e0ffe5e5d229bd10e0f5ed7aef181f3626b1296d780ac767f0f988fdd966c",
+    "previsoes_avaliadas_SKAB_1_30_B.csv": "019af0b4896bb11cf89f8ed9c484fd63d973f0e57a64ae2ccc51132465612859"
+  }
+}

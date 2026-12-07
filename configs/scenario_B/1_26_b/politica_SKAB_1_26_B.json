@@ -1,0 +1,30 @@
+{
+  "etapa": "1.26.B",
+  "cenario": "B",
+  "particao": "validation",
+  "teste_utilizado": false,
+  "membros": 12,
+  "seed": 42,
+  "regime": "Normal",
+  "selecao_normal_assistida_por_rotulos": true,
+  "reamostragem": "20 experimentos de treino com reposicao; janelas inteiras; seed das arvores tambem varia",
+  "normalizacao_mediana_IQR": "fixa do treino normal original",
+  "padronizacao_atributos": "StandardScaler reajustado por membro no treino reamostrado",
+  "limiar": "P95 de cada treino reamostrado; score > limiar",
+  "margem": "score/limiar - 1",
+  "incerteza": "discordancia empirica do ensemble; nao probabilidade calibrada nem intervalo preditivo formal",
+  "referencia_preservada": true,
+  "ensemble_apenas_diagnostico": true,
+  "limitacoes": [
+    "12 membros; variabilidade de amostragem e aleatoriedade combinadas",
+    "normalizacao robusta fixa",
+    "nao representa incerteza de todos os detectores"
+  ],
+  "sklearn": "1.6.1",
+  "hashes": {
+    "janelas_treino_normal_SKAB_1_20_B.npz": "08765832d9f3c496564d34127cea016761921262f5c7d7920e37d6ec689d2b50",
+    "janelas_validacao_normal_SKAB_1_20_B.npz": "280f514a2d507fc2a43d29368cb24f7c35348908f1c46242a372c3dfefa86cd0",
+    "modelos_classicos_normais_SKAB_1_20_C.joblib": "eee21591b6732e0b6dc1df26669461390c98e285be34bad44e52d0cd4a883dfc",
+    "previsoes_avaliadas_SKAB_1_20_E.csv": "ab2a2a4901085e1d67b047e1326e211d6052dbf0ad58b71127b7f387fe891f68"
+  }
+}

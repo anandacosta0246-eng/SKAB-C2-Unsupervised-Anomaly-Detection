@@ -1,0 +1,26 @@
+{
+    "dataset": "SKAB V1",
+    "cenario": "B",
+    "particao": "validacao",
+    "modelos": [
+        "Isolation_Forest",
+        "PCA_T2",
+        "PCA_SPE",
+        "One_Class_SVM",
+        "LSTM_Autoencoder"
+    ],
+    "observacoes_por_modelo": 7661,
+    "experimentos": 7,
+    "limiar_lstm": 0.21932543387941456,
+    "epocas_lstm": 163,
+    "novo_treinamento": false,
+    "limiares_alterados": false,
+    "rotulos_somente_para_avaliacao": true,
+    "teste_utilizado": false,
+    "referencia_temporal": "CP1",
+    "criterio_evento": "pelo menos uma sinalizacao no intervalo anomalous",
+    "antecipacao_candidata_s": 60,
+    "eventos_nao_detectados": "atraso NaN",
+    "exposicao_normal_equivalente": "numero de amostras normais vezes 1 segundo",
+    "avaliacao_ADD_NAB_oficial": false
+}

@@ -1,0 +1,171 @@
+Modelo,Regime,Intervencao,Sensor,Observacoes,Rotulos_alinhados,Limiar_preservado,Metricas_recalculadas,Familias_conferidas,Eventos_conferidos,Status_ADD_NAB
+Isolation_Forest,Normal,Congelado_primeira,Accelerometer1RMS,7661,True,True,True,True,True,OK
+Isolation_Forest,Normal,Congelado_primeira,Accelerometer2RMS,7661,True,True,True,True,True,OK
+Isolation_Forest,Normal,Congelado_primeira,Current,7661,True,True,True,True,True,OK
+Isolation_Forest,Normal,Congelado_primeira,Pressure,7661,True,True,True,True,True,OK
+Isolation_Forest,Normal,Congelado_primeira,Temperature,7661,True,True,True,True,True,OK
+Isolation_Forest,Normal,Congelado_primeira,Thermocouple,7661,True,True,True,True,True,OK
+Isolation_Forest,Normal,Congelado_primeira,Voltage,7661,True,True,True,True,True,OK
+Isolation_Forest,Normal,Congelado_primeira,Volume Flow RateRMS,7661,True,True,True,True,True,OK
+Isolation_Forest,Normal,Indisponivel_mediana,Accelerometer1RMS,7661,True,True,True,True,True,OK
+Isolation_Forest,Normal,Indisponivel_mediana,Accelerometer2RMS,7661,True,True,True,True,True,OK
+Isolation_Forest,Normal,Indisponivel_mediana,Current,7661,True,True,True,True,True,OK
+Isolation_Forest,Normal,Indisponivel_mediana,Pressure,7661,True,True,True,True,True,OK
+Isolation_Forest,Normal,Indisponivel_mediana,Temperature,7661,True,True,True,True,True,OK
+Isolation_Forest,Normal,Indisponivel_mediana,Thermocouple,7661,True,True,True,True,True,OK
+Isolation_Forest,Normal,Indisponivel_mediana,Voltage,7661,True,True,True,True,True,OK
+Isolation_Forest,Normal,Indisponivel_mediana,Volume Flow RateRMS,7661,True,True,True,True,True,OK
+Isolation_Forest,Normal,Referencia,Nenhum,7661,True,True,True,True,True,OK
+Isolation_Forest,Original,Congelado_primeira,Accelerometer1RMS,7661,True,True,True,True,True,OK
+Isolation_Forest,Original,Congelado_primeira,Accelerometer2RMS,7661,True,True,True,True,True,OK
+Isolation_Forest,Original,Congelado_primeira,Current,7661,True,True,True,True,True,OK
+Isolation_Forest,Original,Congelado_primeira,Pressure,7661,True,True,True,True,True,OK
+Isolation_Forest,Original,Congelado_primeira,Temperature,7661,True,True,True,True,True,OK
+Isolation_Forest,Original,Congelado_primeira,Thermocouple,7661,True,True,True,True,True,OK
+Isolation_Forest,Original,Congelado_primeira,Voltage,7661,True,True,True,True,True,OK
+Isolation_Forest,Original,Congelado_primeira,Volume Flow RateRMS,7661,True,True,True,True,True,OK
+Isolation_Forest,Original,Indisponivel_mediana,Accelerometer1RMS,7661,True,True,True,True,True,OK
+Isolation_Forest,Original,Indisponivel_mediana,Accelerometer2RMS,7661,True,True,True,True,True,OK
+Isolation_Forest,Original,Indisponivel_mediana,Current,7661,True,True,True,True,True,OK
+Isolation_Forest,Original,Indisponivel_mediana,Pressure,7661,True,True,True,True,True,OK
+Isolation_Forest,Original,Indisponivel_mediana,Temperature,7661,True,True,True,True,True,OK
+Isolation_Forest,Original,Indisponivel_mediana,Thermocouple,7661,True,True,True,True,True,OK
+Isolation_Forest,Original,Indisponivel_mediana,Voltage,7661,True,True,True,True,True,OK
+Isolation_Forest,Original,Indisponivel_mediana,Volume Flow RateRMS,7661,True,True,True,True,True,OK
+Isolation_Forest,Original,Referencia,Nenhum,7661,True,True,True,True,True,OK
+LSTM_Autoencoder,Normal,Congelado_primeira,Accelerometer1RMS,7661,True,True,True,True,True,OK
+LSTM_Autoencoder,Normal,Congelado_primeira,Accelerometer2RMS,7661,True,True,True,True,True,OK
+LSTM_Autoencoder,Normal,Congelado_primeira,Current,7661,True,True,True,True,True,OK
+LSTM_Autoencoder,Normal,Congelado_primeira,Pressure,7661,True,True,True,True,True,OK
+LSTM_Autoencoder,Normal,Congelado_primeira,Temperature,7661,True,True,True,True,True,OK
+LSTM_Autoencoder,Normal,Congelado_primeira,Thermocouple,7661,True,True,True,True,True,OK
+LSTM_Autoencoder,Normal,Congelado_primeira,Voltage,7661,True,True,True,True,True,OK
+LSTM_Autoencoder,Normal,Congelado_primeira,Volume Flow RateRMS,7661,True,True,True,True,True,OK
+LSTM_Autoencoder,Normal,Indisponivel_mediana,Accelerometer1RMS,7661,True,True,True,True,True,OK
+LSTM_Autoencoder,Normal,Indisponivel_mediana,Accelerometer2RMS,7661,True,True,True,True,True,OK
+LSTM_Autoencoder,Normal,Indisponivel_mediana,Current,7661,True,True,True,True,True,OK
+LSTM_Autoencoder,Normal,Indisponivel_mediana,Pressure,7661,True,True,True,True,True,OK
+LSTM_Autoencoder,Normal,Indisponivel_mediana,Temperature,7661,True,True,True,True,True,OK
+LSTM_Autoencoder,Normal,Indisponivel_mediana,Thermocouple,7661,True,True,True,True,True,OK
+LSTM_Autoencoder,Normal,Indisponivel_mediana,Voltage,7661,True,True,True,True,True,OK
+LSTM_Autoencoder,Normal,Indisponivel_mediana,Volume Flow RateRMS,7661,True,True,True,True,True,OK
+LSTM_Autoencoder,Normal,Referencia,Nenhum,7661,True,True,True,True,True,OK
+LSTM_Autoencoder,Original,Congelado_primeira,Accelerometer1RMS,7661,True,True,True,True,True,OK
+LSTM_Autoencoder,Original,Congelado_primeira,Accelerometer2RMS,7661,True,True,True,True,True,OK
+LSTM_Autoencoder,Original,Congelado_primeira,Current,7661,True,True,True,True,True,OK
+LSTM_Autoencoder,Original,Congelado_primeira,Pressure,7661,True,True,True,True,True,OK
+LSTM_Autoencoder,Original,Congelado_primeira,Temperature,7661,True,True,True,True,True,OK
+LSTM_Autoencoder,Original,Congelado_primeira,Thermocouple,7661,True,True,True,True,True,OK
+LSTM_Autoencoder,Original,Congelado_primeira,Voltage,7661,True,True,True,True,True,OK
+LSTM_Autoencoder,Original,Congelado_primeira,Volume Flow RateRMS,7661,True,True,True,True,True,OK
+LSTM_Autoencoder,Original,Indisponivel_mediana,Accelerometer1RMS,7661,True,True,True,True,True,OK
+LSTM_Autoencoder,Original,Indisponivel_mediana,Accelerometer2RMS,7661,True,True,True,True,True,OK
+LSTM_Autoencoder,Original,Indisponivel_mediana,Current,7661,True,True,True,True,True,OK
+LSTM_Autoencoder,Original,Indisponivel_mediana,Pressure,7661,True,True,True,True,True,OK
+LSTM_Autoencoder,Original,Indisponivel_mediana,Temperature,7661,True,True,True,True,True,OK
+LSTM_Autoencoder,Original,Indisponivel_mediana,Thermocouple,7661,True,True,True,True,True,OK
+LSTM_Autoencoder,Original,Indisponivel_mediana,Voltage,7661,True,True,True,True,True,OK
+LSTM_Autoencoder,Original,Indisponivel_mediana,Volume Flow RateRMS,7661,True,True,True,True,True,OK
+LSTM_Autoencoder,Original,Referencia,Nenhum,7661,True,True,True,True,True,OK
+One_Class_SVM,Normal,Congelado_primeira,Accelerometer1RMS,7661,True,True,True,True,True,OK
+One_Class_SVM,Normal,Congelado_primeira,Accelerometer2RMS,7661,True,True,True,True,True,OK
+One_Class_SVM,Normal,Congelado_primeira,Current,7661,True,True,True,True,True,OK
+One_Class_SVM,Normal,Congelado_primeira,Pressure,7661,True,True,True,True,True,OK
+One_Class_SVM,Normal,Congelado_primeira,Temperature,7661,True,True,True,True,True,OK
+One_Class_SVM,Normal,Congelado_primeira,Thermocouple,7661,True,True,True,True,True,OK
+One_Class_SVM,Normal,Congelado_primeira,Voltage,7661,True,True,True,True,True,OK
+One_Class_SVM,Normal,Congelado_primeira,Volume Flow RateRMS,7661,True,True,True,True,True,OK
+One_Class_SVM,Normal,Indisponivel_mediana,Accelerometer1RMS,7661,True,True,True,True,True,OK
+One_Class_SVM,Normal,Indisponivel_mediana,Accelerometer2RMS,7661,True,True,True,True,True,OK
+One_Class_SVM,Normal,Indisponivel_mediana,Current,7661,True,True,True,True,True,OK
+One_Class_SVM,Normal,Indisponivel_mediana,Pressure,7661,True,True,True,True,True,OK
+One_Class_SVM,Normal,Indisponivel_mediana,Temperature,7661,True,True,True,True,True,OK
+One_Class_SVM,Normal,Indisponivel_mediana,Thermocouple,7661,True,True,True,True,True,OK
+One_Class_SVM,Normal,Indisponivel_mediana,Voltage,7661,True,True,True,True,True,OK
+One_Class_SVM,Normal,Indisponivel_mediana,Volume Flow RateRMS,7661,True,True,True,True,True,OK
+One_Class_SVM,Normal,Referencia,Nenhum,7661,True,True,True,True,True,OK
+One_Class_SVM,Original,Congelado_primeira,Accelerometer1RMS,7661,True,True,True,True,True,OK
+One_Class_SVM,Original,Congelado_primeira,Accelerometer2RMS,7661,True,True,True,True,True,OK
+One_Class_SVM,Original,Congelado_primeira,Current,7661,True,True,True,True,True,OK
+One_Class_SVM,Original,Congelado_primeira,Pressure,7661,True,True,True,True,True,OK
+One_Class_SVM,Original,Congelado_primeira,Temperature,7661,True,True,True,True,True,OK
+One_Class_SVM,Original,Congelado_primeira,Thermocouple,7661,True,True,True,True,True,OK
+One_Class_SVM,Original,Congelado_primeira,Voltage,7661,True,True,True,True,True,OK
+One_Class_SVM,Original,Congelado_primeira,Volume Flow RateRMS,7661,True,True,True,True,True,OK
+One_Class_SVM,Original,Indisponivel_mediana,Accelerometer1RMS,7661,True,True,True,True,True,OK
+One_Class_SVM,Original,Indisponivel_mediana,Accelerometer2RMS,7661,True,True,True,True,True,OK
+One_Class_SVM,Original,Indisponivel_mediana,Current,7661,True,True,True,True,True,OK
+One_Class_SVM,Original,Indisponivel_mediana,Pressure,7661,True,True,True,True,True,OK
+One_Class_SVM,Original,Indisponivel_mediana,Temperature,7661,True,True,True,True,True,OK
+One_Class_SVM,Original,Indisponivel_mediana,Thermocouple,7661,True,True,True,True,True,OK
+One_Class_SVM,Original,Indisponivel_mediana,Voltage,7661,True,True,True,True,True,OK
+One_Class_SVM,Original,Indisponivel_mediana,Volume Flow RateRMS,7661,True,True,True,True,True,OK
+One_Class_SVM,Original,Referencia,Nenhum,7661,True,True,True,True,True,OK
+PCA_SPE,Normal,Congelado_primeira,Accelerometer1RMS,7661,True,True,True,True,True,OK
+PCA_SPE,Normal,Congelado_primeira,Accelerometer2RMS,7661,True,True,True,True,True,OK
+PCA_SPE,Normal,Congelado_primeira,Current,7661,True,True,True,True,True,OK
+PCA_SPE,Normal,Congelado_primeira,Pressure,7661,True,True,True,True,True,OK
+PCA_SPE,Normal,Congelado_primeira,Temperature,7661,True,True,True,True,True,OK
+PCA_SPE,Normal,Congelado_primeira,Thermocouple,7661,True,True,True,True,True,OK
+PCA_SPE,Normal,Congelado_primeira,Voltage,7661,True,True,True,True,True,OK
+PCA_SPE,Normal,Congelado_primeira,Volume Flow RateRMS,7661,True,True,True,True,True,OK
+PCA_SPE,Normal,Indisponivel_mediana,Accelerometer1RMS,7661,True,True,True,True,True,OK
+PCA_SPE,Normal,Indisponivel_mediana,Accelerometer2RMS,7661,True,True,True,True,True,OK
+PCA_SPE,Normal,Indisponivel_mediana,Current,7661,True,True,True,True,True,OK
+PCA_SPE,Normal,Indisponivel_mediana,Pressure,7661,True,True,True,True,True,OK
+PCA_SPE,Normal,Indisponivel_mediana,Temperature,7661,True,True,True,True,True,OK
+PCA_SPE,Normal,Indisponivel_mediana,Thermocouple,7661,True,True,True,True,True,OK
+PCA_SPE,Normal,Indisponivel_mediana,Voltage,7661,True,True,True,True,True,OK
+PCA_SPE,Normal,Indisponivel_mediana,Volume Flow RateRMS,7661,True,True,True,True,True,OK
+PCA_SPE,Normal,Referencia,Nenhum,7661,True,True,True,True,True,OK
+PCA_SPE,Original,Congelado_primeira,Accelerometer1RMS,7661,True,True,True,True,True,OK
+PCA_SPE,Original,Congelado_primeira,Accelerometer2RMS,7661,True,True,True,True,True,OK
+PCA_SPE,Original,Congelado_primeira,Current,7661,True,True,True,True,True,OK
+PCA_SPE,Original,Congelado_primeira,Pressure,7661,True,True,True,True,True,OK
+PCA_SPE,Original,Congelado_primeira,Temperature,7661,True,True,True,True,True,OK
+PCA_SPE,Original,Congelado_primeira,Thermocouple,7661,True,True,True,True,True,OK
+PCA_SPE,Original,Congelado_primeira,Voltage,7661,True,True,True,True,True,OK
+PCA_SPE,Original,Congelado_primeira,Volume Flow RateRMS,7661,True,True,True,True,True,OK
+PCA_SPE,Original,Indisponivel_mediana,Accelerometer1RMS,7661,True,True,True,True,True,OK
+PCA_SPE,Original,Indisponivel_mediana,Accelerometer2RMS,7661,True,True,True,True,True,OK
+PCA_SPE,Original,Indisponivel_mediana,Current,7661,True,True,True,True,True,OK
+PCA_SPE,Original,Indisponivel_mediana,Pressure,7661,True,True,True,True,True,OK
+PCA_SPE,Original,Indisponivel_mediana,Temperature,7661,True,True,True,True,True,OK
+PCA_SPE,Original,Indisponivel_mediana,Thermocouple,7661,True,True,True,True,True,OK
+PCA_SPE,Original,Indisponivel_mediana,Voltage,7661,True,True,True,True,True,OK
+PCA_SPE,Original,Indisponivel_mediana,Volume Flow RateRMS,7661,True,True,True,True,True,OK
+PCA_SPE,Original,Referencia,Nenhum,7661,True,True,True,True,True,OK
+PCA_T2,Normal,Congelado_primeira,Accelerometer1RMS,7661,True,True,True,True,True,OK
+PCA_T2,Normal,Congelado_primeira,Accelerometer2RMS,7661,True,True,True,True,True,OK
+PCA_T2,Normal,Congelado_primeira,Current,7661,True,True,True,True,True,OK
+PCA_T2,Normal,Congelado_primeira,Pressure,7661,True,True,True,True,True,OK
+PCA_T2,Normal,Congelado_primeira,Temperature,7661,True,True,True,True,True,OK
+PCA_T2,Normal,Congelado_primeira,Thermocouple,7661,True,True,True,True,True,OK
+PCA_T2,Normal,Congelado_primeira,Voltage,7661,True,True,True,True,True,OK
+PCA_T2,Normal,Congelado_primeira,Volume Flow RateRMS,7661,True,True,True,True,True,OK
+PCA_T2,Normal,Indisponivel_mediana,Accelerometer1RMS,7661,True,True,True,True,True,OK
+PCA_T2,Normal,Indisponivel_mediana,Accelerometer2RMS,7661,True,True,True,True,True,OK
+PCA_T2,Normal,Indisponivel_mediana,Current,7661,True,True,True,True,True,OK
+PCA_T2,Normal,Indisponivel_mediana,Pressure,7661,True,True,True,True,True,OK
+PCA_T2,Normal,Indisponivel_mediana,Temperature,7661,True,True,True,True,True,OK
+PCA_T2,Normal,Indisponivel_mediana,Thermocouple,7661,True,True,True,True,True,OK
+PCA_T2,Normal,Indisponivel_mediana,Voltage,7661,True,True,True,True,True,OK
+PCA_T2,Normal,Indisponivel_mediana,Volume Flow RateRMS,7661,True,True,True,True,True,OK
+PCA_T2,Normal,Referencia,Nenhum,7661,True,True,True,True,True,OK
+PCA_T2,Original,Congelado_primeira,Accelerometer1RMS,7661,True,True,True,True,True,OK
+PCA_T2,Original,Congelado_primeira,Accelerometer2RMS,7661,True,True,True,True,True,OK
+PCA_T2,Original,Congelado_primeira,Current,7661,True,True,True,True,True,OK
+PCA_T2,Original,Congelado_primeira,Pressure,7661,True,True,True,True,True,OK
+PCA_T2,Original,Congelado_primeira,Temperature,7661,True,True,True,True,True,OK
+PCA_T2,Original,Congelado_primeira,Thermocouple,7661,True,True,True,True,True,OK
+PCA_T2,Original,Congelado_primeira,Voltage,7661,True,True,True,True,True,OK
+PCA_T2,Original,Congelado_primeira,Volume Flow RateRMS,7661,True,True,True,True,True,OK
+PCA_T2,Original,Indisponivel_mediana,Accelerometer1RMS,7661,True,True,True,True,True,OK
+PCA_T2,Original,Indisponivel_mediana,Accelerometer2RMS,7661,True,True,True,True,True,OK
+PCA_T2,Original,Indisponivel_mediana,Current,7661,True,True,True,True,True,OK
+PCA_T2,Original,Indisponivel_mediana,Pressure,7661,True,True,True,True,True,OK
+PCA_T2,Original,Indisponivel_mediana,Temperature,7661,True,True,True,True,True,OK
+PCA_T2,Original,Indisponivel_mediana,Thermocouple,7661,True,True,True,True,True,OK
+PCA_T2,Original,Indisponivel_mediana,Voltage,7661,True,True,True,True,True,OK
+PCA_T2,Original,Indisponivel_mediana,Volume Flow RateRMS,7661,True,True,True,True,True,OK
+PCA_T2,Original,Referencia,Nenhum,7661,True,True,True,True,True,OK

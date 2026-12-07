@@ -1,0 +1,6 @@
+Modelo,Eventos,Detectados,Nao_detectados,Deteccao_eventos_pct,Atraso_medio_condicional_s,Atraso_mediano_condicional_s,Atraso_minimo_s,Atraso_maximo_s,Eventos_sinalizados_antes_CP2,Eventos_com_candidato_antecipado
+Isolation_Forest,7,3,4,42.857142857142854,16.0,16.0,4.0,28.0,3,0
+LSTM_Autoencoder,7,3,4,42.857142857142854,7.666666666666667,0.0,0.0,23.0,3,2
+One_Class_SVM,7,5,2,71.42857142857143,21.2,14.0,0.0,60.0,5,4
+PCA_SPE,7,5,2,71.42857142857143,33.4,7.0,0.0,108.0,4,4
+PCA_T2,7,5,2,71.42857142857143,82.2,27.0,20.0,309.0,4,3

@@ -1,0 +1,31 @@
+{
+    "dataset": "SKAB V1",
+    "cenario": "B",
+    "particao": "validation",
+    "avaliador_compartilhado": true,
+    "avaliador_modificado": false,
+    "hashes_conferidos": true,
+    "modelos_originais": 5,
+    "alternativas_exploratorias": 4,
+    "observacoes_por_modelo": 7661,
+    "experimentos": 7,
+    "changepoints_reais": 28,
+    "janela_temporal_oficial": "60s",
+    "direcao_janela": "righter",
+    "metodos_conversao_CP": [
+        "Transicoes_observadas",
+        "Maximo_movel_30"
+    ],
+    "maximo_movel_observacoes": 30,
+    "conversao_por_experimento": true,
+    "lacunas_temporais": "timestamps preservados; transicoes entre observacoes disponiveis; nao ha interpolacao",
+    "avaliacao_temporal_prevista": 18,
+    "avaliacao_temporal_concluida": 18,
+    "metricas_binarias_conferidas": true,
+    "novo_treinamento": false,
+    "limiares_alterados": false,
+    "modelo_alternativo_selecionado": false,
+    "teste_utilizado": false,
+    "comparacao_direta_leaderboard": false,
+    "point_adjustment": false
+}

@@ -1,0 +1,66 @@
+{
+    "dataset": "SKAB V1",
+    "cenario": "B",
+    "etapa": "1.22.D.1",
+    "particao": "validation",
+    "modelos": [
+        "Isolation_Forest",
+        "PCA_T2",
+        "PCA_SPE",
+        "One_Class_SVM"
+    ],
+    "regimes": [
+        "Original",
+        "Normal"
+    ],
+    "sensores_originais": [
+        "Accelerometer1RMS",
+        "Accelerometer2RMS",
+        "Current",
+        "Pressure",
+        "Temperature",
+        "Thermocouple",
+        "Voltage",
+        "Volume Flow RateRMS"
+    ],
+    "sensores_por_novo_modelo": 7,
+    "sensores_retirados_por_ajuste": 1,
+    "exclusao_efetiva": true,
+    "janela_observacoes": 60,
+    "atributos_temporais": 42,
+    "pca_retencao_minima": 0.95,
+    "hiperparametros_anteriores_preservados": true,
+    "pca_numero_componentes_recalculado": true,
+    "normalizacao_robusta_preservada": true,
+    "standard_scaler_reajustado_no_treino": true,
+    "percentil": 95,
+    "limiar_recalibrado_no_treino": true,
+    "novo_treinamento": true,
+    "novos_ajustes": 48,
+    "novas_configuracoes": 64,
+    "referencias": 8,
+    "configuracoes_totais": 72,
+    "observacoes_por_configuracao": 7661,
+    "previsoes_totais": 551592,
+    "selecao_normal_assistida_por_rotulos_treino": true,
+    "rotulos_como_preditores": false,
+    "rotulos_validacao_usados_somente_na_avaliacao": true,
+    "persistencia_temporal": false,
+    "teste_utilizado": false,
+    "modelos_anteriores_preservados": true,
+    "sensores_finais_selecionados": false,
+    "avaliacoes_temporais_OK": 72,
+    "hashes_avaliador": {
+        "SKAB_V1_evaluation.py": "e45f6f6ce12ebce2dc33b28bdd643126675feb1d313cf7fc25ec6ca533b2711e",
+        "SKAB_V1_official_metrics.py": "9d08a1bc655a044d911c7bb8bf258c59d43949b81532c84f5754ca0bee6ac7e7",
+        "SKAB_V1_metric_config.json": "80a7c0ea00eecc3030c57425211d6a3901314fcc33111fad75d6d89f5fb77bc0"
+    },
+    "erros_temporais": [],
+    "limitacoes": [
+        "Ablacao de apenas um sensor por configuracao",
+        "Analise exploratoria na validacao",
+        "Configuracoes temporais de 60 observacoes",
+        "Mudanca da dimensao altera a geometria dos atributos",
+        "PCA com sete componentes pode ter SPE residual degenerado"
+    ]
+}

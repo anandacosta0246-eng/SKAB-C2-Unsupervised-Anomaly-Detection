@@ -1,0 +1,97 @@
+Modelo,Regime,experiment,row_id,Atraso_s,Alarme_ja_ativo_CP1,Score,Sensor,Metodo,Contribuicao,Participacao_pct
+Isolation_Forest,Original,other/13.csv,499,4.0,False,0.5393819570246111,Accelerometer1RMS,SHAP_liquido,0.0176625063823949,
+Isolation_Forest,Original,other/13.csv,499,4.0,False,0.5393819570246111,Accelerometer2RMS,SHAP_liquido,0.0195065408557406,
+Isolation_Forest,Original,other/13.csv,499,4.0,False,0.5393819570246111,Current,SHAP_liquido,0.0206480350738594,
+Isolation_Forest,Original,other/13.csv,499,4.0,False,0.5393819570246111,Pressure,SHAP_liquido,-0.0049990202387888,
+Isolation_Forest,Original,other/13.csv,499,4.0,False,0.5393819570246111,Temperature,SHAP_liquido,0.0053120667668226,
+Isolation_Forest,Original,other/13.csv,499,4.0,False,0.5393819570246111,Thermocouple,SHAP_liquido,0.0098947006007616,
+Isolation_Forest,Original,other/13.csv,499,4.0,False,0.5393819570246111,Voltage,SHAP_liquido,0.0099845913409292,
+Isolation_Forest,Original,other/13.csv,499,4.0,False,0.5393819570246111,Volume Flow RateRMS,SHAP_liquido,0.0468454845612412,
+Isolation_Forest,Original,other/6.csv,600,28.0,False,0.5373488248100732,Accelerometer1RMS,SHAP_liquido,0.0494925507884095,
+Isolation_Forest,Original,other/6.csv,600,28.0,False,0.5373488248100732,Accelerometer2RMS,SHAP_liquido,0.038861367149542,
+Isolation_Forest,Original,other/6.csv,600,28.0,False,0.5373488248100732,Current,SHAP_liquido,0.0226308900399625,
+Isolation_Forest,Original,other/6.csv,600,28.0,False,0.5373488248100732,Pressure,SHAP_liquido,-0.0057324587908415,
+Isolation_Forest,Original,other/6.csv,600,28.0,False,0.5373488248100732,Temperature,SHAP_liquido,0.0024779646474463,
+Isolation_Forest,Original,other/6.csv,600,28.0,False,0.5373488248100732,Thermocouple,SHAP_liquido,0.0072168618650982,
+Isolation_Forest,Original,other/6.csv,600,28.0,False,0.5373488248100732,Voltage,SHAP_liquido,0.0074072011639394,
+Isolation_Forest,Original,other/6.csv,600,28.0,False,0.5373488248100732,Volume Flow RateRMS,SHAP_liquido,0.0004673962648664,
+Isolation_Forest,Original,other/9.csv,587,16.0,False,0.5331037919457635,Accelerometer1RMS,SHAP_liquido,0.0287397136224227,
+Isolation_Forest,Original,other/9.csv,587,16.0,False,0.5331037919457635,Accelerometer2RMS,SHAP_liquido,0.0189889727378711,
+Isolation_Forest,Original,other/9.csv,587,16.0,False,0.5331037919457635,Current,SHAP_liquido,0.0258645449514318,
+Isolation_Forest,Original,other/9.csv,587,16.0,False,0.5331037919457635,Pressure,SHAP_liquido,0.0045576751069232,
+Isolation_Forest,Original,other/9.csv,587,16.0,False,0.5331037919457635,Temperature,SHAP_liquido,0.0004670353574612,
+Isolation_Forest,Original,other/9.csv,587,16.0,False,0.5331037919457635,Thermocouple,SHAP_liquido,0.0092233120528414,
+Isolation_Forest,Original,other/9.csv,587,16.0,False,0.5331037919457635,Voltage,SHAP_liquido,0.0309869005408963,
+Isolation_Forest,Original,other/9.csv,587,16.0,False,0.5331037919457635,Volume Flow RateRMS,SHAP_liquido,-0.0002514141057345,
+Isolation_Forest,Normal,other/13.csv,495,0.0,True,0.549706417757596,Accelerometer1RMS,SHAP_liquido,0.0200538158057196,
+Isolation_Forest,Normal,other/13.csv,495,0.0,True,0.549706417757596,Accelerometer2RMS,SHAP_liquido,0.0346658494330383,
+Isolation_Forest,Normal,other/13.csv,495,0.0,True,0.549706417757596,Current,SHAP_liquido,0.0229548678187092,
+Isolation_Forest,Normal,other/13.csv,495,0.0,True,0.549706417757596,Pressure,SHAP_liquido,0.0001104618067546,
+Isolation_Forest,Normal,other/13.csv,495,0.0,True,0.549706417757596,Temperature,SHAP_liquido,0.0085149302493444,
+Isolation_Forest,Normal,other/13.csv,495,0.0,True,0.549706417757596,Thermocouple,SHAP_liquido,0.0063835051898495,
+Isolation_Forest,Normal,other/13.csv,495,0.0,True,0.549706417757596,Voltage,SHAP_liquido,0.0041140368961703,
+Isolation_Forest,Normal,other/13.csv,495,0.0,True,0.549706417757596,Volume Flow RateRMS,SHAP_liquido,0.0076933649648719,
+Isolation_Forest,Normal,other/6.csv,574,1.0,False,0.5417504885169814,Accelerometer1RMS,SHAP_liquido,0.038641422623009,
+Isolation_Forest,Normal,other/6.csv,574,1.0,False,0.5417504885169814,Accelerometer2RMS,SHAP_liquido,0.0416943867549945,
+Isolation_Forest,Normal,other/6.csv,574,1.0,False,0.5417504885169814,Current,SHAP_liquido,0.0084603217448962,
+Isolation_Forest,Normal,other/6.csv,574,1.0,False,0.5417504885169814,Pressure,SHAP_liquido,-0.0038476010248482,
+Isolation_Forest,Normal,other/6.csv,574,1.0,False,0.5417504885169814,Temperature,SHAP_liquido,0.0047647794597297,
+Isolation_Forest,Normal,other/6.csv,574,1.0,False,0.5417504885169814,Thermocouple,SHAP_liquido,0.0073068370765085,
+Isolation_Forest,Normal,other/6.csv,574,1.0,False,0.5417504885169814,Voltage,SHAP_liquido,-0.0014471592018141,
+Isolation_Forest,Normal,other/6.csv,574,1.0,False,0.5417504885169814,Volume Flow RateRMS,SHAP_liquido,0.0009619154913677,
+Isolation_Forest,Normal,other/9.csv,572,0.0,True,0.562497386306409,Accelerometer1RMS,SHAP_liquido,0.0183553809786059,
+Isolation_Forest,Normal,other/9.csv,572,0.0,True,0.562497386306409,Accelerometer2RMS,SHAP_liquido,0.0145749029155515,
+Isolation_Forest,Normal,other/9.csv,572,0.0,True,0.562497386306409,Current,SHAP_liquido,0.0256601679214183,
+Isolation_Forest,Normal,other/9.csv,572,0.0,True,0.562497386306409,Pressure,SHAP_liquido,-0.0016458037833664,
+Isolation_Forest,Normal,other/9.csv,572,0.0,True,0.562497386306409,Temperature,SHAP_liquido,0.0050614046290377,
+Isolation_Forest,Normal,other/9.csv,572,0.0,True,0.562497386306409,Thermocouple,SHAP_liquido,0.0239515809517228,
+Isolation_Forest,Normal,other/9.csv,572,0.0,True,0.562497386306409,Voltage,SHAP_liquido,0.0238697335616909,
+Isolation_Forest,Normal,other/9.csv,572,0.0,True,0.562497386306409,Volume Flow RateRMS,SHAP_liquido,0.0074544335386101,
+LSTM_Autoencoder,Original,other/13.csv,495,0.0,True,0.2295509143746342,Accelerometer1RMS,MSE_sensor/8,0.0001380719087878,0.0601487078210838
+LSTM_Autoencoder,Original,other/13.csv,495,0.0,True,0.2295509143746342,Accelerometer2RMS,MSE_sensor/8,0.0001082692542097,0.0471656819598151
+LSTM_Autoencoder,Original,other/13.csv,495,0.0,True,0.2295509143746342,Current,MSE_sensor/8,0.0446036135768791,19.430815032208784
+LSTM_Autoencoder,Original,other/13.csv,495,0.0,True,0.2295509143746342,Pressure,MSE_sensor/8,0.0710087422644712,30.933765808740272
+LSTM_Autoencoder,Original,other/13.csv,495,0.0,True,0.2295509143746342,Temperature,MSE_sensor/8,4.07983606227125e-05,0.017773120500896
+LSTM_Autoencoder,Original,other/13.csv,495,0.0,True,0.2295509143746342,Thermocouple,MSE_sensor/8,0.0001532971849204,0.0667813436239527
+LSTM_Autoencoder,Original,other/13.csv,495,0.0,True,0.2295509143746342,Voltage,MSE_sensor/8,0.1134775712795073,49.434597805307966
+LSTM_Autoencoder,Original,other/13.csv,495,0.0,True,0.2295509143746342,Volume Flow RateRMS,MSE_sensor/8,2.05505452357375e-05,0.0089524998372249
+LSTM_Autoencoder,Original,other/6.csv,595,23.0,False,0.2210635498749067,Accelerometer1RMS,MSE_sensor/8,0.0116076457253861,5.250818478195332
+LSTM_Autoencoder,Original,other/6.csv,595,23.0,False,0.2210635498749067,Accelerometer2RMS,MSE_sensor/8,0.0060837551994129,2.7520390416491343
+LSTM_Autoencoder,Original,other/6.csv,595,23.0,False,0.2210635498749067,Current,MSE_sensor/8,0.0306612991388726,13.869902639409794
+LSTM_Autoencoder,Original,other/6.csv,595,23.0,False,0.2210635498749067,Pressure,MSE_sensor/8,0.0712574613646929,32.23392612894139
+LSTM_Autoencoder,Original,other/6.csv,595,23.0,False,0.2210635498749067,Temperature,MSE_sensor/8,0.0019831477615988,0.8970939635779304
+LSTM_Autoencoder,Original,other/6.csv,595,23.0,False,0.2210635498749067,Thermocouple,MSE_sensor/8,0.0003788291820435,0.1713666419714515
+LSTM_Autoencoder,Original,other/6.csv,595,23.0,False,0.2210635498749067,Voltage,MSE_sensor/8,0.0990796111701906,44.81951512416085
+LSTM_Autoencoder,Original,other/6.csv,595,23.0,False,0.2210635498749067,Volume Flow RateRMS,MSE_sensor/8,1.180033270896293e-05,0.0053379820941265
+LSTM_Autoencoder,Original,other/9.csv,572,0.0,True,0.2255839007535494,Accelerometer1RMS,MSE_sensor/8,0.0001415772761942,0.0627603635371505
+LSTM_Autoencoder,Original,other/9.csv,572,0.0,True,0.2255839007535494,Accelerometer2RMS,MSE_sensor/8,0.0001990272261879,0.0882275842926342
+LSTM_Autoencoder,Original,other/9.csv,572,0.0,True,0.2255839007535494,Current,MSE_sensor/8,0.042523981667507,18.85062787080915
+LSTM_Autoencoder,Original,other/9.csv,572,0.0,True,0.2255839007535494,Pressure,MSE_sensor/8,0.0596632405006674,26.44835925851357
+LSTM_Autoencoder,Original,other/9.csv,572,0.0,True,0.2255839007535494,Temperature,MSE_sensor/8,6.931949509225e-05,0.0307289194223047
+LSTM_Autoencoder,Original,other/9.csv,572,0.0,True,0.2255839007535494,Thermocouple,MSE_sensor/8,0.0006832586919838,0.3028845097994431
+LSTM_Autoencoder,Original,other/9.csv,572,0.0,True,0.2255839007535494,Voltage,MSE_sensor/8,0.1222549500007485,54.1948913873567
+LSTM_Autoencoder,Original,other/9.csv,572,0.0,True,0.2255839007535494,Volume Flow RateRMS,MSE_sensor/8,4.854589516805e-05,0.0215201062690579
+LSTM_Autoencoder,Normal,other/13.csv,495,0.0,True,0.2411891619316054,Accelerometer1RMS,MSE_sensor/8,0.0008402065503019,0.3483599941112753
+LSTM_Autoencoder,Normal,other/13.csv,495,0.0,True,0.2411891619316054,Accelerometer2RMS,MSE_sensor/8,0.0003929391217804,0.1629174041791632
+LSTM_Autoencoder,Normal,other/13.csv,495,0.0,True,0.2411891619316054,Current,MSE_sensor/8,0.0460086822975978,19.07576689148437
+LSTM_Autoencoder,Normal,other/13.csv,495,0.0,True,0.2411891619316054,Pressure,MSE_sensor/8,0.0749246207776251,31.06467147096423
+LSTM_Autoencoder,Normal,other/13.csv,495,0.0,True,0.2411891619316054,Temperature,MSE_sensor/8,0.0005478212885981,0.2271334599825517
+LSTM_Autoencoder,Normal,other/13.csv,495,0.0,True,0.2411891619316054,Thermocouple,MSE_sensor/8,0.0016605341198382,0.688477917722167
+LSTM_Autoencoder,Normal,other/13.csv,495,0.0,True,0.2411891619316054,Voltage,MSE_sensor/8,0.1167769321763294,48.4171557465937
+LSTM_Autoencoder,Normal,other/13.csv,495,0.0,True,0.2411891619316054,Volume Flow RateRMS,MSE_sensor/8,3.74255995340875e-05,0.015517114962529
+LSTM_Autoencoder,Normal,other/6.csv,593,21.0,False,0.2309914690453617,Accelerometer1RMS,MSE_sensor/8,0.0171705536360204,7.433414622186135
+LSTM_Autoencoder,Normal,other/6.csv,593,21.0,False,0.2309914690453617,Accelerometer2RMS,MSE_sensor/8,0.008550877427925,3.701815250261822
+LSTM_Autoencoder,Normal,other/6.csv,593,21.0,False,0.2309914690453617,Current,MSE_sensor/8,0.0323674518264062,14.01240139307916
+LSTM_Autoencoder,Normal,other/6.csv,593,21.0,False,0.2309914690453617,Pressure,MSE_sensor/8,0.0799851208853045,34.62687224591712
+LSTM_Autoencoder,Normal,other/6.csv,593,21.0,False,0.2309914690453617,Temperature,MSE_sensor/8,0.0015761845953929,0.6823561934590037
+LSTM_Autoencoder,Normal,other/6.csv,593,21.0,False,0.2309914690453617,Thermocouple,MSE_sensor/8,0.0003792393611767,0.16417894684339
+LSTM_Autoencoder,Normal,other/6.csv,593,21.0,False,0.2309914690453617,Voltage,MSE_sensor/8,0.090933376514465,39.36655188621173
+LSTM_Autoencoder,Normal,other/6.csv,593,21.0,False,0.2309914690453617,Volume Flow RateRMS,MSE_sensor/8,2.86647986706375e-05,0.0124094620416515
+LSTM_Autoencoder,Normal,other/9.csv,572,0.0,False,0.2295435367194532,Accelerometer1RMS,MSE_sensor/8,0.000453727578632,0.1976651510717957
+LSTM_Autoencoder,Normal,other/9.csv,572,0.0,False,0.2295435367194532,Accelerometer2RMS,MSE_sensor/8,0.0004975746695642,0.2167670136460302
+LSTM_Autoencoder,Normal,other/9.csv,572,0.0,False,0.2295435367194532,Current,MSE_sensor/8,0.0435991245637509,18.993836719104635
+LSTM_Autoencoder,Normal,other/9.csv,572,0.0,False,0.2295435367194532,Pressure,MSE_sensor/8,0.0612933746879157,26.702287315032617
+LSTM_Autoencoder,Normal,other/9.csv,572,0.0,False,0.2295435367194532,Temperature,MSE_sensor/8,5.68171861869875e-05,0.0247522483094042
+LSTM_Autoencoder,Normal,other/9.csv,572,0.0,False,0.2295435367194532,Thermocouple,MSE_sensor/8,0.0006910635902427,0.3010599209714742
+LSTM_Autoencoder,Normal,other/9.csv,572,0.0,False,0.2295435367194532,Voltage,MSE_sensor/8,0.12289717624487,53.539811227651455
+LSTM_Autoencoder,Normal,other/9.csv,572,0.0,False,0.2295435367194532,Volume Flow RateRMS,MSE_sensor/8,5.46781982904625e-05,0.023820404212596

@@ -1,0 +1,11 @@
+Modelo,Regime,CP_reais,CP_previstos,Metodo_CP,Status,ADD_s,CP_detectados,CP_perdidos,FP_temporais,NAB_Standard,NAB_LowFP,NAB_LowFN
+Isolation_Forest,Normal,27,461,Transicoes_observadas,OK,9.666666,6,21,396,-60.33,-141.18,-32.81
+Isolation_Forest,Original,27,52,Transicoes_observadas,OK,25.5,4,23,42,2.45,-6.48,6.57
+LSTM_Autoencoder,Normal,27,100,Transicoes_observadas,OK,21.5,4,23,89,-7.71,-26.27,-0.2
+LSTM_Autoencoder,Original,27,106,Transicoes_observadas,OK,18.5,4,23,91,-6.82,-25.67,0.39
+One_Class_SVM,Normal,27,667,Transicoes_observadas,OK,18.714285,21,6,557,-49.56,-164.4,-7.11
+One_Class_SVM,Original,27,296,Transicoes_observadas,OK,14.875,16,11,238,1.72,-47.66,20.9
+PCA_SPE,Normal,27,396,Transicoes_observadas,OK,8.0,8,19,324,-37.94,-104.1,-15.42
+PCA_SPE,Original,27,464,Transicoes_observadas,OK,7.5,8,19,385,-50.19,-128.75,-23.58
+PCA_T2,Normal,27,582,Transicoes_observadas,OK,14.5,18,9,472,-37.64,-134.6,-2.87
+PCA_T2,Original,27,230,Transicoes_observadas,OK,18.777777,9,18,191,-11.18,-50.64,3.66

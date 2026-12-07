@@ -1,0 +1,47 @@
+{
+    "dataset": "SKAB V1",
+    "cenario": "B",
+    "particao": "validation",
+    "regimes": {
+        "Original": "treino sem selecao pelos rotulos",
+        "Normal": "treino exclusivamente normal, selecao assistida"
+    },
+    "modelos": [
+        "Isolation_Forest",
+        "PCA_T2",
+        "PCA_SPE",
+        "One_Class_SVM",
+        "LSTM_Autoencoder"
+    ],
+    "configuracoes": 10,
+    "percentil": 95,
+    "limiares_ajustados_no_treino": true,
+    "persistencia_temporal": false,
+    "observacoes_por_configuracao": 7661,
+    "observacoes_normais": 4987,
+    "observacoes_anomalas": 2674,
+    "eventos": 7,
+    "changepoints": 28,
+    "cobertura_pct": 100,
+    "avaliador_oficial_utilizado": true,
+    "hashes_conferidos": true,
+    "metricas_originais_reproduzidas": true,
+    "metodo_CP": "Transicoes_observadas",
+    "janela_ADD_NAB": "60s",
+    "antecedencia_candidata": {
+        "janela_anterior_s": 60,
+        "alarme_continuo_ate_CP1": true,
+        "lacuna_maxima_s": 2,
+        "precursor_fisico_confirmado": false,
+        "alarmes_anteriores_contabilizados_como_FP": true
+    },
+    "FA_dia": "episodios por dia equivalente de observacoes normais",
+    "exposicao_normal_s": 4987,
+    "rotulos_validacao_usados_na_avaliacao": true,
+    "novo_treinamento": false,
+    "teste_utilizado": false,
+    "modelo_final_selecionado": false,
+    "natureza": "comparacao exploratoria na validacao",
+    "limitacao_comparacao": "mudam composicao, quantidade, normalizacao e ajustes do treino",
+    "erros_temporais": []
+}

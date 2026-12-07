@@ -1,0 +1,2753 @@
+epoca,loss,Modelo,Regime,Sensor_retirado
+1,0.2229088991880417,LSTM_Autoencoder,Original,Pressure
+2,0.1474111229181289,LSTM_Autoencoder,Original,Pressure
+3,0.1406389474868774,LSTM_Autoencoder,Original,Pressure
+4,0.1385963857173919,LSTM_Autoencoder,Original,Pressure
+5,0.1375479251146316,LSTM_Autoencoder,Original,Pressure
+6,0.1352907717227935,LSTM_Autoencoder,Original,Pressure
+7,0.1334088444709777,LSTM_Autoencoder,Original,Pressure
+8,0.1334487795829773,LSTM_Autoencoder,Original,Pressure
+9,0.1326480954885482,LSTM_Autoencoder,Original,Pressure
+10,0.1315088719129562,LSTM_Autoencoder,Original,Pressure
+11,0.1307974010705948,LSTM_Autoencoder,Original,Pressure
+12,0.1299455612897873,LSTM_Autoencoder,Original,Pressure
+13,0.1294655203819275,LSTM_Autoencoder,Original,Pressure
+14,0.1293016821146011,LSTM_Autoencoder,Original,Pressure
+15,0.1294888854026794,LSTM_Autoencoder,Original,Pressure
+16,0.1292603760957718,LSTM_Autoencoder,Original,Pressure
+17,0.1284655481576919,LSTM_Autoencoder,Original,Pressure
+18,0.1287857145071029,LSTM_Autoencoder,Original,Pressure
+19,0.1281915754079818,LSTM_Autoencoder,Original,Pressure
+20,0.1306194812059402,LSTM_Autoencoder,Original,Pressure
+21,0.1300813257694244,LSTM_Autoencoder,Original,Pressure
+22,0.1296966671943664,LSTM_Autoencoder,Original,Pressure
+23,0.1283559501171112,LSTM_Autoencoder,Original,Pressure
+24,0.1279317289590835,LSTM_Autoencoder,Original,Pressure
+25,0.1275155991315841,LSTM_Autoencoder,Original,Pressure
+26,0.1265208125114441,LSTM_Autoencoder,Original,Pressure
+27,0.1265291273593902,LSTM_Autoencoder,Original,Pressure
+28,0.1262950450181961,LSTM_Autoencoder,Original,Pressure
+29,0.126096099615097,LSTM_Autoencoder,Original,Pressure
+30,0.1258918792009353,LSTM_Autoencoder,Original,Pressure
+31,0.1256533712148666,LSTM_Autoencoder,Original,Pressure
+32,0.1258326172828674,LSTM_Autoencoder,Original,Pressure
+33,0.1252745538949966,LSTM_Autoencoder,Original,Pressure
+34,0.124862790107727,LSTM_Autoencoder,Original,Pressure
+35,0.1247336342930793,LSTM_Autoencoder,Original,Pressure
+36,0.1243201717734336,LSTM_Autoencoder,Original,Pressure
+37,0.1244898810982704,LSTM_Autoencoder,Original,Pressure
+38,0.1242162361741066,LSTM_Autoencoder,Original,Pressure
+39,0.1239437684416771,LSTM_Autoencoder,Original,Pressure
+40,0.1238784417510032,LSTM_Autoencoder,Original,Pressure
+41,0.1243980303406715,LSTM_Autoencoder,Original,Pressure
+42,0.1245590224862098,LSTM_Autoencoder,Original,Pressure
+43,0.1233067438006401,LSTM_Autoencoder,Original,Pressure
+44,0.1234251111745834,LSTM_Autoencoder,Original,Pressure
+45,0.1232849285006523,LSTM_Autoencoder,Original,Pressure
+46,0.1254325807094574,LSTM_Autoencoder,Original,Pressure
+47,0.1270324438810348,LSTM_Autoencoder,Original,Pressure
+48,0.1253866255283355,LSTM_Autoencoder,Original,Pressure
+49,0.1236590296030044,LSTM_Autoencoder,Original,Pressure
+50,0.1231801360845565,LSTM_Autoencoder,Original,Pressure
+51,0.1228334531188011,LSTM_Autoencoder,Original,Pressure
+52,0.1225430592894554,LSTM_Autoencoder,Original,Pressure
+53,0.1222250089049339,LSTM_Autoencoder,Original,Pressure
+54,0.1218337267637252,LSTM_Autoencoder,Original,Pressure
+55,0.121658019721508,LSTM_Autoencoder,Original,Pressure
+56,0.1222682371735572,LSTM_Autoencoder,Original,Pressure
+57,0.1216377988457679,LSTM_Autoencoder,Original,Pressure
+58,0.1213547587394714,LSTM_Autoencoder,Original,Pressure
+59,0.1213374957442283,LSTM_Autoencoder,Original,Pressure
+60,0.1207639351487159,LSTM_Autoencoder,Original,Pressure
+61,0.1205559149384498,LSTM_Autoencoder,Original,Pressure
+62,0.1202890649437904,LSTM_Autoencoder,Original,Pressure
+63,0.1202099919319152,LSTM_Autoencoder,Original,Pressure
+64,0.1202815026044845,LSTM_Autoencoder,Original,Pressure
+65,0.1200517266988754,LSTM_Autoencoder,Original,Pressure
+66,0.1198014989495277,LSTM_Autoencoder,Original,Pressure
+67,0.119888462126255,LSTM_Autoencoder,Original,Pressure
+68,0.1194404363632202,LSTM_Autoencoder,Original,Pressure
+69,0.1194169744849205,LSTM_Autoencoder,Original,Pressure
+70,0.11962890625,LSTM_Autoencoder,Original,Pressure
+71,0.1192537695169448,LSTM_Autoencoder,Original,Pressure
+72,0.119436964392662,LSTM_Autoencoder,Original,Pressure
+73,0.1190877631306648,LSTM_Autoencoder,Original,Pressure
+74,0.119195282459259,LSTM_Autoencoder,Original,Pressure
+75,0.1187827959656715,LSTM_Autoencoder,Original,Pressure
+76,0.1185729503631591,LSTM_Autoencoder,Original,Pressure
+77,0.1191328093409538,LSTM_Autoencoder,Original,Pressure
+78,0.1184168383479118,LSTM_Autoencoder,Original,Pressure
+79,0.1188111677765846,LSTM_Autoencoder,Original,Pressure
+80,0.1183757483959198,LSTM_Autoencoder,Original,Pressure
+81,0.1180242523550987,LSTM_Autoencoder,Original,Pressure
+82,0.1180479452013969,LSTM_Autoencoder,Original,Pressure
+83,0.1178329512476921,LSTM_Autoencoder,Original,Pressure
+84,0.1173715218901634,LSTM_Autoencoder,Original,Pressure
+85,0.1172706261277198,LSTM_Autoencoder,Original,Pressure
+86,0.1169290989637374,LSTM_Autoencoder,Original,Pressure
+87,0.1174291893839836,LSTM_Autoencoder,Original,Pressure
+88,0.1171882972121238,LSTM_Autoencoder,Original,Pressure
+89,0.1168558001518249,LSTM_Autoencoder,Original,Pressure
+90,0.1166966408491134,LSTM_Autoencoder,Original,Pressure
+91,0.1166929751634597,LSTM_Autoencoder,Original,Pressure
+92,0.1167178899049758,LSTM_Autoencoder,Original,Pressure
+93,0.1161424815654754,LSTM_Autoencoder,Original,Pressure
+94,0.1161859929561615,LSTM_Autoencoder,Original,Pressure
+95,0.1160854622721672,LSTM_Autoencoder,Original,Pressure
+96,0.1160311624407768,LSTM_Autoencoder,Original,Pressure
+97,0.1158638298511505,LSTM_Autoencoder,Original,Pressure
+98,0.1157882586121559,LSTM_Autoencoder,Original,Pressure
+99,0.1154878512024879,LSTM_Autoencoder,Original,Pressure
+100,0.1154291927814483,LSTM_Autoencoder,Original,Pressure
+101,0.1151702851057052,LSTM_Autoencoder,Original,Pressure
+102,0.1152763813734054,LSTM_Autoencoder,Original,Pressure
+103,0.1151548996567726,LSTM_Autoencoder,Original,Pressure
+104,0.1148928925395011,LSTM_Autoencoder,Original,Pressure
+105,0.1148326098918914,LSTM_Autoencoder,Original,Pressure
+106,0.1150940060615539,LSTM_Autoencoder,Original,Pressure
+107,0.1149385198950767,LSTM_Autoencoder,Original,Pressure
+108,0.1144570633769035,LSTM_Autoencoder,Original,Pressure
+109,0.1146589219570159,LSTM_Autoencoder,Original,Pressure
+110,0.1148189604282379,LSTM_Autoencoder,Original,Pressure
+111,0.1142777130007743,LSTM_Autoencoder,Original,Pressure
+112,0.1146619170904159,LSTM_Autoencoder,Original,Pressure
+113,0.1144023463129997,LSTM_Autoencoder,Original,Pressure
+114,0.1143976897001266,LSTM_Autoencoder,Original,Pressure
+115,0.1145929992198944,LSTM_Autoencoder,Original,Pressure
+116,0.1140667796134948,LSTM_Autoencoder,Original,Pressure
+117,0.1142022311687469,LSTM_Autoencoder,Original,Pressure
+118,0.1142658218741417,LSTM_Autoencoder,Original,Pressure
+119,0.1141284853219986,LSTM_Autoencoder,Original,Pressure
+120,0.1139421984553337,LSTM_Autoencoder,Original,Pressure
+121,0.1141196712851524,LSTM_Autoencoder,Original,Pressure
+122,0.1140178591012954,LSTM_Autoencoder,Original,Pressure
+123,0.1137851402163505,LSTM_Autoencoder,Original,Pressure
+124,0.1141407340764999,LSTM_Autoencoder,Original,Pressure
+125,0.1136221960186958,LSTM_Autoencoder,Original,Pressure
+126,0.1137018650770187,LSTM_Autoencoder,Original,Pressure
+127,0.1137014701962471,LSTM_Autoencoder,Original,Pressure
+128,0.1131059974431991,LSTM_Autoencoder,Original,Pressure
+129,0.1129902824759483,LSTM_Autoencoder,Original,Pressure
+130,0.1128543242812156,LSTM_Autoencoder,Original,Pressure
+131,0.1129830703139305,LSTM_Autoencoder,Original,Pressure
+132,0.1126143038272857,LSTM_Autoencoder,Original,Pressure
+133,0.1127132996916771,LSTM_Autoencoder,Original,Pressure
+134,0.1127285286784172,LSTM_Autoencoder,Original,Pressure
+135,0.1127133667469024,LSTM_Autoencoder,Original,Pressure
+136,0.1125788316130638,LSTM_Autoencoder,Original,Pressure
+137,0.1121511086821556,LSTM_Autoencoder,Original,Pressure
+138,0.1124453619122505,LSTM_Autoencoder,Original,Pressure
+139,0.1121880933642387,LSTM_Autoencoder,Original,Pressure
+140,0.1120294332504272,LSTM_Autoencoder,Original,Pressure
+141,0.1121204197406768,LSTM_Autoencoder,Original,Pressure
+142,0.1119184717535972,LSTM_Autoencoder,Original,Pressure
+143,0.1118319779634475,LSTM_Autoencoder,Original,Pressure
+144,0.1115903034806251,LSTM_Autoencoder,Original,Pressure
+145,0.111784741282463,LSTM_Autoencoder,Original,Pressure
+146,0.1114034727215766,LSTM_Autoencoder,Original,Pressure
+147,0.1114484518766403,LSTM_Autoencoder,Original,Pressure
+148,0.1113500297069549,LSTM_Autoencoder,Original,Pressure
+149,0.1121787652373313,LSTM_Autoencoder,Original,Pressure
+150,0.111753724515438,LSTM_Autoencoder,Original,Pressure
+151,0.1113050505518913,LSTM_Autoencoder,Original,Pressure
+152,0.1106230393052101,LSTM_Autoencoder,Original,Pressure
+153,0.110668808221817,LSTM_Autoencoder,Original,Pressure
+154,0.1106943190097808,LSTM_Autoencoder,Original,Pressure
+155,0.1103458851575851,LSTM_Autoencoder,Original,Pressure
+156,0.1107842102646827,LSTM_Autoencoder,Original,Pressure
+157,0.1103066951036453,LSTM_Autoencoder,Original,Pressure
+158,0.1103637889027595,LSTM_Autoencoder,Original,Pressure
+159,0.110802061855793,LSTM_Autoencoder,Original,Pressure
+160,0.1105980575084686,LSTM_Autoencoder,Original,Pressure
+161,0.1103724986314773,LSTM_Autoencoder,Original,Pressure
+162,0.1100378856062889,LSTM_Autoencoder,Original,Pressure
+163,0.1094994395971298,LSTM_Autoencoder,Original,Pressure
+164,0.1095632165670394,LSTM_Autoencoder,Original,Pressure
+165,0.1095554381608963,LSTM_Autoencoder,Original,Pressure
+166,0.1097526624798774,LSTM_Autoencoder,Original,Pressure
+167,0.109855942428112,LSTM_Autoencoder,Original,Pressure
+168,0.1097293496131897,LSTM_Autoencoder,Original,Pressure
+169,0.1094817891716957,LSTM_Autoencoder,Original,Pressure
+170,0.1095097213983535,LSTM_Autoencoder,Original,Pressure
+171,0.109232448041439,LSTM_Autoencoder,Original,Pressure
+172,0.1096696853637695,LSTM_Autoencoder,Original,Pressure
+173,0.1095529794692993,LSTM_Autoencoder,Original,Pressure
+174,0.1094575300812721,LSTM_Autoencoder,Original,Pressure
+175,0.1096736937761306,LSTM_Autoencoder,Original,Pressure
+176,0.1088642477989196,LSTM_Autoencoder,Original,Pressure
+177,0.1088809445500373,LSTM_Autoencoder,Original,Pressure
+178,0.1086712926626205,LSTM_Autoencoder,Original,Pressure
+179,0.1088190898299217,LSTM_Autoencoder,Original,Pressure
+180,0.1084170714020729,LSTM_Autoencoder,Original,Pressure
+181,0.1088170111179351,LSTM_Autoencoder,Original,Pressure
+182,0.1091318652033805,LSTM_Autoencoder,Original,Pressure
+183,0.1087685748934745,LSTM_Autoencoder,Original,Pressure
+184,0.1084444969892501,LSTM_Autoencoder,Original,Pressure
+185,0.1083598136901855,LSTM_Autoencoder,Original,Pressure
+186,0.1082441136240959,LSTM_Autoencoder,Original,Pressure
+187,0.1081083118915557,LSTM_Autoencoder,Original,Pressure
+188,0.1077395007014274,LSTM_Autoencoder,Original,Pressure
+189,0.1078403145074844,LSTM_Autoencoder,Original,Pressure
+190,0.1074624210596084,LSTM_Autoencoder,Original,Pressure
+191,0.1076059862971305,LSTM_Autoencoder,Original,Pressure
+192,0.1074520349502563,LSTM_Autoencoder,Original,Pressure
+193,0.1073214188218116,LSTM_Autoencoder,Original,Pressure
+194,0.1079185903072357,LSTM_Autoencoder,Original,Pressure
+195,0.1080043539404869,LSTM_Autoencoder,Original,Pressure
+196,0.1086743548512458,LSTM_Autoencoder,Original,Pressure
+1,0.2081870585680008,LSTM_Autoencoder,Normal,Pressure
+2,0.1451866626739502,LSTM_Autoencoder,Normal,Pressure
+3,0.1396757066249847,LSTM_Autoencoder,Normal,Pressure
+4,0.1364304572343826,LSTM_Autoencoder,Normal,Pressure
+5,0.1352804899215698,LSTM_Autoencoder,Normal,Pressure
+6,0.133583053946495,LSTM_Autoencoder,Normal,Pressure
+7,0.1324680894613266,LSTM_Autoencoder,Normal,Pressure
+8,0.131782978773117,LSTM_Autoencoder,Normal,Pressure
+9,0.131401777267456,LSTM_Autoencoder,Normal,Pressure
+10,0.1311773359775543,LSTM_Autoencoder,Normal,Pressure
+11,0.1306997090578079,LSTM_Autoencoder,Normal,Pressure
+12,0.1305338442325592,LSTM_Autoencoder,Normal,Pressure
+13,0.1302995532751083,LSTM_Autoencoder,Normal,Pressure
+14,0.1299628317356109,LSTM_Autoencoder,Normal,Pressure
+15,0.129777193069458,LSTM_Autoencoder,Normal,Pressure
+16,0.1289460510015487,LSTM_Autoencoder,Normal,Pressure
+17,0.1282125562429428,LSTM_Autoencoder,Normal,Pressure
+18,0.1278448849916458,LSTM_Autoencoder,Normal,Pressure
+19,0.1281218975782394,LSTM_Autoencoder,Normal,Pressure
+20,0.1290756613016128,LSTM_Autoencoder,Normal,Pressure
+21,0.1279916912317276,LSTM_Autoencoder,Normal,Pressure
+22,0.1271544098854065,LSTM_Autoencoder,Normal,Pressure
+23,0.1265841573476791,LSTM_Autoencoder,Normal,Pressure
+24,0.1263036131858825,LSTM_Autoencoder,Normal,Pressure
+25,0.1260537505149841,LSTM_Autoencoder,Normal,Pressure
+26,0.125955119729042,LSTM_Autoencoder,Normal,Pressure
+27,0.12583589553833,LSTM_Autoencoder,Normal,Pressure
+28,0.1258693188428878,LSTM_Autoencoder,Normal,Pressure
+29,0.1252614855766296,LSTM_Autoencoder,Normal,Pressure
+30,0.1249091029167175,LSTM_Autoencoder,Normal,Pressure
+31,0.1248133555054664,LSTM_Autoencoder,Normal,Pressure
+32,0.1249076202511787,LSTM_Autoencoder,Normal,Pressure
+33,0.1250171661376953,LSTM_Autoencoder,Normal,Pressure
+34,0.12467522919178,LSTM_Autoencoder,Normal,Pressure
+35,0.1245217695832252,LSTM_Autoencoder,Normal,Pressure
+36,0.1243278309702873,LSTM_Autoencoder,Normal,Pressure
+37,0.124128870666027,LSTM_Autoencoder,Normal,Pressure
+38,0.1239008232951164,LSTM_Autoencoder,Normal,Pressure
+39,0.1237172484397888,LSTM_Autoencoder,Normal,Pressure
+40,0.1235639750957489,LSTM_Autoencoder,Normal,Pressure
+41,0.123455099761486,LSTM_Autoencoder,Normal,Pressure
+42,0.1233658865094184,LSTM_Autoencoder,Normal,Pressure
+43,0.1232887506484985,LSTM_Autoencoder,Normal,Pressure
+44,0.1232231259346008,LSTM_Autoencoder,Normal,Pressure
+45,0.1231734827160835,LSTM_Autoencoder,Normal,Pressure
+46,0.1231349185109138,LSTM_Autoencoder,Normal,Pressure
+47,0.1230773702263832,LSTM_Autoencoder,Normal,Pressure
+48,0.1229949370026588,LSTM_Autoencoder,Normal,Pressure
+49,0.1229049488902092,LSTM_Autoencoder,Normal,Pressure
+50,0.1227908357977867,LSTM_Autoencoder,Normal,Pressure
+51,0.1226467788219451,LSTM_Autoencoder,Normal,Pressure
+52,0.1224817186594009,LSTM_Autoencoder,Normal,Pressure
+53,0.1223683804273605,LSTM_Autoencoder,Normal,Pressure
+54,0.1229724213480949,LSTM_Autoencoder,Normal,Pressure
+55,0.1225474774837493,LSTM_Autoencoder,Normal,Pressure
+56,0.1221810430288314,LSTM_Autoencoder,Normal,Pressure
+57,0.1218778043985366,LSTM_Autoencoder,Normal,Pressure
+58,0.1217332258820533,LSTM_Autoencoder,Normal,Pressure
+59,0.1216431185603141,LSTM_Autoencoder,Normal,Pressure
+60,0.1216882988810539,LSTM_Autoencoder,Normal,Pressure
+61,0.1215523108839988,LSTM_Autoencoder,Normal,Pressure
+62,0.1214122474193573,LSTM_Autoencoder,Normal,Pressure
+63,0.1212582737207412,LSTM_Autoencoder,Normal,Pressure
+64,0.1213472783565521,LSTM_Autoencoder,Normal,Pressure
+65,0.1212278753519058,LSTM_Autoencoder,Normal,Pressure
+66,0.1214930787682533,LSTM_Autoencoder,Normal,Pressure
+67,0.1210287064313888,LSTM_Autoencoder,Normal,Pressure
+68,0.1208065077662468,LSTM_Autoencoder,Normal,Pressure
+69,0.1206940189003944,LSTM_Autoencoder,Normal,Pressure
+70,0.1206173449754715,LSTM_Autoencoder,Normal,Pressure
+71,0.1209815889596939,LSTM_Autoencoder,Normal,Pressure
+72,0.1206041276454925,LSTM_Autoencoder,Normal,Pressure
+73,0.1203467920422554,LSTM_Autoencoder,Normal,Pressure
+74,0.1203181147575378,LSTM_Autoencoder,Normal,Pressure
+75,0.120260015130043,LSTM_Autoencoder,Normal,Pressure
+76,0.1202409788966178,LSTM_Autoencoder,Normal,Pressure
+77,0.120196133852005,LSTM_Autoencoder,Normal,Pressure
+78,0.12010008841753,LSTM_Autoencoder,Normal,Pressure
+79,0.1201785504817962,LSTM_Autoencoder,Normal,Pressure
+80,0.1202705204486846,LSTM_Autoencoder,Normal,Pressure
+81,0.1199533492326736,LSTM_Autoencoder,Normal,Pressure
+82,0.1198575869202613,LSTM_Autoencoder,Normal,Pressure
+83,0.1198096051812172,LSTM_Autoencoder,Normal,Pressure
+84,0.1198166385293006,LSTM_Autoencoder,Normal,Pressure
+85,0.1197187379002571,LSTM_Autoencoder,Normal,Pressure
+86,0.1195160895586013,LSTM_Autoencoder,Normal,Pressure
+87,0.1195158585906028,LSTM_Autoencoder,Normal,Pressure
+88,0.1193134784698486,LSTM_Autoencoder,Normal,Pressure
+89,0.1192575618624687,LSTM_Autoencoder,Normal,Pressure
+90,0.1192637607455253,LSTM_Autoencoder,Normal,Pressure
+91,0.1190358698368072,LSTM_Autoencoder,Normal,Pressure
+92,0.1190486028790474,LSTM_Autoencoder,Normal,Pressure
+93,0.1189084351062774,LSTM_Autoencoder,Normal,Pressure
+94,0.1188571974635124,LSTM_Autoencoder,Normal,Pressure
+95,0.1186476275324821,LSTM_Autoencoder,Normal,Pressure
+96,0.1186268553137779,LSTM_Autoencoder,Normal,Pressure
+97,0.1187111213803291,LSTM_Autoencoder,Normal,Pressure
+98,0.1184641793370246,LSTM_Autoencoder,Normal,Pressure
+99,0.1182992979884147,LSTM_Autoencoder,Normal,Pressure
+100,0.1183234304189682,LSTM_Autoencoder,Normal,Pressure
+101,0.1182842552661895,LSTM_Autoencoder,Normal,Pressure
+102,0.1180706843733787,LSTM_Autoencoder,Normal,Pressure
+103,0.1177937164902687,LSTM_Autoencoder,Normal,Pressure
+104,0.1179372817277908,LSTM_Autoencoder,Normal,Pressure
+105,0.1176233366131782,LSTM_Autoencoder,Normal,Pressure
+106,0.1173532083630561,LSTM_Autoencoder,Normal,Pressure
+107,0.1173489987850189,LSTM_Autoencoder,Normal,Pressure
+108,0.1175086349248886,LSTM_Autoencoder,Normal,Pressure
+109,0.1172006428241729,LSTM_Autoencoder,Normal,Pressure
+110,0.1169590130448341,LSTM_Autoencoder,Normal,Pressure
+111,0.1168886870145797,LSTM_Autoencoder,Normal,Pressure
+112,0.1168453842401504,LSTM_Autoencoder,Normal,Pressure
+113,0.1167430207133293,LSTM_Autoencoder,Normal,Pressure
+114,0.1164295151829719,LSTM_Autoencoder,Normal,Pressure
+115,0.116273857653141,LSTM_Autoencoder,Normal,Pressure
+116,0.1162471547722816,LSTM_Autoencoder,Normal,Pressure
+117,0.1164231374859809,LSTM_Autoencoder,Normal,Pressure
+118,0.1162862181663513,LSTM_Autoencoder,Normal,Pressure
+119,0.1161434650421142,LSTM_Autoencoder,Normal,Pressure
+120,0.1160069480538368,LSTM_Autoencoder,Normal,Pressure
+121,0.1158832684159278,LSTM_Autoencoder,Normal,Pressure
+122,0.1156892627477645,LSTM_Autoencoder,Normal,Pressure
+123,0.1157065853476524,LSTM_Autoencoder,Normal,Pressure
+124,0.1158781200647354,LSTM_Autoencoder,Normal,Pressure
+125,0.1160003319382667,LSTM_Autoencoder,Normal,Pressure
+126,0.1157133057713508,LSTM_Autoencoder,Normal,Pressure
+127,0.1156118288636207,LSTM_Autoencoder,Normal,Pressure
+128,0.1156183555722236,LSTM_Autoencoder,Normal,Pressure
+129,0.1153820604085922,LSTM_Autoencoder,Normal,Pressure
+130,0.1154041215777397,LSTM_Autoencoder,Normal,Pressure
+131,0.1152604967355728,LSTM_Autoencoder,Normal,Pressure
+132,0.1151830703020095,LSTM_Autoencoder,Normal,Pressure
+133,0.1149229779839515,LSTM_Autoencoder,Normal,Pressure
+134,0.1146255806088447,LSTM_Autoencoder,Normal,Pressure
+135,0.1144338101148605,LSTM_Autoencoder,Normal,Pressure
+136,0.1143006756901741,LSTM_Autoencoder,Normal,Pressure
+137,0.1142115667462349,LSTM_Autoencoder,Normal,Pressure
+138,0.1141654849052429,LSTM_Autoencoder,Normal,Pressure
+139,0.1142125278711319,LSTM_Autoencoder,Normal,Pressure
+140,0.114125832915306,LSTM_Autoencoder,Normal,Pressure
+141,0.1141430512070655,LSTM_Autoencoder,Normal,Pressure
+142,0.1141962930560112,LSTM_Autoencoder,Normal,Pressure
+143,0.1141838729381561,LSTM_Autoencoder,Normal,Pressure
+144,0.1144210696220398,LSTM_Autoencoder,Normal,Pressure
+145,0.1140687242150306,LSTM_Autoencoder,Normal,Pressure
+146,0.1140725389122963,LSTM_Autoencoder,Normal,Pressure
+147,0.1140364333987236,LSTM_Autoencoder,Normal,Pressure
+148,0.114140085875988,LSTM_Autoencoder,Normal,Pressure
+149,0.114112876355648,LSTM_Autoencoder,Normal,Pressure
+150,0.1138633489608764,LSTM_Autoencoder,Normal,Pressure
+151,0.1136301904916763,LSTM_Autoencoder,Normal,Pressure
+152,0.113246701657772,LSTM_Autoencoder,Normal,Pressure
+153,0.1130790933966636,LSTM_Autoencoder,Normal,Pressure
+154,0.1129937916994094,LSTM_Autoencoder,Normal,Pressure
+155,0.1128790453076362,LSTM_Autoencoder,Normal,Pressure
+156,0.1128672212362289,LSTM_Autoencoder,Normal,Pressure
+157,0.1129103526473045,LSTM_Autoencoder,Normal,Pressure
+158,0.1131891161203384,LSTM_Autoencoder,Normal,Pressure
+159,0.1136054620146751,LSTM_Autoencoder,Normal,Pressure
+160,0.1135137528181076,LSTM_Autoencoder,Normal,Pressure
+161,0.1133584082126617,LSTM_Autoencoder,Normal,Pressure
+162,0.1130721271038055,LSTM_Autoencoder,Normal,Pressure
+163,0.1124145537614822,LSTM_Autoencoder,Normal,Pressure
+164,0.1123614609241485,LSTM_Autoencoder,Normal,Pressure
+165,0.1125044077634811,LSTM_Autoencoder,Normal,Pressure
+166,0.1124598458409309,LSTM_Autoencoder,Normal,Pressure
+167,0.1121339276432991,LSTM_Autoencoder,Normal,Pressure
+168,0.1120280995965004,LSTM_Autoencoder,Normal,Pressure
+169,0.1120960861444473,LSTM_Autoencoder,Normal,Pressure
+170,0.1119134873151779,LSTM_Autoencoder,Normal,Pressure
+171,0.1122625619173049,LSTM_Autoencoder,Normal,Pressure
+172,0.112111859023571,LSTM_Autoencoder,Normal,Pressure
+173,0.1118845120072364,LSTM_Autoencoder,Normal,Pressure
+174,0.1119493022561073,LSTM_Autoencoder,Normal,Pressure
+175,0.1118055209517479,LSTM_Autoencoder,Normal,Pressure
+176,0.1119779571890831,LSTM_Autoencoder,Normal,Pressure
+177,0.1116266846656799,LSTM_Autoencoder,Normal,Pressure
+178,0.1116475090384483,LSTM_Autoencoder,Normal,Pressure
+179,0.1119016483426094,LSTM_Autoencoder,Normal,Pressure
+1,0.2057833224534988,LSTM_Autoencoder,Original,Voltage
+2,0.1277472227811813,LSTM_Autoencoder,Original,Voltage
+3,0.1206071302294731,LSTM_Autoencoder,Original,Voltage
+4,0.1179007664322853,LSTM_Autoencoder,Original,Voltage
+5,0.1165686026215553,LSTM_Autoencoder,Original,Voltage
+6,0.1140265241265297,LSTM_Autoencoder,Original,Voltage
+7,0.1130256652832031,LSTM_Autoencoder,Original,Voltage
+8,0.1117636114358902,LSTM_Autoencoder,Original,Voltage
+9,0.1111714765429496,LSTM_Autoencoder,Original,Voltage
+10,0.1107052862644195,LSTM_Autoencoder,Original,Voltage
+11,0.1105093359947204,LSTM_Autoencoder,Original,Voltage
+12,0.1105272695422172,LSTM_Autoencoder,Original,Voltage
+13,0.1099764704704284,LSTM_Autoencoder,Original,Voltage
+14,0.1098791137337684,LSTM_Autoencoder,Original,Voltage
+15,0.1097070798277854,LSTM_Autoencoder,Original,Voltage
+16,0.1107210963964462,LSTM_Autoencoder,Original,Voltage
+17,0.1095464155077934,LSTM_Autoencoder,Original,Voltage
+18,0.1110226362943649,LSTM_Autoencoder,Original,Voltage
+19,0.1104250699281692,LSTM_Autoencoder,Original,Voltage
+20,0.1089412495493888,LSTM_Autoencoder,Original,Voltage
+21,0.1088210642337799,LSTM_Autoencoder,Original,Voltage
+22,0.1078874394297599,LSTM_Autoencoder,Original,Voltage
+23,0.1076330319046974,LSTM_Autoencoder,Original,Voltage
+24,0.1073489934206008,LSTM_Autoencoder,Original,Voltage
+25,0.1069468557834625,LSTM_Autoencoder,Original,Voltage
+26,0.1067402735352516,LSTM_Autoencoder,Original,Voltage
+27,0.1067818254232406,LSTM_Autoencoder,Original,Voltage
+28,0.1065389811992645,LSTM_Autoencoder,Original,Voltage
+29,0.1066940277814865,LSTM_Autoencoder,Original,Voltage
+30,0.1063723936676979,LSTM_Autoencoder,Original,Voltage
+31,0.1064963042736053,LSTM_Autoencoder,Original,Voltage
+32,0.1064269542694091,LSTM_Autoencoder,Original,Voltage
+33,0.106141060590744,LSTM_Autoencoder,Original,Voltage
+34,0.1066380068659782,LSTM_Autoencoder,Original,Voltage
+35,0.1061730533838272,LSTM_Autoencoder,Original,Voltage
+36,0.1056598201394081,LSTM_Autoencoder,Original,Voltage
+37,0.105469524860382,LSTM_Autoencoder,Original,Voltage
+38,0.1053307354450225,LSTM_Autoencoder,Original,Voltage
+39,0.105254016816616,LSTM_Autoencoder,Original,Voltage
+40,0.105251669883728,LSTM_Autoencoder,Original,Voltage
+41,0.105248250067234,LSTM_Autoencoder,Original,Voltage
+42,0.1049517095088958,LSTM_Autoencoder,Original,Voltage
+43,0.1047943234443664,LSTM_Autoencoder,Original,Voltage
+44,0.1050602346658706,LSTM_Autoencoder,Original,Voltage
+45,0.104762777686119,LSTM_Autoencoder,Original,Voltage
+46,0.1044589802622795,LSTM_Autoencoder,Original,Voltage
+47,0.1041162982583046,LSTM_Autoencoder,Original,Voltage
+48,0.1048528105020523,LSTM_Autoencoder,Original,Voltage
+49,0.1039381623268127,LSTM_Autoencoder,Original,Voltage
+50,0.1040446162223815,LSTM_Autoencoder,Original,Voltage
+51,0.103942722082138,LSTM_Autoencoder,Original,Voltage
+52,0.1036318317055702,LSTM_Autoencoder,Original,Voltage
+53,0.1035312488675117,LSTM_Autoencoder,Original,Voltage
+54,0.1037901639938354,LSTM_Autoencoder,Original,Voltage
+55,0.1034177243709564,LSTM_Autoencoder,Original,Voltage
+56,0.1026604622602462,LSTM_Autoencoder,Original,Voltage
+57,0.1029284074902534,LSTM_Autoencoder,Original,Voltage
+58,0.1052448153495788,LSTM_Autoencoder,Original,Voltage
+59,0.1037048622965812,LSTM_Autoencoder,Original,Voltage
+60,0.1025911495089531,LSTM_Autoencoder,Original,Voltage
+61,0.1023052334785461,LSTM_Autoencoder,Original,Voltage
+62,0.1022840961813926,LSTM_Autoencoder,Original,Voltage
+63,0.102290078997612,LSTM_Autoencoder,Original,Voltage
+64,0.1024736985564231,LSTM_Autoencoder,Original,Voltage
+65,0.1022714152932167,LSTM_Autoencoder,Original,Voltage
+66,0.1017129719257354,LSTM_Autoencoder,Original,Voltage
+67,0.1017422676086425,LSTM_Autoencoder,Original,Voltage
+68,0.1019385308027267,LSTM_Autoencoder,Original,Voltage
+69,0.1013112887740135,LSTM_Autoencoder,Original,Voltage
+70,0.1014487147331237,LSTM_Autoencoder,Original,Voltage
+71,0.1008298993110656,LSTM_Autoencoder,Original,Voltage
+72,0.1011099815368652,LSTM_Autoencoder,Original,Voltage
+73,0.1009278669953346,LSTM_Autoencoder,Original,Voltage
+74,0.1005788818001747,LSTM_Autoencoder,Original,Voltage
+75,0.1002767607569694,LSTM_Autoencoder,Original,Voltage
+76,0.100766010582447,LSTM_Autoencoder,Original,Voltage
+77,0.1007402688264846,LSTM_Autoencoder,Original,Voltage
+78,0.1000719219446182,LSTM_Autoencoder,Original,Voltage
+79,0.0998738557100296,LSTM_Autoencoder,Original,Voltage
+80,0.0998754873871803,LSTM_Autoencoder,Original,Voltage
+81,0.0997184514999389,LSTM_Autoencoder,Original,Voltage
+82,0.0994234979152679,LSTM_Autoencoder,Original,Voltage
+83,0.0993015244603157,LSTM_Autoencoder,Original,Voltage
+84,0.0991708636283874,LSTM_Autoencoder,Original,Voltage
+85,0.0995353534817695,LSTM_Autoencoder,Original,Voltage
+86,0.0994077995419502,LSTM_Autoencoder,Original,Voltage
+87,0.0991244837641716,LSTM_Autoencoder,Original,Voltage
+88,0.0986586138606071,LSTM_Autoencoder,Original,Voltage
+89,0.0985182225704193,LSTM_Autoencoder,Original,Voltage
+90,0.0983426123857498,LSTM_Autoencoder,Original,Voltage
+91,0.0987158566713333,LSTM_Autoencoder,Original,Voltage
+92,0.0984597206115722,LSTM_Autoencoder,Original,Voltage
+93,0.0981423258781433,LSTM_Autoencoder,Original,Voltage
+94,0.0978556498885154,LSTM_Autoencoder,Original,Voltage
+95,0.0979270860552787,LSTM_Autoencoder,Original,Voltage
+96,0.0975414142012596,LSTM_Autoencoder,Original,Voltage
+97,0.0974450260400772,LSTM_Autoencoder,Original,Voltage
+98,0.0976635664701461,LSTM_Autoencoder,Original,Voltage
+99,0.0975108221173286,LSTM_Autoencoder,Original,Voltage
+100,0.0972284451127052,LSTM_Autoencoder,Original,Voltage
+101,0.096865177154541,LSTM_Autoencoder,Original,Voltage
+102,0.0972576066851615,LSTM_Autoencoder,Original,Voltage
+103,0.0967928022146225,LSTM_Autoencoder,Original,Voltage
+104,0.0967773497104644,LSTM_Autoencoder,Original,Voltage
+105,0.096622847020626,LSTM_Autoencoder,Original,Voltage
+106,0.0968362316489219,LSTM_Autoencoder,Original,Voltage
+107,0.0964389219880104,LSTM_Autoencoder,Original,Voltage
+108,0.0962453335523605,LSTM_Autoencoder,Original,Voltage
+109,0.0962788015604019,LSTM_Autoencoder,Original,Voltage
+110,0.0964170470833778,LSTM_Autoencoder,Original,Voltage
+111,0.0958064869046211,LSTM_Autoencoder,Original,Voltage
+112,0.0956980288028717,LSTM_Autoencoder,Original,Voltage
+113,0.0958872810006141,LSTM_Autoencoder,Original,Voltage
+114,0.0956699848175048,LSTM_Autoencoder,Original,Voltage
+115,0.0952422991394996,LSTM_Autoencoder,Original,Voltage
+116,0.0953191742300987,LSTM_Autoencoder,Original,Voltage
+117,0.0954456478357315,LSTM_Autoencoder,Original,Voltage
+118,0.0951840132474899,LSTM_Autoencoder,Original,Voltage
+119,0.0952336639165878,LSTM_Autoencoder,Original,Voltage
+120,0.0952721312642097,LSTM_Autoencoder,Original,Voltage
+121,0.0953689068555831,LSTM_Autoencoder,Original,Voltage
+122,0.0949153080582618,LSTM_Autoencoder,Original,Voltage
+123,0.095285028219223,LSTM_Autoencoder,Original,Voltage
+124,0.0950035974383354,LSTM_Autoencoder,Original,Voltage
+125,0.0944508761167526,LSTM_Autoencoder,Original,Voltage
+126,0.0945964977145195,LSTM_Autoencoder,Original,Voltage
+127,0.0943426489830017,LSTM_Autoencoder,Original,Voltage
+128,0.0945515781641006,LSTM_Autoencoder,Original,Voltage
+129,0.0943768844008445,LSTM_Autoencoder,Original,Voltage
+130,0.0945208147168159,LSTM_Autoencoder,Original,Voltage
+131,0.0938690900802612,LSTM_Autoencoder,Original,Voltage
+132,0.0937395095825195,LSTM_Autoencoder,Original,Voltage
+133,0.0937720835208892,LSTM_Autoencoder,Original,Voltage
+134,0.0937185585498809,LSTM_Autoencoder,Original,Voltage
+135,0.0937622338533401,LSTM_Autoencoder,Original,Voltage
+136,0.0935941934585571,LSTM_Autoencoder,Original,Voltage
+137,0.093426376581192,LSTM_Autoencoder,Original,Voltage
+138,0.0932205244898796,LSTM_Autoencoder,Original,Voltage
+139,0.0934676378965377,LSTM_Autoencoder,Original,Voltage
+140,0.0933295562863349,LSTM_Autoencoder,Original,Voltage
+141,0.0937664657831192,LSTM_Autoencoder,Original,Voltage
+142,0.0933630838990211,LSTM_Autoencoder,Original,Voltage
+143,0.0928239971399307,LSTM_Autoencoder,Original,Voltage
+144,0.092778593301773,LSTM_Autoencoder,Original,Voltage
+145,0.0927904993295669,LSTM_Autoencoder,Original,Voltage
+146,0.0925032347440719,LSTM_Autoencoder,Original,Voltage
+147,0.0927518233656883,LSTM_Autoencoder,Original,Voltage
+148,0.0926620066165924,LSTM_Autoencoder,Original,Voltage
+149,0.0926458463072776,LSTM_Autoencoder,Original,Voltage
+150,0.0926338955760002,LSTM_Autoencoder,Original,Voltage
+151,0.0930470898747444,LSTM_Autoencoder,Original,Voltage
+152,0.0924518853425979,LSTM_Autoencoder,Original,Voltage
+153,0.0923705995082855,LSTM_Autoencoder,Original,Voltage
+154,0.0926564261317253,LSTM_Autoencoder,Original,Voltage
+155,0.0922234281897544,LSTM_Autoencoder,Original,Voltage
+156,0.0921726450324058,LSTM_Autoencoder,Original,Voltage
+157,0.0923181846737861,LSTM_Autoencoder,Original,Voltage
+158,0.0919393673539161,LSTM_Autoencoder,Original,Voltage
+159,0.0921307206153869,LSTM_Autoencoder,Original,Voltage
+160,0.0921934694051742,LSTM_Autoencoder,Original,Voltage
+161,0.0916690304875373,LSTM_Autoencoder,Original,Voltage
+162,0.0914322212338447,LSTM_Autoencoder,Original,Voltage
+163,0.0917898714542388,LSTM_Autoencoder,Original,Voltage
+164,0.0914694592356681,LSTM_Autoencoder,Original,Voltage
+165,0.091334119439125,LSTM_Autoencoder,Original,Voltage
+166,0.0916625261306762,LSTM_Autoencoder,Original,Voltage
+167,0.0912958085536956,LSTM_Autoencoder,Original,Voltage
+168,0.0913053825497627,LSTM_Autoencoder,Original,Voltage
+169,0.0912588387727737,LSTM_Autoencoder,Original,Voltage
+170,0.0911852642893791,LSTM_Autoencoder,Original,Voltage
+171,0.0913995280861854,LSTM_Autoencoder,Original,Voltage
+172,0.0911184176802635,LSTM_Autoencoder,Original,Voltage
+173,0.091126948595047,LSTM_Autoencoder,Original,Voltage
+174,0.0908440947532653,LSTM_Autoencoder,Original,Voltage
+175,0.0908910855650901,LSTM_Autoencoder,Original,Voltage
+176,0.0907904058694839,LSTM_Autoencoder,Original,Voltage
+177,0.0906720235943794,LSTM_Autoencoder,Original,Voltage
+178,0.090756356716156,LSTM_Autoencoder,Original,Voltage
+179,0.0907437950372695,LSTM_Autoencoder,Original,Voltage
+180,0.0908515527844429,LSTM_Autoencoder,Original,Voltage
+181,0.0905993729829788,LSTM_Autoencoder,Original,Voltage
+182,0.090380772948265,LSTM_Autoencoder,Original,Voltage
+1,0.1846600025892257,LSTM_Autoencoder,Normal,Voltage
+2,0.1232297644019126,LSTM_Autoencoder,Normal,Voltage
+3,0.1173925846815109,LSTM_Autoencoder,Normal,Voltage
+4,0.1147659420967102,LSTM_Autoencoder,Normal,Voltage
+5,0.1130258291959762,LSTM_Autoencoder,Normal,Voltage
+6,0.1117038056254386,LSTM_Autoencoder,Normal,Voltage
+7,0.1108874976634979,LSTM_Autoencoder,Normal,Voltage
+8,0.1098728403449058,LSTM_Autoencoder,Normal,Voltage
+9,0.1093267053365707,LSTM_Autoencoder,Normal,Voltage
+10,0.10878686606884,LSTM_Autoencoder,Normal,Voltage
+11,0.1083662882447242,LSTM_Autoencoder,Normal,Voltage
+12,0.1081254929304122,LSTM_Autoencoder,Normal,Voltage
+13,0.1079653725028038,LSTM_Autoencoder,Normal,Voltage
+14,0.107766643166542,LSTM_Autoencoder,Normal,Voltage
+15,0.1075879335403442,LSTM_Autoencoder,Normal,Voltage
+16,0.107476957142353,LSTM_Autoencoder,Normal,Voltage
+17,0.1070782765746116,LSTM_Autoencoder,Normal,Voltage
+18,0.1064904704689979,LSTM_Autoencoder,Normal,Voltage
+19,0.1062058806419372,LSTM_Autoencoder,Normal,Voltage
+20,0.1059685721993446,LSTM_Autoencoder,Normal,Voltage
+21,0.1058520749211311,LSTM_Autoencoder,Normal,Voltage
+22,0.1056349202990531,LSTM_Autoencoder,Normal,Voltage
+23,0.1055567488074302,LSTM_Autoencoder,Normal,Voltage
+24,0.1053645610809326,LSTM_Autoencoder,Normal,Voltage
+25,0.1052137613296508,LSTM_Autoencoder,Normal,Voltage
+26,0.1052500680088996,LSTM_Autoencoder,Normal,Voltage
+27,0.1051406934857368,LSTM_Autoencoder,Normal,Voltage
+28,0.104942686855793,LSTM_Autoencoder,Normal,Voltage
+29,0.1047461777925491,LSTM_Autoencoder,Normal,Voltage
+30,0.1053010746836662,LSTM_Autoencoder,Normal,Voltage
+31,0.1045777723193168,LSTM_Autoencoder,Normal,Voltage
+32,0.1043412312865257,LSTM_Autoencoder,Normal,Voltage
+33,0.1041941046714782,LSTM_Autoencoder,Normal,Voltage
+34,0.1041308119893074,LSTM_Autoencoder,Normal,Voltage
+35,0.1040441021323204,LSTM_Autoencoder,Normal,Voltage
+36,0.1040171906352043,LSTM_Autoencoder,Normal,Voltage
+37,0.1040036305785179,LSTM_Autoencoder,Normal,Voltage
+38,0.1039942130446434,LSTM_Autoencoder,Normal,Voltage
+39,0.1039199084043502,LSTM_Autoencoder,Normal,Voltage
+40,0.1039397865533828,LSTM_Autoencoder,Normal,Voltage
+41,0.1038962230086326,LSTM_Autoencoder,Normal,Voltage
+42,0.1036665216088295,LSTM_Autoencoder,Normal,Voltage
+43,0.1034650355577468,LSTM_Autoencoder,Normal,Voltage
+44,0.1033280044794082,LSTM_Autoencoder,Normal,Voltage
+45,0.1031646654009819,LSTM_Autoencoder,Normal,Voltage
+46,0.103062517940998,LSTM_Autoencoder,Normal,Voltage
+47,0.1030035987496376,LSTM_Autoencoder,Normal,Voltage
+48,0.1029559299349784,LSTM_Autoencoder,Normal,Voltage
+49,0.1029331088066101,LSTM_Autoencoder,Normal,Voltage
+50,0.1028663367033004,LSTM_Autoencoder,Normal,Voltage
+51,0.1028075888752937,LSTM_Autoencoder,Normal,Voltage
+52,0.1026959493756294,LSTM_Autoencoder,Normal,Voltage
+53,0.102566197514534,LSTM_Autoencoder,Normal,Voltage
+54,0.1024977266788482,LSTM_Autoencoder,Normal,Voltage
+55,0.1024108007550239,LSTM_Autoencoder,Normal,Voltage
+56,0.102448858320713,LSTM_Autoencoder,Normal,Voltage
+57,0.102311335504055,LSTM_Autoencoder,Normal,Voltage
+58,0.1021188646554946,LSTM_Autoencoder,Normal,Voltage
+59,0.1021760329604148,LSTM_Autoencoder,Normal,Voltage
+60,0.1019362434744834,LSTM_Autoencoder,Normal,Voltage
+61,0.1018501371145248,LSTM_Autoencoder,Normal,Voltage
+62,0.1016649007797241,LSTM_Autoencoder,Normal,Voltage
+63,0.1019492372870445,LSTM_Autoencoder,Normal,Voltage
+64,0.1018031537532806,LSTM_Autoencoder,Normal,Voltage
+65,0.1015953049063682,LSTM_Autoencoder,Normal,Voltage
+66,0.1014567986130714,LSTM_Autoencoder,Normal,Voltage
+67,0.101422518491745,LSTM_Autoencoder,Normal,Voltage
+68,0.1014859974384307,LSTM_Autoencoder,Normal,Voltage
+69,0.1013748347759246,LSTM_Autoencoder,Normal,Voltage
+70,0.1012166291475296,LSTM_Autoencoder,Normal,Voltage
+71,0.1010814905166626,LSTM_Autoencoder,Normal,Voltage
+72,0.1008883789181709,LSTM_Autoencoder,Normal,Voltage
+73,0.1007829681038856,LSTM_Autoencoder,Normal,Voltage
+74,0.1006091684103012,LSTM_Autoencoder,Normal,Voltage
+75,0.1005233749747276,LSTM_Autoencoder,Normal,Voltage
+76,0.1003001853823661,LSTM_Autoencoder,Normal,Voltage
+77,0.100096195936203,LSTM_Autoencoder,Normal,Voltage
+78,0.1000542342662811,LSTM_Autoencoder,Normal,Voltage
+79,0.0999482944607734,LSTM_Autoencoder,Normal,Voltage
+80,0.0998594686388969,LSTM_Autoencoder,Normal,Voltage
+81,0.0998391583561897,LSTM_Autoencoder,Normal,Voltage
+82,0.0997992902994155,LSTM_Autoencoder,Normal,Voltage
+83,0.0997236743569374,LSTM_Autoencoder,Normal,Voltage
+84,0.1000544726848602,LSTM_Autoencoder,Normal,Voltage
+85,0.099867470562458,LSTM_Autoencoder,Normal,Voltage
+86,0.0995671227574348,LSTM_Autoencoder,Normal,Voltage
+87,0.099330648779869,LSTM_Autoencoder,Normal,Voltage
+88,0.0991774573922157,LSTM_Autoencoder,Normal,Voltage
+89,0.0990664288401603,LSTM_Autoencoder,Normal,Voltage
+90,0.0991742461919784,LSTM_Autoencoder,Normal,Voltage
+91,0.0990036204457283,LSTM_Autoencoder,Normal,Voltage
+92,0.0989884957671165,LSTM_Autoencoder,Normal,Voltage
+93,0.0988153889775276,LSTM_Autoencoder,Normal,Voltage
+94,0.098861776292324,LSTM_Autoencoder,Normal,Voltage
+95,0.0987446159124374,LSTM_Autoencoder,Normal,Voltage
+96,0.0985697135329246,LSTM_Autoencoder,Normal,Voltage
+97,0.0982928946614265,LSTM_Autoencoder,Normal,Voltage
+98,0.0981516540050506,LSTM_Autoencoder,Normal,Voltage
+99,0.0980559214949607,LSTM_Autoencoder,Normal,Voltage
+100,0.0980520471930503,LSTM_Autoencoder,Normal,Voltage
+101,0.0980183482170105,LSTM_Autoencoder,Normal,Voltage
+102,0.0980518087744712,LSTM_Autoencoder,Normal,Voltage
+103,0.0979970917105674,LSTM_Autoencoder,Normal,Voltage
+104,0.0978782847523689,LSTM_Autoencoder,Normal,Voltage
+105,0.0976004227995872,LSTM_Autoencoder,Normal,Voltage
+106,0.0976777151226997,LSTM_Autoencoder,Normal,Voltage
+107,0.0976533442735672,LSTM_Autoencoder,Normal,Voltage
+108,0.0973787233233451,LSTM_Autoencoder,Normal,Voltage
+109,0.0972199365496635,LSTM_Autoencoder,Normal,Voltage
+110,0.0970632433891296,LSTM_Autoencoder,Normal,Voltage
+111,0.0969599410891532,LSTM_Autoencoder,Normal,Voltage
+112,0.0969360694289207,LSTM_Autoencoder,Normal,Voltage
+113,0.0968025922775268,LSTM_Autoencoder,Normal,Voltage
+114,0.0967362970113754,LSTM_Autoencoder,Normal,Voltage
+115,0.0966059267520904,LSTM_Autoencoder,Normal,Voltage
+116,0.0965895131230354,LSTM_Autoencoder,Normal,Voltage
+117,0.0964353755116462,LSTM_Autoencoder,Normal,Voltage
+118,0.0963989570736885,LSTM_Autoencoder,Normal,Voltage
+119,0.0965103283524513,LSTM_Autoencoder,Normal,Voltage
+120,0.0966941341757774,LSTM_Autoencoder,Normal,Voltage
+121,0.0968551933765411,LSTM_Autoencoder,Normal,Voltage
+122,0.0966307073831558,LSTM_Autoencoder,Normal,Voltage
+123,0.0964976921677589,LSTM_Autoencoder,Normal,Voltage
+124,0.0965200886130333,LSTM_Autoencoder,Normal,Voltage
+125,0.0961425602436065,LSTM_Autoencoder,Normal,Voltage
+126,0.0960860252380371,LSTM_Autoencoder,Normal,Voltage
+127,0.0959827080368995,LSTM_Autoencoder,Normal,Voltage
+128,0.0962956100702285,LSTM_Autoencoder,Normal,Voltage
+129,0.0959050506353378,LSTM_Autoencoder,Normal,Voltage
+130,0.0960482284426689,LSTM_Autoencoder,Normal,Voltage
+131,0.0959988832473754,LSTM_Autoencoder,Normal,Voltage
+132,0.0957295820116996,LSTM_Autoencoder,Normal,Voltage
+133,0.0956500023603439,LSTM_Autoencoder,Normal,Voltage
+134,0.0954468175768852,LSTM_Autoencoder,Normal,Voltage
+135,0.0958303958177566,LSTM_Autoencoder,Normal,Voltage
+136,0.0957503765821456,LSTM_Autoencoder,Normal,Voltage
+137,0.0954952165484428,LSTM_Autoencoder,Normal,Voltage
+138,0.0956104695796966,LSTM_Autoencoder,Normal,Voltage
+139,0.0955963879823684,LSTM_Autoencoder,Normal,Voltage
+140,0.0957836359739303,LSTM_Autoencoder,Normal,Voltage
+141,0.0955614522099495,LSTM_Autoencoder,Normal,Voltage
+142,0.0951858833432197,LSTM_Autoencoder,Normal,Voltage
+143,0.0951044708490371,LSTM_Autoencoder,Normal,Voltage
+144,0.0956546440720558,LSTM_Autoencoder,Normal,Voltage
+145,0.0954879820346832,LSTM_Autoencoder,Normal,Voltage
+146,0.0949249416589737,LSTM_Autoencoder,Normal,Voltage
+147,0.0950708836317062,LSTM_Autoencoder,Normal,Voltage
+148,0.0952157825231552,LSTM_Autoencoder,Normal,Voltage
+149,0.0948625430464744,LSTM_Autoencoder,Normal,Voltage
+150,0.0952936187386512,LSTM_Autoencoder,Normal,Voltage
+151,0.0950012952089309,LSTM_Autoencoder,Normal,Voltage
+152,0.0957505032420158,LSTM_Autoencoder,Normal,Voltage
+153,0.0951379612088203,LSTM_Autoencoder,Normal,Voltage
+154,0.0951908677816391,LSTM_Autoencoder,Normal,Voltage
+155,0.095023900270462,LSTM_Autoencoder,Normal,Voltage
+156,0.0945336371660232,LSTM_Autoencoder,Normal,Voltage
+157,0.094263732433319,LSTM_Autoencoder,Normal,Voltage
+158,0.0944517627358436,LSTM_Autoencoder,Normal,Voltage
+159,0.0946094468235969,LSTM_Autoencoder,Normal,Voltage
+160,0.0946878492832183,LSTM_Autoencoder,Normal,Voltage
+161,0.0945148766040802,LSTM_Autoencoder,Normal,Voltage
+162,0.0943788290023803,LSTM_Autoencoder,Normal,Voltage
+163,0.0943290069699287,LSTM_Autoencoder,Normal,Voltage
+164,0.0943210572004318,LSTM_Autoencoder,Normal,Voltage
+165,0.0945200398564338,LSTM_Autoencoder,Normal,Voltage
+166,0.0944403856992721,LSTM_Autoencoder,Normal,Voltage
+167,0.0942960307002067,LSTM_Autoencoder,Normal,Voltage
+168,0.0939739122986793,LSTM_Autoencoder,Normal,Voltage
+169,0.0941438749432563,LSTM_Autoencoder,Normal,Voltage
+170,0.0943394675850868,LSTM_Autoencoder,Normal,Voltage
+171,0.0939173623919487,LSTM_Autoencoder,Normal,Voltage
+172,0.0937494114041328,LSTM_Autoencoder,Normal,Voltage
+173,0.0940461233258247,LSTM_Autoencoder,Normal,Voltage
+174,0.094016246497631,LSTM_Autoencoder,Normal,Voltage
+175,0.0935602411627769,LSTM_Autoencoder,Normal,Voltage
+176,0.0937933623790741,LSTM_Autoencoder,Normal,Voltage
+177,0.093726709485054,LSTM_Autoencoder,Normal,Voltage
+178,0.0938868671655654,LSTM_Autoencoder,Normal,Voltage
+179,0.0935195907950401,LSTM_Autoencoder,Normal,Voltage
+180,0.0938128009438514,LSTM_Autoencoder,Normal,Voltage
+181,0.0940808802843093,LSTM_Autoencoder,Normal,Voltage
+182,0.0934551879763603,LSTM_Autoencoder,Normal,Voltage
+183,0.0939516946673393,LSTM_Autoencoder,Normal,Voltage
+184,0.0941416397690773,LSTM_Autoencoder,Normal,Voltage
+185,0.0935514345765113,LSTM_Autoencoder,Normal,Voltage
+186,0.0931992605328559,LSTM_Autoencoder,Normal,Voltage
+187,0.0932969078421592,LSTM_Autoencoder,Normal,Voltage
+188,0.0931757315993309,LSTM_Autoencoder,Normal,Voltage
+189,0.0931775495409965,LSTM_Autoencoder,Normal,Voltage
+190,0.0936209708452224,LSTM_Autoencoder,Normal,Voltage
+191,0.0935350432991981,LSTM_Autoencoder,Normal,Voltage
+192,0.0934152379631996,LSTM_Autoencoder,Normal,Voltage
+193,0.0927363336086273,LSTM_Autoencoder,Normal,Voltage
+194,0.0927679464221,LSTM_Autoencoder,Normal,Voltage
+195,0.0931757315993309,LSTM_Autoencoder,Normal,Voltage
+1,0.2805387675762176,LSTM_Autoencoder,Original,Accelerometer1RMS
+2,0.2319852113723755,LSTM_Autoencoder,Original,Accelerometer1RMS
+3,0.2280590981245041,LSTM_Autoencoder,Original,Accelerometer1RMS
+4,0.2247660160064697,LSTM_Autoencoder,Original,Accelerometer1RMS
+5,0.2230497449636459,LSTM_Autoencoder,Original,Accelerometer1RMS
+6,0.2217681109905243,LSTM_Autoencoder,Original,Accelerometer1RMS
+7,0.2208864390850067,LSTM_Autoencoder,Original,Accelerometer1RMS
+8,0.2201735973358154,LSTM_Autoencoder,Original,Accelerometer1RMS
+9,0.219868391752243,LSTM_Autoencoder,Original,Accelerometer1RMS
+10,0.219073086977005,LSTM_Autoencoder,Original,Accelerometer1RMS
+11,0.2184504121541977,LSTM_Autoencoder,Original,Accelerometer1RMS
+12,0.2175483256578445,LSTM_Autoencoder,Original,Accelerometer1RMS
+13,0.2169389724731445,LSTM_Autoencoder,Original,Accelerometer1RMS
+14,0.216475248336792,LSTM_Autoencoder,Original,Accelerometer1RMS
+15,0.2161173969507217,LSTM_Autoencoder,Original,Accelerometer1RMS
+16,0.2158654183149337,LSTM_Autoencoder,Original,Accelerometer1RMS
+17,0.2154431492090225,LSTM_Autoencoder,Original,Accelerometer1RMS
+18,0.2147666215896606,LSTM_Autoencoder,Original,Accelerometer1RMS
+19,0.2142452597618103,LSTM_Autoencoder,Original,Accelerometer1RMS
+20,0.2139946967363357,LSTM_Autoencoder,Original,Accelerometer1RMS
+21,0.2138751745223999,LSTM_Autoencoder,Original,Accelerometer1RMS
+22,0.2137394100427627,LSTM_Autoencoder,Original,Accelerometer1RMS
+23,0.2136423885822296,LSTM_Autoencoder,Original,Accelerometer1RMS
+24,0.2136319130659103,LSTM_Autoencoder,Original,Accelerometer1RMS
+25,0.2135355919599533,LSTM_Autoencoder,Original,Accelerometer1RMS
+26,0.2128996700048446,LSTM_Autoencoder,Original,Accelerometer1RMS
+27,0.2126363962888717,LSTM_Autoencoder,Original,Accelerometer1RMS
+28,0.212704062461853,LSTM_Autoencoder,Original,Accelerometer1RMS
+29,0.2123575657606125,LSTM_Autoencoder,Original,Accelerometer1RMS
+30,0.2123765051364898,LSTM_Autoencoder,Original,Accelerometer1RMS
+31,0.2121944278478622,LSTM_Autoencoder,Original,Accelerometer1RMS
+32,0.2119822055101394,LSTM_Autoencoder,Original,Accelerometer1RMS
+33,0.2119835913181305,LSTM_Autoencoder,Original,Accelerometer1RMS
+34,0.2117037922143936,LSTM_Autoencoder,Original,Accelerometer1RMS
+35,0.2115720808506012,LSTM_Autoencoder,Original,Accelerometer1RMS
+36,0.2115519195795059,LSTM_Autoencoder,Original,Accelerometer1RMS
+37,0.2107549160718917,LSTM_Autoencoder,Original,Accelerometer1RMS
+38,0.2108165174722671,LSTM_Autoencoder,Original,Accelerometer1RMS
+39,0.2107191234827041,LSTM_Autoencoder,Original,Accelerometer1RMS
+40,0.2114713042974472,LSTM_Autoencoder,Original,Accelerometer1RMS
+41,0.2104251384735107,LSTM_Autoencoder,Original,Accelerometer1RMS
+42,0.209755077958107,LSTM_Autoencoder,Original,Accelerometer1RMS
+43,0.209995299577713,LSTM_Autoencoder,Original,Accelerometer1RMS
+44,0.2103220522403717,LSTM_Autoencoder,Original,Accelerometer1RMS
+45,0.2093195468187332,LSTM_Autoencoder,Original,Accelerometer1RMS
+46,0.2089782059192657,LSTM_Autoencoder,Original,Accelerometer1RMS
+47,0.2087551355361938,LSTM_Autoencoder,Original,Accelerometer1RMS
+48,0.208485335111618,LSTM_Autoencoder,Original,Accelerometer1RMS
+49,0.2084066271781921,LSTM_Autoencoder,Original,Accelerometer1RMS
+50,0.2080083191394806,LSTM_Autoencoder,Original,Accelerometer1RMS
+51,0.2077588886022567,LSTM_Autoencoder,Original,Accelerometer1RMS
+52,0.2076426297426223,LSTM_Autoencoder,Original,Accelerometer1RMS
+53,0.207689419388771,LSTM_Autoencoder,Original,Accelerometer1RMS
+54,0.207440048456192,LSTM_Autoencoder,Original,Accelerometer1RMS
+55,0.2073140144348144,LSTM_Autoencoder,Original,Accelerometer1RMS
+56,0.206984668970108,LSTM_Autoencoder,Original,Accelerometer1RMS
+57,0.2066723257303238,LSTM_Autoencoder,Original,Accelerometer1RMS
+58,0.2066565006971359,LSTM_Autoencoder,Original,Accelerometer1RMS
+59,0.2070918083190918,LSTM_Autoencoder,Original,Accelerometer1RMS
+60,0.2065097391605377,LSTM_Autoencoder,Original,Accelerometer1RMS
+61,0.2063814401626587,LSTM_Autoencoder,Original,Accelerometer1RMS
+62,0.2062811404466629,LSTM_Autoencoder,Original,Accelerometer1RMS
+63,0.2060560882091522,LSTM_Autoencoder,Original,Accelerometer1RMS
+64,0.2061175256967544,LSTM_Autoencoder,Original,Accelerometer1RMS
+65,0.2057081460952758,LSTM_Autoencoder,Original,Accelerometer1RMS
+66,0.2053269147872924,LSTM_Autoencoder,Original,Accelerometer1RMS
+67,0.2056338936090469,LSTM_Autoencoder,Original,Accelerometer1RMS
+68,0.2055927217006683,LSTM_Autoencoder,Original,Accelerometer1RMS
+69,0.2048760056495666,LSTM_Autoencoder,Original,Accelerometer1RMS
+70,0.2046926617622375,LSTM_Autoencoder,Original,Accelerometer1RMS
+71,0.2052033394575119,LSTM_Autoencoder,Original,Accelerometer1RMS
+72,0.2057908177375793,LSTM_Autoencoder,Original,Accelerometer1RMS
+73,0.2044249475002288,LSTM_Autoencoder,Original,Accelerometer1RMS
+74,0.20386403799057,LSTM_Autoencoder,Original,Accelerometer1RMS
+75,0.2037821561098098,LSTM_Autoencoder,Original,Accelerometer1RMS
+76,0.2036009281873703,LSTM_Autoencoder,Original,Accelerometer1RMS
+77,0.2034429907798767,LSTM_Autoencoder,Original,Accelerometer1RMS
+78,0.2033137381076812,LSTM_Autoencoder,Original,Accelerometer1RMS
+79,0.2032272964715957,LSTM_Autoencoder,Original,Accelerometer1RMS
+80,0.2029801160097122,LSTM_Autoencoder,Original,Accelerometer1RMS
+81,0.2028587907552719,LSTM_Autoencoder,Original,Accelerometer1RMS
+82,0.2026611119508743,LSTM_Autoencoder,Original,Accelerometer1RMS
+83,0.2025708556175232,LSTM_Autoencoder,Original,Accelerometer1RMS
+84,0.2020949870347976,LSTM_Autoencoder,Original,Accelerometer1RMS
+85,0.2020751535892486,LSTM_Autoencoder,Original,Accelerometer1RMS
+86,0.2016486972570419,LSTM_Autoencoder,Original,Accelerometer1RMS
+87,0.2013699561357498,LSTM_Autoencoder,Original,Accelerometer1RMS
+88,0.2011973857879638,LSTM_Autoencoder,Original,Accelerometer1RMS
+89,0.2007246911525726,LSTM_Autoencoder,Original,Accelerometer1RMS
+90,0.2006195038557052,LSTM_Autoencoder,Original,Accelerometer1RMS
+91,0.2004185169935226,LSTM_Autoencoder,Original,Accelerometer1RMS
+92,0.2000662535429,LSTM_Autoencoder,Original,Accelerometer1RMS
+93,0.1997618526220321,LSTM_Autoencoder,Original,Accelerometer1RMS
+94,0.199777603149414,LSTM_Autoencoder,Original,Accelerometer1RMS
+95,0.199858158826828,LSTM_Autoencoder,Original,Accelerometer1RMS
+96,0.1995947360992431,LSTM_Autoencoder,Original,Accelerometer1RMS
+97,0.1994475871324539,LSTM_Autoencoder,Original,Accelerometer1RMS
+98,0.1993879973888397,LSTM_Autoencoder,Original,Accelerometer1RMS
+99,0.1989934742450714,LSTM_Autoencoder,Original,Accelerometer1RMS
+100,0.1987428218126297,LSTM_Autoencoder,Original,Accelerometer1RMS
+101,0.1989456862211227,LSTM_Autoencoder,Original,Accelerometer1RMS
+102,0.198500856757164,LSTM_Autoencoder,Original,Accelerometer1RMS
+103,0.1984420418739318,LSTM_Autoencoder,Original,Accelerometer1RMS
+104,0.1982337534427642,LSTM_Autoencoder,Original,Accelerometer1RMS
+105,0.1982267200946808,LSTM_Autoencoder,Original,Accelerometer1RMS
+106,0.1980642676353454,LSTM_Autoencoder,Original,Accelerometer1RMS
+107,0.198154330253601,LSTM_Autoencoder,Original,Accelerometer1RMS
+108,0.1986234337091446,LSTM_Autoencoder,Original,Accelerometer1RMS
+109,0.1981546729803085,LSTM_Autoencoder,Original,Accelerometer1RMS
+110,0.1976204216480255,LSTM_Autoencoder,Original,Accelerometer1RMS
+111,0.197296142578125,LSTM_Autoencoder,Original,Accelerometer1RMS
+112,0.1973007768392563,LSTM_Autoencoder,Original,Accelerometer1RMS
+113,0.1970425844192505,LSTM_Autoencoder,Original,Accelerometer1RMS
+114,0.1970228254795074,LSTM_Autoencoder,Original,Accelerometer1RMS
+115,0.1967320293188095,LSTM_Autoencoder,Original,Accelerometer1RMS
+116,0.1966198235750198,LSTM_Autoencoder,Original,Accelerometer1RMS
+117,0.1963365226984024,LSTM_Autoencoder,Original,Accelerometer1RMS
+118,0.1963462084531784,LSTM_Autoencoder,Original,Accelerometer1RMS
+119,0.1960136890411377,LSTM_Autoencoder,Original,Accelerometer1RMS
+120,0.1959787458181381,LSTM_Autoencoder,Original,Accelerometer1RMS
+121,0.1956273317337036,LSTM_Autoencoder,Original,Accelerometer1RMS
+122,0.1953715831041336,LSTM_Autoencoder,Original,Accelerometer1RMS
+123,0.195507675409317,LSTM_Autoencoder,Original,Accelerometer1RMS
+124,0.1951050013303756,LSTM_Autoencoder,Original,Accelerometer1RMS
+125,0.1950175464153289,LSTM_Autoencoder,Original,Accelerometer1RMS
+126,0.1948000490665435,LSTM_Autoencoder,Original,Accelerometer1RMS
+127,0.1948823779821396,LSTM_Autoencoder,Original,Accelerometer1RMS
+128,0.1954198181629181,LSTM_Autoencoder,Original,Accelerometer1RMS
+129,0.1958526819944381,LSTM_Autoencoder,Original,Accelerometer1RMS
+130,0.1947873085737228,LSTM_Autoencoder,Original,Accelerometer1RMS
+131,0.1946264654397964,LSTM_Autoencoder,Original,Accelerometer1RMS
+132,0.1943987905979156,LSTM_Autoencoder,Original,Accelerometer1RMS
+133,0.1941132545471191,LSTM_Autoencoder,Original,Accelerometer1RMS
+134,0.1942504197359085,LSTM_Autoencoder,Original,Accelerometer1RMS
+135,0.1940093785524368,LSTM_Autoencoder,Original,Accelerometer1RMS
+136,0.1938422322273254,LSTM_Autoencoder,Original,Accelerometer1RMS
+137,0.1937640756368637,LSTM_Autoencoder,Original,Accelerometer1RMS
+138,0.1936227679252624,LSTM_Autoencoder,Original,Accelerometer1RMS
+139,0.1935000270605087,LSTM_Autoencoder,Original,Accelerometer1RMS
+140,0.1933595389127731,LSTM_Autoencoder,Original,Accelerometer1RMS
+141,0.1935454905033111,LSTM_Autoencoder,Original,Accelerometer1RMS
+142,0.1936636716127395,LSTM_Autoencoder,Original,Accelerometer1RMS
+143,0.1933169513940811,LSTM_Autoencoder,Original,Accelerometer1RMS
+144,0.193129688501358,LSTM_Autoencoder,Original,Accelerometer1RMS
+145,0.1928967386484146,LSTM_Autoencoder,Original,Accelerometer1RMS
+146,0.193075954914093,LSTM_Autoencoder,Original,Accelerometer1RMS
+147,0.1928440779447555,LSTM_Autoencoder,Original,Accelerometer1RMS
+148,0.1924907714128494,LSTM_Autoencoder,Original,Accelerometer1RMS
+149,0.1925220489501953,LSTM_Autoencoder,Original,Accelerometer1RMS
+150,0.1924409717321396,LSTM_Autoencoder,Original,Accelerometer1RMS
+151,0.1925752758979797,LSTM_Autoencoder,Original,Accelerometer1RMS
+152,0.1923044472932815,LSTM_Autoencoder,Original,Accelerometer1RMS
+153,0.1925523281097412,LSTM_Autoencoder,Original,Accelerometer1RMS
+154,0.1920538246631622,LSTM_Autoencoder,Original,Accelerometer1RMS
+155,0.1923275291919708,LSTM_Autoencoder,Original,Accelerometer1RMS
+156,0.1921611428260803,LSTM_Autoencoder,Original,Accelerometer1RMS
+157,0.1920119076967239,LSTM_Autoencoder,Original,Accelerometer1RMS
+158,0.1920652985572815,LSTM_Autoencoder,Original,Accelerometer1RMS
+159,0.1917725056409835,LSTM_Autoencoder,Original,Accelerometer1RMS
+160,0.1915212273597717,LSTM_Autoencoder,Original,Accelerometer1RMS
+161,0.1916013062000274,LSTM_Autoencoder,Original,Accelerometer1RMS
+162,0.1916286200284958,LSTM_Autoencoder,Original,Accelerometer1RMS
+163,0.191223993897438,LSTM_Autoencoder,Original,Accelerometer1RMS
+164,0.1911752521991729,LSTM_Autoencoder,Original,Accelerometer1RMS
+165,0.191096544265747,LSTM_Autoencoder,Original,Accelerometer1RMS
+166,0.1910586804151535,LSTM_Autoencoder,Original,Accelerometer1RMS
+167,0.1909624636173248,LSTM_Autoencoder,Original,Accelerometer1RMS
+168,0.1909765005111694,LSTM_Autoencoder,Original,Accelerometer1RMS
+169,0.1909344047307968,LSTM_Autoencoder,Original,Accelerometer1RMS
+170,0.1908182054758072,LSTM_Autoencoder,Original,Accelerometer1RMS
+171,0.1904937922954559,LSTM_Autoencoder,Original,Accelerometer1RMS
+172,0.1904409229755401,LSTM_Autoencoder,Original,Accelerometer1RMS
+173,0.1904691159725189,LSTM_Autoencoder,Original,Accelerometer1RMS
+174,0.1905605047941208,LSTM_Autoencoder,Original,Accelerometer1RMS
+175,0.1906061172485351,LSTM_Autoencoder,Original,Accelerometer1RMS
+176,0.1906426548957824,LSTM_Autoencoder,Original,Accelerometer1RMS
+177,0.1903148889541626,LSTM_Autoencoder,Original,Accelerometer1RMS
+178,0.1902555525302887,LSTM_Autoencoder,Original,Accelerometer1RMS
+179,0.1900928914546966,LSTM_Autoencoder,Original,Accelerometer1RMS
+180,0.1903388053178787,LSTM_Autoencoder,Original,Accelerometer1RMS
+181,0.1902394592761993,LSTM_Autoencoder,Original,Accelerometer1RMS
+182,0.1902723908424377,LSTM_Autoencoder,Original,Accelerometer1RMS
+183,0.1902173459529876,LSTM_Autoencoder,Original,Accelerometer1RMS
+184,0.1902024298906326,LSTM_Autoencoder,Original,Accelerometer1RMS
+185,0.1898108124732971,LSTM_Autoencoder,Original,Accelerometer1RMS
+186,0.1896313726902008,LSTM_Autoencoder,Original,Accelerometer1RMS
+1,0.2844174802303314,LSTM_Autoencoder,Normal,Accelerometer1RMS
+2,0.234057992696762,LSTM_Autoencoder,Normal,Accelerometer1RMS
+3,0.2290144711732864,LSTM_Autoencoder,Normal,Accelerometer1RMS
+4,0.2262929677963256,LSTM_Autoencoder,Normal,Accelerometer1RMS
+5,0.2242818921804428,LSTM_Autoencoder,Normal,Accelerometer1RMS
+6,0.2228398323059082,LSTM_Autoencoder,Normal,Accelerometer1RMS
+7,0.2217816561460495,LSTM_Autoencoder,Normal,Accelerometer1RMS
+8,0.2210947126150131,LSTM_Autoencoder,Normal,Accelerometer1RMS
+9,0.2204959690570831,LSTM_Autoencoder,Normal,Accelerometer1RMS
+10,0.2201192080974578,LSTM_Autoencoder,Normal,Accelerometer1RMS
+11,0.2198518961668014,LSTM_Autoencoder,Normal,Accelerometer1RMS
+12,0.2194087952375412,LSTM_Autoencoder,Normal,Accelerometer1RMS
+13,0.218998447060585,LSTM_Autoencoder,Normal,Accelerometer1RMS
+14,0.2187813073396682,LSTM_Autoencoder,Normal,Accelerometer1RMS
+15,0.2183136790990829,LSTM_Autoencoder,Normal,Accelerometer1RMS
+16,0.2183002680540084,LSTM_Autoencoder,Normal,Accelerometer1RMS
+17,0.2178829312324524,LSTM_Autoencoder,Normal,Accelerometer1RMS
+18,0.2174469232559204,LSTM_Autoencoder,Normal,Accelerometer1RMS
+19,0.2208278030157089,LSTM_Autoencoder,Normal,Accelerometer1RMS
+20,0.2181593477725982,LSTM_Autoencoder,Normal,Accelerometer1RMS
+21,0.2175229042768478,LSTM_Autoencoder,Normal,Accelerometer1RMS
+22,0.2169898450374603,LSTM_Autoencoder,Normal,Accelerometer1RMS
+23,0.2164626568555832,LSTM_Autoencoder,Normal,Accelerometer1RMS
+24,0.2160959094762802,LSTM_Autoencoder,Normal,Accelerometer1RMS
+25,0.2158225178718567,LSTM_Autoencoder,Normal,Accelerometer1RMS
+26,0.2153911590576172,LSTM_Autoencoder,Normal,Accelerometer1RMS
+27,0.2151431441307068,LSTM_Autoencoder,Normal,Accelerometer1RMS
+28,0.2148419320583343,LSTM_Autoencoder,Normal,Accelerometer1RMS
+29,0.2144955843687057,LSTM_Autoencoder,Normal,Accelerometer1RMS
+30,0.214341327548027,LSTM_Autoencoder,Normal,Accelerometer1RMS
+31,0.2140799015760421,LSTM_Autoencoder,Normal,Accelerometer1RMS
+32,0.2139065563678741,LSTM_Autoencoder,Normal,Accelerometer1RMS
+33,0.2137384563684463,LSTM_Autoencoder,Normal,Accelerometer1RMS
+34,0.2136089354753494,LSTM_Autoencoder,Normal,Accelerometer1RMS
+35,0.2134804129600525,LSTM_Autoencoder,Normal,Accelerometer1RMS
+36,0.213404580950737,LSTM_Autoencoder,Normal,Accelerometer1RMS
+37,0.2133359462022781,LSTM_Autoencoder,Normal,Accelerometer1RMS
+38,0.2133005410432815,LSTM_Autoencoder,Normal,Accelerometer1RMS
+39,0.2133539468050003,LSTM_Autoencoder,Normal,Accelerometer1RMS
+40,0.213386133313179,LSTM_Autoencoder,Normal,Accelerometer1RMS
+41,0.21319380402565,LSTM_Autoencoder,Normal,Accelerometer1RMS
+42,0.2129987031221389,LSTM_Autoencoder,Normal,Accelerometer1RMS
+43,0.2128811180591583,LSTM_Autoencoder,Normal,Accelerometer1RMS
+44,0.212991327047348,LSTM_Autoencoder,Normal,Accelerometer1RMS
+45,0.2127816081047058,LSTM_Autoencoder,Normal,Accelerometer1RMS
+46,0.2126241326332092,LSTM_Autoencoder,Normal,Accelerometer1RMS
+47,0.212380826473236,LSTM_Autoencoder,Normal,Accelerometer1RMS
+48,0.2123004049062729,LSTM_Autoencoder,Normal,Accelerometer1RMS
+49,0.212275743484497,LSTM_Autoencoder,Normal,Accelerometer1RMS
+50,0.2121905386447906,LSTM_Autoencoder,Normal,Accelerometer1RMS
+51,0.2125250399112701,LSTM_Autoencoder,Normal,Accelerometer1RMS
+52,0.212186574935913,LSTM_Autoencoder,Normal,Accelerometer1RMS
+53,0.2118856161832809,LSTM_Autoencoder,Normal,Accelerometer1RMS
+54,0.2116168737411499,LSTM_Autoencoder,Normal,Accelerometer1RMS
+55,0.211398497223854,LSTM_Autoencoder,Normal,Accelerometer1RMS
+56,0.2112895846366882,LSTM_Autoencoder,Normal,Accelerometer1RMS
+57,0.2111147493124008,LSTM_Autoencoder,Normal,Accelerometer1RMS
+58,0.2112001478672027,LSTM_Autoencoder,Normal,Accelerometer1RMS
+59,0.210991621017456,LSTM_Autoencoder,Normal,Accelerometer1RMS
+60,0.2107541859149933,LSTM_Autoencoder,Normal,Accelerometer1RMS
+61,0.2109285593032837,LSTM_Autoencoder,Normal,Accelerometer1RMS
+62,0.2107331752777099,LSTM_Autoencoder,Normal,Accelerometer1RMS
+63,0.2103084623813629,LSTM_Autoencoder,Normal,Accelerometer1RMS
+64,0.2102316319942474,LSTM_Autoencoder,Normal,Accelerometer1RMS
+65,0.2100683599710464,LSTM_Autoencoder,Normal,Accelerometer1RMS
+66,0.2097806632518768,LSTM_Autoencoder,Normal,Accelerometer1RMS
+67,0.2095885425806045,LSTM_Autoencoder,Normal,Accelerometer1RMS
+68,0.209737941622734,LSTM_Autoencoder,Normal,Accelerometer1RMS
+69,0.2092998176813125,LSTM_Autoencoder,Normal,Accelerometer1RMS
+70,0.2092791944742202,LSTM_Autoencoder,Normal,Accelerometer1RMS
+71,0.2093523293733596,LSTM_Autoencoder,Normal,Accelerometer1RMS
+72,0.2091194540262222,LSTM_Autoencoder,Normal,Accelerometer1RMS
+73,0.2087654024362564,LSTM_Autoencoder,Normal,Accelerometer1RMS
+74,0.2084010988473892,LSTM_Autoencoder,Normal,Accelerometer1RMS
+75,0.2080823481082916,LSTM_Autoencoder,Normal,Accelerometer1RMS
+76,0.2078749388456344,LSTM_Autoencoder,Normal,Accelerometer1RMS
+77,0.2078215479850769,LSTM_Autoencoder,Normal,Accelerometer1RMS
+78,0.2076392918825149,LSTM_Autoencoder,Normal,Accelerometer1RMS
+79,0.2074805200099945,LSTM_Autoencoder,Normal,Accelerometer1RMS
+80,0.2073520421981811,LSTM_Autoencoder,Normal,Accelerometer1RMS
+81,0.2074090391397476,LSTM_Autoencoder,Normal,Accelerometer1RMS
+82,0.2075331956148147,LSTM_Autoencoder,Normal,Accelerometer1RMS
+83,0.2073450982570648,LSTM_Autoencoder,Normal,Accelerometer1RMS
+84,0.2073135524988174,LSTM_Autoencoder,Normal,Accelerometer1RMS
+85,0.206893116235733,LSTM_Autoencoder,Normal,Accelerometer1RMS
+86,0.2067949622869491,LSTM_Autoencoder,Normal,Accelerometer1RMS
+87,0.2065723687410354,LSTM_Autoencoder,Normal,Accelerometer1RMS
+88,0.206426739692688,LSTM_Autoencoder,Normal,Accelerometer1RMS
+89,0.2063141167163849,LSTM_Autoencoder,Normal,Accelerometer1RMS
+90,0.2063089609146118,LSTM_Autoencoder,Normal,Accelerometer1RMS
+91,0.2066457122564315,LSTM_Autoencoder,Normal,Accelerometer1RMS
+92,0.2062629610300064,LSTM_Autoencoder,Normal,Accelerometer1RMS
+93,0.2061425596475601,LSTM_Autoencoder,Normal,Accelerometer1RMS
+94,0.2057348489761352,LSTM_Autoencoder,Normal,Accelerometer1RMS
+95,0.2056266218423843,LSTM_Autoencoder,Normal,Accelerometer1RMS
+96,0.2053802758455276,LSTM_Autoencoder,Normal,Accelerometer1RMS
+97,0.2051523774862289,LSTM_Autoencoder,Normal,Accelerometer1RMS
+98,0.2051497548818588,LSTM_Autoencoder,Normal,Accelerometer1RMS
+99,0.2051492035388946,LSTM_Autoencoder,Normal,Accelerometer1RMS
+100,0.2050859630107879,LSTM_Autoencoder,Normal,Accelerometer1RMS
+101,0.205016627907753,LSTM_Autoencoder,Normal,Accelerometer1RMS
+102,0.204820767045021,LSTM_Autoencoder,Normal,Accelerometer1RMS
+103,0.2045494467020034,LSTM_Autoencoder,Normal,Accelerometer1RMS
+104,0.2041732370853424,LSTM_Autoencoder,Normal,Accelerometer1RMS
+105,0.2039149701595306,LSTM_Autoencoder,Normal,Accelerometer1RMS
+106,0.2036955207586288,LSTM_Autoencoder,Normal,Accelerometer1RMS
+107,0.2036094665527343,LSTM_Autoencoder,Normal,Accelerometer1RMS
+108,0.2035600841045379,LSTM_Autoencoder,Normal,Accelerometer1RMS
+109,0.2036371380090713,LSTM_Autoencoder,Normal,Accelerometer1RMS
+110,0.2035783678293228,LSTM_Autoencoder,Normal,Accelerometer1RMS
+111,0.2033160179853439,LSTM_Autoencoder,Normal,Accelerometer1RMS
+112,0.2031355053186416,LSTM_Autoencoder,Normal,Accelerometer1RMS
+113,0.203051209449768,LSTM_Autoencoder,Normal,Accelerometer1RMS
+114,0.2027566134929657,LSTM_Autoencoder,Normal,Accelerometer1RMS
+115,0.2027439773082733,LSTM_Autoencoder,Normal,Accelerometer1RMS
+116,0.2024574279785156,LSTM_Autoencoder,Normal,Accelerometer1RMS
+117,0.2022099941968917,LSTM_Autoencoder,Normal,Accelerometer1RMS
+118,0.2020754069089889,LSTM_Autoencoder,Normal,Accelerometer1RMS
+119,0.2021057903766632,LSTM_Autoencoder,Normal,Accelerometer1RMS
+120,0.2019458264112472,LSTM_Autoencoder,Normal,Accelerometer1RMS
+121,0.2017918676137924,LSTM_Autoencoder,Normal,Accelerometer1RMS
+122,0.2019272297620773,LSTM_Autoencoder,Normal,Accelerometer1RMS
+123,0.2018304020166397,LSTM_Autoencoder,Normal,Accelerometer1RMS
+124,0.2016873210668563,LSTM_Autoencoder,Normal,Accelerometer1RMS
+125,0.2015795260667801,LSTM_Autoencoder,Normal,Accelerometer1RMS
+126,0.2016933858394622,LSTM_Autoencoder,Normal,Accelerometer1RMS
+127,0.2016256004571914,LSTM_Autoencoder,Normal,Accelerometer1RMS
+128,0.2015303522348404,LSTM_Autoencoder,Normal,Accelerometer1RMS
+129,0.2013483196496963,LSTM_Autoencoder,Normal,Accelerometer1RMS
+130,0.2012535184621811,LSTM_Autoencoder,Normal,Accelerometer1RMS
+131,0.2006783783435821,LSTM_Autoencoder,Normal,Accelerometer1RMS
+132,0.2004555165767669,LSTM_Autoencoder,Normal,Accelerometer1RMS
+133,0.2001373171806335,LSTM_Autoencoder,Normal,Accelerometer1RMS
+134,0.2000184059143066,LSTM_Autoencoder,Normal,Accelerometer1RMS
+135,0.200085237622261,LSTM_Autoencoder,Normal,Accelerometer1RMS
+136,0.1998873353004455,LSTM_Autoencoder,Normal,Accelerometer1RMS
+137,0.1996630430221557,LSTM_Autoencoder,Normal,Accelerometer1RMS
+138,0.1996638923883438,LSTM_Autoencoder,Normal,Accelerometer1RMS
+139,0.1997301280498504,LSTM_Autoencoder,Normal,Accelerometer1RMS
+140,0.1996510326862335,LSTM_Autoencoder,Normal,Accelerometer1RMS
+141,0.1995588988065719,LSTM_Autoencoder,Normal,Accelerometer1RMS
+142,0.1995577365159988,LSTM_Autoencoder,Normal,Accelerometer1RMS
+143,0.1997048705816269,LSTM_Autoencoder,Normal,Accelerometer1RMS
+144,0.1993480026721954,LSTM_Autoencoder,Normal,Accelerometer1RMS
+145,0.1992775499820709,LSTM_Autoencoder,Normal,Accelerometer1RMS
+146,0.199784904718399,LSTM_Autoencoder,Normal,Accelerometer1RMS
+147,0.1998211145401001,LSTM_Autoencoder,Normal,Accelerometer1RMS
+148,0.1994851529598236,LSTM_Autoencoder,Normal,Accelerometer1RMS
+149,0.199168711900711,LSTM_Autoencoder,Normal,Accelerometer1RMS
+150,0.1990499198436737,LSTM_Autoencoder,Normal,Accelerometer1RMS
+1,0.283044695854187,LSTM_Autoencoder,Original,Accelerometer2RMS
+2,0.2321738451719284,LSTM_Autoencoder,Original,Accelerometer2RMS
+3,0.2279788255691528,LSTM_Autoencoder,Original,Accelerometer2RMS
+4,0.2267518639564514,LSTM_Autoencoder,Original,Accelerometer2RMS
+5,0.2235624939203262,LSTM_Autoencoder,Original,Accelerometer2RMS
+6,0.2219604402780532,LSTM_Autoencoder,Original,Accelerometer2RMS
+7,0.2210298031568527,LSTM_Autoencoder,Original,Accelerometer2RMS
+8,0.220434233546257,LSTM_Autoencoder,Original,Accelerometer2RMS
+9,0.2206494212150573,LSTM_Autoencoder,Original,Accelerometer2RMS
+10,0.2195349931716919,LSTM_Autoencoder,Original,Accelerometer2RMS
+11,0.2188966572284698,LSTM_Autoencoder,Original,Accelerometer2RMS
+12,0.2183901965618133,LSTM_Autoencoder,Original,Accelerometer2RMS
+13,0.2177761495113372,LSTM_Autoencoder,Original,Accelerometer2RMS
+14,0.2173572182655334,LSTM_Autoencoder,Original,Accelerometer2RMS
+15,0.2166952043771743,LSTM_Autoencoder,Original,Accelerometer2RMS
+16,0.2160640805959701,LSTM_Autoencoder,Original,Accelerometer2RMS
+17,0.2158744037151336,LSTM_Autoencoder,Original,Accelerometer2RMS
+18,0.2154749929904937,LSTM_Autoencoder,Original,Accelerometer2RMS
+19,0.2148333489894867,LSTM_Autoencoder,Original,Accelerometer2RMS
+20,0.2144834101200103,LSTM_Autoencoder,Original,Accelerometer2RMS
+21,0.2141458541154861,LSTM_Autoencoder,Original,Accelerometer2RMS
+22,0.2140464782714843,LSTM_Autoencoder,Original,Accelerometer2RMS
+23,0.2139313369989395,LSTM_Autoencoder,Original,Accelerometer2RMS
+24,0.2137845456600189,LSTM_Autoencoder,Original,Accelerometer2RMS
+25,0.213754341006279,LSTM_Autoencoder,Original,Accelerometer2RMS
+26,0.2136172354221344,LSTM_Autoencoder,Original,Accelerometer2RMS
+27,0.2137093245983123,LSTM_Autoencoder,Original,Accelerometer2RMS
+28,0.2133881896734237,LSTM_Autoencoder,Original,Accelerometer2RMS
+29,0.2136182188987732,LSTM_Autoencoder,Original,Accelerometer2RMS
+30,0.2133419513702392,LSTM_Autoencoder,Original,Accelerometer2RMS
+31,0.2128216922283172,LSTM_Autoencoder,Original,Accelerometer2RMS
+32,0.2124335467815399,LSTM_Autoencoder,Original,Accelerometer2RMS
+33,0.2120842039585113,LSTM_Autoencoder,Original,Accelerometer2RMS
+34,0.2116736024618148,LSTM_Autoencoder,Original,Accelerometer2RMS
+35,0.2113448977470398,LSTM_Autoencoder,Original,Accelerometer2RMS
+36,0.2114018499851226,LSTM_Autoencoder,Original,Accelerometer2RMS
+37,0.2111024707555771,LSTM_Autoencoder,Original,Accelerometer2RMS
+38,0.2111053764820099,LSTM_Autoencoder,Original,Accelerometer2RMS
+39,0.2116534560918808,LSTM_Autoencoder,Original,Accelerometer2RMS
+40,0.2108829617500305,LSTM_Autoencoder,Original,Accelerometer2RMS
+41,0.2105419039726257,LSTM_Autoencoder,Original,Accelerometer2RMS
+42,0.2102540880441665,LSTM_Autoencoder,Original,Accelerometer2RMS
+43,0.2104505747556686,LSTM_Autoencoder,Original,Accelerometer2RMS
+44,0.2105692625045776,LSTM_Autoencoder,Original,Accelerometer2RMS
+45,0.2099574655294418,LSTM_Autoencoder,Original,Accelerometer2RMS
+46,0.2095238268375396,LSTM_Autoencoder,Original,Accelerometer2RMS
+47,0.2097493857145309,LSTM_Autoencoder,Original,Accelerometer2RMS
+48,0.209225594997406,LSTM_Autoencoder,Original,Accelerometer2RMS
+49,0.208936870098114,LSTM_Autoencoder,Original,Accelerometer2RMS
+50,0.2083995938301086,LSTM_Autoencoder,Original,Accelerometer2RMS
+51,0.208532378077507,LSTM_Autoencoder,Original,Accelerometer2RMS
+52,0.2084041833877563,LSTM_Autoencoder,Original,Accelerometer2RMS
+53,0.208195149898529,LSTM_Autoencoder,Original,Accelerometer2RMS
+54,0.2081187665462494,LSTM_Autoencoder,Original,Accelerometer2RMS
+55,0.2076430022716522,LSTM_Autoencoder,Original,Accelerometer2RMS
+56,0.2077565044164657,LSTM_Autoencoder,Original,Accelerometer2RMS
+57,0.2082180082798004,LSTM_Autoencoder,Original,Accelerometer2RMS
+58,0.2074500769376754,LSTM_Autoencoder,Original,Accelerometer2RMS
+59,0.2076456099748611,LSTM_Autoencoder,Original,Accelerometer2RMS
+60,0.2076477408409118,LSTM_Autoencoder,Original,Accelerometer2RMS
+61,0.2067513763904571,LSTM_Autoencoder,Original,Accelerometer2RMS
+62,0.2064606100320816,LSTM_Autoencoder,Original,Accelerometer2RMS
+63,0.2060670256614685,LSTM_Autoencoder,Original,Accelerometer2RMS
+64,0.2059227526187896,LSTM_Autoencoder,Original,Accelerometer2RMS
+65,0.2059170603752136,LSTM_Autoencoder,Original,Accelerometer2RMS
+66,0.2058515697717666,LSTM_Autoencoder,Original,Accelerometer2RMS
+67,0.2054145634174347,LSTM_Autoencoder,Original,Accelerometer2RMS
+68,0.2051035910844802,LSTM_Autoencoder,Original,Accelerometer2RMS
+69,0.2049652636051178,LSTM_Autoencoder,Original,Accelerometer2RMS
+70,0.204707071185112,LSTM_Autoencoder,Original,Accelerometer2RMS
+71,0.2045999616384506,LSTM_Autoencoder,Original,Accelerometer2RMS
+72,0.2045183032751083,LSTM_Autoencoder,Original,Accelerometer2RMS
+73,0.2042079716920852,LSTM_Autoencoder,Original,Accelerometer2RMS
+74,0.2040551155805587,LSTM_Autoencoder,Original,Accelerometer2RMS
+75,0.2037726789712906,LSTM_Autoencoder,Original,Accelerometer2RMS
+76,0.2040514647960662,LSTM_Autoencoder,Original,Accelerometer2RMS
+77,0.2036110460758209,LSTM_Autoencoder,Original,Accelerometer2RMS
+78,0.2032096683979034,LSTM_Autoencoder,Original,Accelerometer2RMS
+79,0.2027740776538849,LSTM_Autoencoder,Original,Accelerometer2RMS
+80,0.2025964260101318,LSTM_Autoencoder,Original,Accelerometer2RMS
+81,0.2024651318788528,LSTM_Autoencoder,Original,Accelerometer2RMS
+82,0.2024427652359008,LSTM_Autoencoder,Original,Accelerometer2RMS
+83,0.2023446559906005,LSTM_Autoencoder,Original,Accelerometer2RMS
+84,0.2025002688169479,LSTM_Autoencoder,Original,Accelerometer2RMS
+85,0.2021708041429519,LSTM_Autoencoder,Original,Accelerometer2RMS
+86,0.2019644081592559,LSTM_Autoencoder,Original,Accelerometer2RMS
+87,0.201718732714653,LSTM_Autoencoder,Original,Accelerometer2RMS
+88,0.2017390429973602,LSTM_Autoencoder,Original,Accelerometer2RMS
+89,0.201558843255043,LSTM_Autoencoder,Original,Accelerometer2RMS
+90,0.2014938592910766,LSTM_Autoencoder,Original,Accelerometer2RMS
+91,0.2013105601072311,LSTM_Autoencoder,Original,Accelerometer2RMS
+92,0.2011635899543762,LSTM_Autoencoder,Original,Accelerometer2RMS
+93,0.2010751813650131,LSTM_Autoencoder,Original,Accelerometer2RMS
+94,0.2008608728647232,LSTM_Autoencoder,Original,Accelerometer2RMS
+95,0.2007106989622116,LSTM_Autoencoder,Original,Accelerometer2RMS
+96,0.2006454467773437,LSTM_Autoencoder,Original,Accelerometer2RMS
+97,0.2007661610841751,LSTM_Autoencoder,Original,Accelerometer2RMS
+98,0.200574904680252,LSTM_Autoencoder,Original,Accelerometer2RMS
+99,0.2001156955957412,LSTM_Autoencoder,Original,Accelerometer2RMS
+100,0.1998429298400879,LSTM_Autoencoder,Original,Accelerometer2RMS
+101,0.1997357159852981,LSTM_Autoencoder,Original,Accelerometer2RMS
+102,0.1997808218002319,LSTM_Autoencoder,Original,Accelerometer2RMS
+103,0.1996594667434692,LSTM_Autoencoder,Original,Accelerometer2RMS
+104,0.1995449215173721,LSTM_Autoencoder,Original,Accelerometer2RMS
+105,0.1993196755647659,LSTM_Autoencoder,Original,Accelerometer2RMS
+106,0.1992471814155578,LSTM_Autoencoder,Original,Accelerometer2RMS
+107,0.1988897025585174,LSTM_Autoencoder,Original,Accelerometer2RMS
+108,0.1985901594161987,LSTM_Autoencoder,Original,Accelerometer2RMS
+109,0.1982605308294296,LSTM_Autoencoder,Original,Accelerometer2RMS
+110,0.1984296888113021,LSTM_Autoencoder,Original,Accelerometer2RMS
+111,0.1983236521482467,LSTM_Autoencoder,Original,Accelerometer2RMS
+112,0.1981792747974395,LSTM_Autoencoder,Original,Accelerometer2RMS
+113,0.1981174945831298,LSTM_Autoencoder,Original,Accelerometer2RMS
+114,0.1979009211063385,LSTM_Autoencoder,Original,Accelerometer2RMS
+115,0.1976962834596634,LSTM_Autoencoder,Original,Accelerometer2RMS
+116,0.1975352764129638,LSTM_Autoencoder,Original,Accelerometer2RMS
+117,0.1973638087511062,LSTM_Autoencoder,Original,Accelerometer2RMS
+118,0.1974242925643921,LSTM_Autoencoder,Original,Accelerometer2RMS
+119,0.1972483545541763,LSTM_Autoencoder,Original,Accelerometer2RMS
+120,0.196905255317688,LSTM_Autoencoder,Original,Accelerometer2RMS
+121,0.197008803486824,LSTM_Autoencoder,Original,Accelerometer2RMS
+122,0.1967120915651321,LSTM_Autoencoder,Original,Accelerometer2RMS
+123,0.1966770142316818,LSTM_Autoencoder,Original,Accelerometer2RMS
+124,0.1965045928955078,LSTM_Autoencoder,Original,Accelerometer2RMS
+125,0.1961810290813446,LSTM_Autoencoder,Original,Accelerometer2RMS
+126,0.1965977549552917,LSTM_Autoencoder,Original,Accelerometer2RMS
+127,0.1967384666204452,LSTM_Autoencoder,Original,Accelerometer2RMS
+128,0.196229949593544,LSTM_Autoencoder,Original,Accelerometer2RMS
+129,0.1965630501508712,LSTM_Autoencoder,Original,Accelerometer2RMS
+130,0.1963674873113632,LSTM_Autoencoder,Original,Accelerometer2RMS
+131,0.1958692967891693,LSTM_Autoencoder,Original,Accelerometer2RMS
+132,0.1955309510231018,LSTM_Autoencoder,Original,Accelerometer2RMS
+133,0.1956575512886047,LSTM_Autoencoder,Original,Accelerometer2RMS
+134,0.1957862973213195,LSTM_Autoencoder,Original,Accelerometer2RMS
+135,0.1952240914106369,LSTM_Autoencoder,Original,Accelerometer2RMS
+136,0.1953171193599701,LSTM_Autoencoder,Original,Accelerometer2RMS
+137,0.1954107284545898,LSTM_Autoencoder,Original,Accelerometer2RMS
+138,0.1949251890182495,LSTM_Autoencoder,Original,Accelerometer2RMS
+139,0.1948980242013931,LSTM_Autoencoder,Original,Accelerometer2RMS
+140,0.1945838928222656,LSTM_Autoencoder,Original,Accelerometer2RMS
+141,0.1946328580379486,LSTM_Autoencoder,Original,Accelerometer2RMS
+142,0.1944192796945572,LSTM_Autoencoder,Original,Accelerometer2RMS
+143,0.1944601386785507,LSTM_Autoencoder,Original,Accelerometer2RMS
+144,0.1948345899581909,LSTM_Autoencoder,Original,Accelerometer2RMS
+145,0.194581925868988,LSTM_Autoencoder,Original,Accelerometer2RMS
+146,0.1941084414720535,LSTM_Autoencoder,Original,Accelerometer2RMS
+147,0.1938328593969345,LSTM_Autoencoder,Original,Accelerometer2RMS
+148,0.1935690343379974,LSTM_Autoencoder,Original,Accelerometer2RMS
+149,0.1935755461454391,LSTM_Autoencoder,Original,Accelerometer2RMS
+150,0.1936510503292083,LSTM_Autoencoder,Original,Accelerometer2RMS
+151,0.1935060918331146,LSTM_Autoencoder,Original,Accelerometer2RMS
+152,0.1934112608432769,LSTM_Autoencoder,Original,Accelerometer2RMS
+153,0.1933521777391433,LSTM_Autoencoder,Original,Accelerometer2RMS
+154,0.1931640058755874,LSTM_Autoencoder,Original,Accelerometer2RMS
+155,0.1937820613384246,LSTM_Autoencoder,Original,Accelerometer2RMS
+156,0.1930778175592422,LSTM_Autoencoder,Original,Accelerometer2RMS
+157,0.1931323856115341,LSTM_Autoencoder,Original,Accelerometer2RMS
+158,0.1930862665176391,LSTM_Autoencoder,Original,Accelerometer2RMS
+159,0.1933390349149704,LSTM_Autoencoder,Original,Accelerometer2RMS
+160,0.1928682178258896,LSTM_Autoencoder,Original,Accelerometer2RMS
+161,0.1929104924201965,LSTM_Autoencoder,Original,Accelerometer2RMS
+162,0.1929138004779815,LSTM_Autoencoder,Original,Accelerometer2RMS
+163,0.192554235458374,LSTM_Autoencoder,Original,Accelerometer2RMS
+164,0.1921541839838028,LSTM_Autoencoder,Original,Accelerometer2RMS
+165,0.1919562965631485,LSTM_Autoencoder,Original,Accelerometer2RMS
+166,0.1918958574533462,LSTM_Autoencoder,Original,Accelerometer2RMS
+167,0.1920398622751236,LSTM_Autoencoder,Original,Accelerometer2RMS
+168,0.1920456439256668,LSTM_Autoencoder,Original,Accelerometer2RMS
+169,0.1920492947101593,LSTM_Autoencoder,Original,Accelerometer2RMS
+170,0.1921385675668716,LSTM_Autoencoder,Original,Accelerometer2RMS
+171,0.1918209046125412,LSTM_Autoencoder,Original,Accelerometer2RMS
+172,0.1915715485811233,LSTM_Autoencoder,Original,Accelerometer2RMS
+173,0.1919198185205459,LSTM_Autoencoder,Original,Accelerometer2RMS
+174,0.1918649673461914,LSTM_Autoencoder,Original,Accelerometer2RMS
+175,0.1914444863796234,LSTM_Autoencoder,Original,Accelerometer2RMS
+176,0.1911002993583679,LSTM_Autoencoder,Original,Accelerometer2RMS
+177,0.1912487000226974,LSTM_Autoencoder,Original,Accelerometer2RMS
+178,0.191084086894989,LSTM_Autoencoder,Original,Accelerometer2RMS
+1,0.285520851612091,LSTM_Autoencoder,Normal,Accelerometer2RMS
+2,0.2342639118432998,LSTM_Autoencoder,Normal,Accelerometer2RMS
+3,0.2292305082082748,LSTM_Autoencoder,Normal,Accelerometer2RMS
+4,0.2266834825277328,LSTM_Autoencoder,Normal,Accelerometer2RMS
+5,0.2248694896697998,LSTM_Autoencoder,Normal,Accelerometer2RMS
+6,0.2237040400505066,LSTM_Autoencoder,Normal,Accelerometer2RMS
+7,0.222778245806694,LSTM_Autoencoder,Normal,Accelerometer2RMS
+8,0.2219156622886657,LSTM_Autoencoder,Normal,Accelerometer2RMS
+9,0.22117480635643,LSTM_Autoencoder,Normal,Accelerometer2RMS
+10,0.220875859260559,LSTM_Autoencoder,Normal,Accelerometer2RMS
+11,0.2203635722398758,LSTM_Autoencoder,Normal,Accelerometer2RMS
+12,0.2198628783226013,LSTM_Autoencoder,Normal,Accelerometer2RMS
+13,0.2193450927734375,LSTM_Autoencoder,Normal,Accelerometer2RMS
+14,0.2192223668098449,LSTM_Autoencoder,Normal,Accelerometer2RMS
+15,0.2187219113111496,LSTM_Autoencoder,Normal,Accelerometer2RMS
+16,0.2182326018810272,LSTM_Autoencoder,Normal,Accelerometer2RMS
+17,0.2178999185562133,LSTM_Autoencoder,Normal,Accelerometer2RMS
+18,0.217678964138031,LSTM_Autoencoder,Normal,Accelerometer2RMS
+19,0.2174168080091476,LSTM_Autoencoder,Normal,Accelerometer2RMS
+20,0.2171376645565033,LSTM_Autoencoder,Normal,Accelerometer2RMS
+21,0.2169165909290313,LSTM_Autoencoder,Normal,Accelerometer2RMS
+22,0.2167548984289169,LSTM_Autoencoder,Normal,Accelerometer2RMS
+23,0.2164926081895828,LSTM_Autoencoder,Normal,Accelerometer2RMS
+24,0.2160780131816864,LSTM_Autoencoder,Normal,Accelerometer2RMS
+25,0.2157695144414901,LSTM_Autoencoder,Normal,Accelerometer2RMS
+26,0.215534508228302,LSTM_Autoencoder,Normal,Accelerometer2RMS
+27,0.2153498977422714,LSTM_Autoencoder,Normal,Accelerometer2RMS
+28,0.2151319682598114,LSTM_Autoencoder,Normal,Accelerometer2RMS
+29,0.2150053083896637,LSTM_Autoencoder,Normal,Accelerometer2RMS
+30,0.2149099260568618,LSTM_Autoencoder,Normal,Accelerometer2RMS
+31,0.2148065119981765,LSTM_Autoencoder,Normal,Accelerometer2RMS
+32,0.2146719992160797,LSTM_Autoencoder,Normal,Accelerometer2RMS
+33,0.2145082354545593,LSTM_Autoencoder,Normal,Accelerometer2RMS
+34,0.2143865674734115,LSTM_Autoencoder,Normal,Accelerometer2RMS
+35,0.214240550994873,LSTM_Autoencoder,Normal,Accelerometer2RMS
+36,0.2140745222568512,LSTM_Autoencoder,Normal,Accelerometer2RMS
+37,0.2139099240303039,LSTM_Autoencoder,Normal,Accelerometer2RMS
+38,0.2135843634605407,LSTM_Autoencoder,Normal,Accelerometer2RMS
+39,0.2132308334112167,LSTM_Autoencoder,Normal,Accelerometer2RMS
+40,0.2130665034055709,LSTM_Autoencoder,Normal,Accelerometer2RMS
+41,0.21285080909729,LSTM_Autoencoder,Normal,Accelerometer2RMS
+42,0.2126618474721908,LSTM_Autoencoder,Normal,Accelerometer2RMS
+43,0.2126438170671463,LSTM_Autoencoder,Normal,Accelerometer2RMS
+44,0.2124368846416473,LSTM_Autoencoder,Normal,Accelerometer2RMS
+45,0.2123299837112426,LSTM_Autoencoder,Normal,Accelerometer2RMS
+46,0.2122943699359893,LSTM_Autoencoder,Normal,Accelerometer2RMS
+47,0.2123031467199325,LSTM_Autoencoder,Normal,Accelerometer2RMS
+48,0.2121848315000534,LSTM_Autoencoder,Normal,Accelerometer2RMS
+49,0.2120966017246246,LSTM_Autoencoder,Normal,Accelerometer2RMS
+50,0.2120216786861419,LSTM_Autoencoder,Normal,Accelerometer2RMS
+51,0.2119058817625045,LSTM_Autoencoder,Normal,Accelerometer2RMS
+52,0.2116397321224212,LSTM_Autoencoder,Normal,Accelerometer2RMS
+53,0.2113706022500991,LSTM_Autoencoder,Normal,Accelerometer2RMS
+54,0.2111880481243133,LSTM_Autoencoder,Normal,Accelerometer2RMS
+55,0.211050882935524,LSTM_Autoencoder,Normal,Accelerometer2RMS
+56,0.2109328359365463,LSTM_Autoencoder,Normal,Accelerometer2RMS
+57,0.2108599841594696,LSTM_Autoencoder,Normal,Accelerometer2RMS
+58,0.2110195606946945,LSTM_Autoencoder,Normal,Accelerometer2RMS
+59,0.2108815461397171,LSTM_Autoencoder,Normal,Accelerometer2RMS
+60,0.2104817926883697,LSTM_Autoencoder,Normal,Accelerometer2RMS
+61,0.2103153765201568,LSTM_Autoencoder,Normal,Accelerometer2RMS
+62,0.2101663798093795,LSTM_Autoencoder,Normal,Accelerometer2RMS
+63,0.2102293074131012,LSTM_Autoencoder,Normal,Accelerometer2RMS
+64,0.2098401635885238,LSTM_Autoencoder,Normal,Accelerometer2RMS
+65,0.2095678001642227,LSTM_Autoencoder,Normal,Accelerometer2RMS
+66,0.2094548642635345,LSTM_Autoencoder,Normal,Accelerometer2RMS
+67,0.2093051522970199,LSTM_Autoencoder,Normal,Accelerometer2RMS
+68,0.209131971001625,LSTM_Autoencoder,Normal,Accelerometer2RMS
+69,0.2089064270257949,LSTM_Autoencoder,Normal,Accelerometer2RMS
+70,0.2086929976940155,LSTM_Autoencoder,Normal,Accelerometer2RMS
+71,0.2085799425840377,LSTM_Autoencoder,Normal,Accelerometer2RMS
+72,0.2085358649492263,LSTM_Autoencoder,Normal,Accelerometer2RMS
+73,0.2082359045743942,LSTM_Autoencoder,Normal,Accelerometer2RMS
+74,0.2081045359373092,LSTM_Autoencoder,Normal,Accelerometer2RMS
+75,0.2081797271966934,LSTM_Autoencoder,Normal,Accelerometer2RMS
+76,0.2080282121896743,LSTM_Autoencoder,Normal,Accelerometer2RMS
+77,0.2077383697032928,LSTM_Autoencoder,Normal,Accelerometer2RMS
+78,0.2076211124658584,LSTM_Autoencoder,Normal,Accelerometer2RMS
+79,0.2076715677976608,LSTM_Autoencoder,Normal,Accelerometer2RMS
+80,0.2074513584375381,LSTM_Autoencoder,Normal,Accelerometer2RMS
+81,0.2072499841451645,LSTM_Autoencoder,Normal,Accelerometer2RMS
+82,0.2070401608943939,LSTM_Autoencoder,Normal,Accelerometer2RMS
+83,0.2069051265716552,LSTM_Autoencoder,Normal,Accelerometer2RMS
+84,0.2068576216697693,LSTM_Autoencoder,Normal,Accelerometer2RMS
+85,0.206814631819725,LSTM_Autoencoder,Normal,Accelerometer2RMS
+86,0.206617385149002,LSTM_Autoencoder,Normal,Accelerometer2RMS
+87,0.2065193057060241,LSTM_Autoencoder,Normal,Accelerometer2RMS
+88,0.2065395265817642,LSTM_Autoencoder,Normal,Accelerometer2RMS
+89,0.2066175937652588,LSTM_Autoencoder,Normal,Accelerometer2RMS
+90,0.2062296867370605,LSTM_Autoencoder,Normal,Accelerometer2RMS
+91,0.206133171916008,LSTM_Autoencoder,Normal,Accelerometer2RMS
+92,0.2060833871364593,LSTM_Autoencoder,Normal,Accelerometer2RMS
+93,0.2060398161411285,LSTM_Autoencoder,Normal,Accelerometer2RMS
+94,0.2058382779359817,LSTM_Autoencoder,Normal,Accelerometer2RMS
+95,0.205710083246231,LSTM_Autoencoder,Normal,Accelerometer2RMS
+96,0.2052935063838958,LSTM_Autoencoder,Normal,Accelerometer2RMS
+97,0.2051596492528915,LSTM_Autoencoder,Normal,Accelerometer2RMS
+98,0.2051142901182174,LSTM_Autoencoder,Normal,Accelerometer2RMS
+99,0.2049917131662368,LSTM_Autoencoder,Normal,Accelerometer2RMS
+100,0.2050521969795227,LSTM_Autoencoder,Normal,Accelerometer2RMS
+101,0.2056355327367782,LSTM_Autoencoder,Normal,Accelerometer2RMS
+102,0.2050363719463348,LSTM_Autoencoder,Normal,Accelerometer2RMS
+103,0.2050261795520782,LSTM_Autoencoder,Normal,Accelerometer2RMS
+104,0.2047270089387893,LSTM_Autoencoder,Normal,Accelerometer2RMS
+105,0.2043642550706863,LSTM_Autoencoder,Normal,Accelerometer2RMS
+106,0.2041742503643036,LSTM_Autoencoder,Normal,Accelerometer2RMS
+107,0.2040459066629409,LSTM_Autoencoder,Normal,Accelerometer2RMS
+108,0.2040436118841171,LSTM_Autoencoder,Normal,Accelerometer2RMS
+109,0.203938215970993,LSTM_Autoencoder,Normal,Accelerometer2RMS
+110,0.2038736790418625,LSTM_Autoencoder,Normal,Accelerometer2RMS
+111,0.2036608308553695,LSTM_Autoencoder,Normal,Accelerometer2RMS
+112,0.2036046385765075,LSTM_Autoencoder,Normal,Accelerometer2RMS
+113,0.2037932276725769,LSTM_Autoencoder,Normal,Accelerometer2RMS
+114,0.2038293480873108,LSTM_Autoencoder,Normal,Accelerometer2RMS
+115,0.2035380452871322,LSTM_Autoencoder,Normal,Accelerometer2RMS
+116,0.2034999281167984,LSTM_Autoencoder,Normal,Accelerometer2RMS
+117,0.2037954479455948,LSTM_Autoencoder,Normal,Accelerometer2RMS
+118,0.203975036740303,LSTM_Autoencoder,Normal,Accelerometer2RMS
+119,0.2034288644790649,LSTM_Autoencoder,Normal,Accelerometer2RMS
+120,0.2037334889173507,LSTM_Autoencoder,Normal,Accelerometer2RMS
+121,0.2033454626798629,LSTM_Autoencoder,Normal,Accelerometer2RMS
+122,0.2033022493124008,LSTM_Autoencoder,Normal,Accelerometer2RMS
+123,0.2031503468751907,LSTM_Autoencoder,Normal,Accelerometer2RMS
+124,0.2028996348381042,LSTM_Autoencoder,Normal,Accelerometer2RMS
+125,0.2028683573007583,LSTM_Autoencoder,Normal,Accelerometer2RMS
+126,0.2025300562381744,LSTM_Autoencoder,Normal,Accelerometer2RMS
+127,0.2025094032287597,LSTM_Autoencoder,Normal,Accelerometer2RMS
+128,0.202728122472763,LSTM_Autoencoder,Normal,Accelerometer2RMS
+129,0.2024048864841461,LSTM_Autoencoder,Normal,Accelerometer2RMS
+130,0.2022586911916732,LSTM_Autoencoder,Normal,Accelerometer2RMS
+131,0.2020944207906723,LSTM_Autoencoder,Normal,Accelerometer2RMS
+132,0.2021618038415908,LSTM_Autoencoder,Normal,Accelerometer2RMS
+133,0.2018446624279022,LSTM_Autoencoder,Normal,Accelerometer2RMS
+134,0.2018492817878723,LSTM_Autoencoder,Normal,Accelerometer2RMS
+135,0.2015711069107055,LSTM_Autoencoder,Normal,Accelerometer2RMS
+136,0.2014597952365875,LSTM_Autoencoder,Normal,Accelerometer2RMS
+137,0.2014562785625457,LSTM_Autoencoder,Normal,Accelerometer2RMS
+138,0.2013894468545913,LSTM_Autoencoder,Normal,Accelerometer2RMS
+139,0.2011124044656753,LSTM_Autoencoder,Normal,Accelerometer2RMS
+140,0.2014485895633697,LSTM_Autoencoder,Normal,Accelerometer2RMS
+141,0.2009914368391037,LSTM_Autoencoder,Normal,Accelerometer2RMS
+142,0.2006921917200088,LSTM_Autoencoder,Normal,Accelerometer2RMS
+143,0.2006753832101822,LSTM_Autoencoder,Normal,Accelerometer2RMS
+144,0.2006084471940994,LSTM_Autoencoder,Normal,Accelerometer2RMS
+145,0.2005490362644195,LSTM_Autoencoder,Normal,Accelerometer2RMS
+146,0.2006706744432449,LSTM_Autoencoder,Normal,Accelerometer2RMS
+147,0.2009263783693313,LSTM_Autoencoder,Normal,Accelerometer2RMS
+148,0.2014782726764679,LSTM_Autoencoder,Normal,Accelerometer2RMS
+149,0.2015033513307571,LSTM_Autoencoder,Normal,Accelerometer2RMS
+150,0.2011703550815582,LSTM_Autoencoder,Normal,Accelerometer2RMS
+151,0.200668528676033,LSTM_Autoencoder,Normal,Accelerometer2RMS
+152,0.2008565664291381,LSTM_Autoencoder,Normal,Accelerometer2RMS
+153,0.2008232027292251,LSTM_Autoencoder,Normal,Accelerometer2RMS
+154,0.2006297260522842,LSTM_Autoencoder,Normal,Accelerometer2RMS
+155,0.2004047185182571,LSTM_Autoencoder,Normal,Accelerometer2RMS
+156,0.2003736943006515,LSTM_Autoencoder,Normal,Accelerometer2RMS
+157,0.1999273896217346,LSTM_Autoencoder,Normal,Accelerometer2RMS
+158,0.2000324726104736,LSTM_Autoencoder,Normal,Accelerometer2RMS
+159,0.1995402723550796,LSTM_Autoencoder,Normal,Accelerometer2RMS
+160,0.1992814540863037,LSTM_Autoencoder,Normal,Accelerometer2RMS
+161,0.199405699968338,LSTM_Autoencoder,Normal,Accelerometer2RMS
+162,0.1993130594491958,LSTM_Autoencoder,Normal,Accelerometer2RMS
+163,0.1993197649717331,LSTM_Autoencoder,Normal,Accelerometer2RMS
+164,0.1997385323047638,LSTM_Autoencoder,Normal,Accelerometer2RMS
+165,0.1998156458139419,LSTM_Autoencoder,Normal,Accelerometer2RMS
+166,0.1999353915452957,LSTM_Autoencoder,Normal,Accelerometer2RMS
+167,0.2003963142633438,LSTM_Autoencoder,Normal,Accelerometer2RMS
+168,0.199871227145195,LSTM_Autoencoder,Normal,Accelerometer2RMS
+169,0.199575737118721,LSTM_Autoencoder,Normal,Accelerometer2RMS
+170,0.1992317736148834,LSTM_Autoencoder,Normal,Accelerometer2RMS
+171,0.1989267617464065,LSTM_Autoencoder,Normal,Accelerometer2RMS
+172,0.1987132579088211,LSTM_Autoencoder,Normal,Accelerometer2RMS
+173,0.1988202184438705,LSTM_Autoencoder,Normal,Accelerometer2RMS
+174,0.1987361013889312,LSTM_Autoencoder,Normal,Accelerometer2RMS
+175,0.199150264263153,LSTM_Autoencoder,Normal,Accelerometer2RMS
+176,0.1991879045963287,LSTM_Autoencoder,Normal,Accelerometer2RMS
+177,0.2002156525850296,LSTM_Autoencoder,Normal,Accelerometer2RMS
+178,0.200675755739212,LSTM_Autoencoder,Normal,Accelerometer2RMS
+179,0.1990018039941787,LSTM_Autoencoder,Normal,Accelerometer2RMS
+180,0.198292002081871,LSTM_Autoencoder,Normal,Accelerometer2RMS
+181,0.197994515299797,LSTM_Autoencoder,Normal,Accelerometer2RMS
+182,0.1978781968355178,LSTM_Autoencoder,Normal,Accelerometer2RMS
+183,0.1980841755867004,LSTM_Autoencoder,Normal,Accelerometer2RMS
+184,0.1979398876428604,LSTM_Autoencoder,Normal,Accelerometer2RMS
+185,0.1979593932628631,LSTM_Autoencoder,Normal,Accelerometer2RMS
+186,0.1982287466526031,LSTM_Autoencoder,Normal,Accelerometer2RMS
+187,0.1980811208486557,LSTM_Autoencoder,Normal,Accelerometer2RMS
+188,0.1977603882551193,LSTM_Autoencoder,Normal,Accelerometer2RMS
+189,0.1981571167707443,LSTM_Autoencoder,Normal,Accelerometer2RMS
+190,0.1981026977300644,LSTM_Autoencoder,Normal,Accelerometer2RMS
+191,0.1980393081903457,LSTM_Autoencoder,Normal,Accelerometer2RMS
+192,0.1977671682834625,LSTM_Autoencoder,Normal,Accelerometer2RMS
+1,0.2787757813930511,LSTM_Autoencoder,Original,Current
+2,0.216868370771408,LSTM_Autoencoder,Original,Current
+3,0.2117314785718917,LSTM_Autoencoder,Original,Current
+4,0.2089470028877258,LSTM_Autoencoder,Original,Current
+5,0.2068938314914703,LSTM_Autoencoder,Original,Current
+6,0.2056430280208587,LSTM_Autoencoder,Original,Current
+7,0.2046240717172622,LSTM_Autoencoder,Original,Current
+8,0.2041936218738556,LSTM_Autoencoder,Original,Current
+9,0.2033026367425918,LSTM_Autoencoder,Original,Current
+10,0.2030444592237472,LSTM_Autoencoder,Original,Current
+11,0.20338736474514,LSTM_Autoencoder,Original,Current
+12,0.2027254104614257,LSTM_Autoencoder,Original,Current
+13,0.2022105902433395,LSTM_Autoencoder,Original,Current
+14,0.201833426952362,LSTM_Autoencoder,Original,Current
+15,0.20172880589962,LSTM_Autoencoder,Original,Current
+16,0.2009931206703186,LSTM_Autoencoder,Original,Current
+17,0.200796365737915,LSTM_Autoencoder,Original,Current
+18,0.2005840986967086,LSTM_Autoencoder,Original,Current
+19,0.2006026357412338,LSTM_Autoencoder,Original,Current
+20,0.2004186511039734,LSTM_Autoencoder,Original,Current
+21,0.1999228745698928,LSTM_Autoencoder,Original,Current
+22,0.1994848847389221,LSTM_Autoencoder,Original,Current
+23,0.1991503536701202,LSTM_Autoencoder,Original,Current
+24,0.1986211091279983,LSTM_Autoencoder,Original,Current
+25,0.1984013468027115,LSTM_Autoencoder,Original,Current
+26,0.1982455402612686,LSTM_Autoencoder,Original,Current
+27,0.1982009559869766,LSTM_Autoencoder,Original,Current
+28,0.1986012011766433,LSTM_Autoencoder,Original,Current
+29,0.2009967863559723,LSTM_Autoencoder,Original,Current
+30,0.1994819194078445,LSTM_Autoencoder,Original,Current
+31,0.1979056149721145,LSTM_Autoencoder,Original,Current
+32,0.197346955537796,LSTM_Autoencoder,Original,Current
+33,0.1969747245311737,LSTM_Autoencoder,Original,Current
+34,0.196829468011856,LSTM_Autoencoder,Original,Current
+35,0.1967605203390121,LSTM_Autoencoder,Original,Current
+36,0.196584090590477,LSTM_Autoencoder,Original,Current
+37,0.1963537186384201,LSTM_Autoencoder,Original,Current
+38,0.1962305009365081,LSTM_Autoencoder,Original,Current
+39,0.1962122917175293,LSTM_Autoencoder,Original,Current
+40,0.1961773484945297,LSTM_Autoencoder,Original,Current
+41,0.1955874562263488,LSTM_Autoencoder,Original,Current
+42,0.1953068226575851,LSTM_Autoencoder,Original,Current
+43,0.1950575113296508,LSTM_Autoencoder,Original,Current
+44,0.1945751309394836,LSTM_Autoencoder,Original,Current
+45,0.1943020075559616,LSTM_Autoencoder,Original,Current
+46,0.19487826526165,LSTM_Autoencoder,Original,Current
+47,0.1955923289060592,LSTM_Autoencoder,Original,Current
+48,0.1940171718597412,LSTM_Autoencoder,Original,Current
+49,0.1934731900691986,LSTM_Autoencoder,Original,Current
+50,0.1928800642490387,LSTM_Autoencoder,Original,Current
+51,0.1926079988479614,LSTM_Autoencoder,Original,Current
+52,0.1925905495882034,LSTM_Autoencoder,Original,Current
+53,0.193285658955574,LSTM_Autoencoder,Original,Current
+54,0.1922596395015716,LSTM_Autoencoder,Original,Current
+55,0.1915173530578613,LSTM_Autoencoder,Original,Current
+56,0.1912514716386795,LSTM_Autoencoder,Original,Current
+57,0.1911218166351318,LSTM_Autoencoder,Original,Current
+58,0.191312164068222,LSTM_Autoencoder,Original,Current
+59,0.1917315125465393,LSTM_Autoencoder,Original,Current
+60,0.1906320303678512,LSTM_Autoencoder,Original,Current
+61,0.1898960322141647,LSTM_Autoencoder,Original,Current
+62,0.1897614598274231,LSTM_Autoencoder,Original,Current
+63,0.1902772039175033,LSTM_Autoencoder,Original,Current
+64,0.1895557045936584,LSTM_Autoencoder,Original,Current
+65,0.1892061084508896,LSTM_Autoencoder,Original,Current
+66,0.1888406723737716,LSTM_Autoencoder,Original,Current
+67,0.1886417120695114,LSTM_Autoencoder,Original,Current
+68,0.1885413974523544,LSTM_Autoencoder,Original,Current
+69,0.1886022984981537,LSTM_Autoencoder,Original,Current
+70,0.1882867068052292,LSTM_Autoencoder,Original,Current
+71,0.1883429437875747,LSTM_Autoencoder,Original,Current
+72,0.1877768188714981,LSTM_Autoencoder,Original,Current
+73,0.1872784197330474,LSTM_Autoencoder,Original,Current
+74,0.1870906054973602,LSTM_Autoencoder,Original,Current
+75,0.1867656409740448,LSTM_Autoencoder,Original,Current
+76,0.1869609653949737,LSTM_Autoencoder,Original,Current
+77,0.1872915029525756,LSTM_Autoencoder,Original,Current
+78,0.1869565397500991,LSTM_Autoencoder,Original,Current
+79,0.1864199489355087,LSTM_Autoencoder,Original,Current
+80,0.1863171011209488,LSTM_Autoencoder,Original,Current
+81,0.1863512098789215,LSTM_Autoencoder,Original,Current
+82,0.1858362853527069,LSTM_Autoencoder,Original,Current
+83,0.1856612861156463,LSTM_Autoencoder,Original,Current
+84,0.1859634518623352,LSTM_Autoencoder,Original,Current
+85,0.1862352043390274,LSTM_Autoencoder,Original,Current
+86,0.1855879873037338,LSTM_Autoencoder,Original,Current
+87,0.1852677911520004,LSTM_Autoencoder,Original,Current
+88,0.1851614117622375,LSTM_Autoencoder,Original,Current
+89,0.185231551527977,LSTM_Autoencoder,Original,Current
+90,0.1852390021085739,LSTM_Autoencoder,Original,Current
+91,0.1847219914197921,LSTM_Autoencoder,Original,Current
+92,0.1843605786561966,LSTM_Autoencoder,Original,Current
+93,0.1845881193876266,LSTM_Autoencoder,Original,Current
+94,0.1842040121555328,LSTM_Autoencoder,Original,Current
+95,0.184045672416687,LSTM_Autoencoder,Original,Current
+96,0.1844013035297393,LSTM_Autoencoder,Original,Current
+97,0.1841298639774322,LSTM_Autoencoder,Original,Current
+98,0.183779701590538,LSTM_Autoencoder,Original,Current
+99,0.1834167689085006,LSTM_Autoencoder,Original,Current
+100,0.1836588680744171,LSTM_Autoencoder,Original,Current
+101,0.18368661403656,LSTM_Autoencoder,Original,Current
+102,0.1832760274410247,LSTM_Autoencoder,Original,Current
+103,0.1828993111848831,LSTM_Autoencoder,Original,Current
+104,0.1826818138360977,LSTM_Autoencoder,Original,Current
+105,0.1829369217157364,LSTM_Autoencoder,Original,Current
+106,0.1824482828378677,LSTM_Autoencoder,Original,Current
+107,0.1826802790164947,LSTM_Autoencoder,Original,Current
+108,0.1823373436927795,LSTM_Autoencoder,Original,Current
+109,0.1818878352642059,LSTM_Autoencoder,Original,Current
+110,0.1817670315504074,LSTM_Autoencoder,Original,Current
+111,0.1824214160442352,LSTM_Autoencoder,Original,Current
+112,0.1825620681047439,LSTM_Autoencoder,Original,Current
+113,0.1819895803928375,LSTM_Autoencoder,Original,Current
+114,0.181396797299385,LSTM_Autoencoder,Original,Current
+115,0.1813941150903701,LSTM_Autoencoder,Original,Current
+116,0.1816405206918716,LSTM_Autoencoder,Original,Current
+117,0.1811493933200836,LSTM_Autoencoder,Original,Current
+118,0.1808780878782272,LSTM_Autoencoder,Original,Current
+119,0.1809228509664535,LSTM_Autoencoder,Original,Current
+120,0.180567517876625,LSTM_Autoencoder,Original,Current
+121,0.1806558072566986,LSTM_Autoencoder,Original,Current
+122,0.1805298030376434,LSTM_Autoencoder,Original,Current
+123,0.1804607510566711,LSTM_Autoencoder,Original,Current
+124,0.1801197081804275,LSTM_Autoencoder,Original,Current
+125,0.1802303045988083,LSTM_Autoencoder,Original,Current
+126,0.1802366375923156,LSTM_Autoencoder,Original,Current
+127,0.1796378195285797,LSTM_Autoencoder,Original,Current
+128,0.1795366704463958,LSTM_Autoencoder,Original,Current
+129,0.1793987154960632,LSTM_Autoencoder,Original,Current
+130,0.1790499687194824,LSTM_Autoencoder,Original,Current
+131,0.1788525730371475,LSTM_Autoencoder,Original,Current
+132,0.1786412000656128,LSTM_Autoencoder,Original,Current
+133,0.178865298628807,LSTM_Autoencoder,Original,Current
+134,0.178596556186676,LSTM_Autoencoder,Original,Current
+135,0.1784315854310989,LSTM_Autoencoder,Original,Current
+136,0.1780761331319809,LSTM_Autoencoder,Original,Current
+137,0.1780794113874435,LSTM_Autoencoder,Original,Current
+138,0.1779233515262603,LSTM_Autoencoder,Original,Current
+139,0.1777895390987396,LSTM_Autoencoder,Original,Current
+140,0.1781816184520721,LSTM_Autoencoder,Original,Current
+141,0.1780622154474258,LSTM_Autoencoder,Original,Current
+142,0.1775928288698196,LSTM_Autoencoder,Original,Current
+143,0.177518680691719,LSTM_Autoencoder,Original,Current
+144,0.1773264855146408,LSTM_Autoencoder,Original,Current
+145,0.1771550774574279,LSTM_Autoencoder,Original,Current
+146,0.1775242537260055,LSTM_Autoencoder,Original,Current
+147,0.1776623725891113,LSTM_Autoencoder,Original,Current
+148,0.1774329841136932,LSTM_Autoencoder,Original,Current
+149,0.1769950240850448,LSTM_Autoencoder,Original,Current
+150,0.1765907555818557,LSTM_Autoencoder,Original,Current
+151,0.176431342959404,LSTM_Autoencoder,Original,Current
+152,0.1767143905162811,LSTM_Autoencoder,Original,Current
+153,0.1766792237758636,LSTM_Autoencoder,Original,Current
+154,0.1766078323125839,LSTM_Autoencoder,Original,Current
+155,0.1764465570449829,LSTM_Autoencoder,Original,Current
+156,0.1762828081846237,LSTM_Autoencoder,Original,Current
+157,0.1762748211622238,LSTM_Autoencoder,Original,Current
+158,0.176006942987442,LSTM_Autoencoder,Original,Current
+159,0.1758669167757034,LSTM_Autoencoder,Original,Current
+160,0.1757087558507919,LSTM_Autoencoder,Original,Current
+161,0.1757269501686096,LSTM_Autoencoder,Original,Current
+162,0.1757364422082901,LSTM_Autoencoder,Original,Current
+163,0.175818383693695,LSTM_Autoencoder,Original,Current
+164,0.175407126545906,LSTM_Autoencoder,Original,Current
+165,0.1752488017082214,LSTM_Autoencoder,Original,Current
+166,0.1750476211309433,LSTM_Autoencoder,Original,Current
+167,0.1753081679344177,LSTM_Autoencoder,Original,Current
+168,0.1752350330352783,LSTM_Autoencoder,Original,Current
+169,0.1748271137475967,LSTM_Autoencoder,Original,Current
+170,0.1751327514648437,LSTM_Autoencoder,Original,Current
+171,0.1752795726060867,LSTM_Autoencoder,Original,Current
+172,0.174890786409378,LSTM_Autoencoder,Original,Current
+173,0.1744268536567688,LSTM_Autoencoder,Original,Current
+174,0.1745090931653976,LSTM_Autoencoder,Original,Current
+175,0.1745241284370422,LSTM_Autoencoder,Original,Current
+176,0.1749687790870666,LSTM_Autoencoder,Original,Current
+177,0.174402430653572,LSTM_Autoencoder,Original,Current
+178,0.1748199611902237,LSTM_Autoencoder,Original,Current
+179,0.1737896353006363,LSTM_Autoencoder,Original,Current
+180,0.1738636940717697,LSTM_Autoencoder,Original,Current
+181,0.1736506819725036,LSTM_Autoencoder,Original,Current
+182,0.1740561723709106,LSTM_Autoencoder,Original,Current
+183,0.1733421087265014,LSTM_Autoencoder,Original,Current
+184,0.1733313947916031,LSTM_Autoencoder,Original,Current
+185,0.1733674705028534,LSTM_Autoencoder,Original,Current
+186,0.1732910126447677,LSTM_Autoencoder,Original,Current
+187,0.172931894659996,LSTM_Autoencoder,Original,Current
+188,0.1736093759536743,LSTM_Autoencoder,Original,Current
+189,0.1737229824066162,LSTM_Autoencoder,Original,Current
+190,0.1733345091342926,LSTM_Autoencoder,Original,Current
+191,0.1726251095533371,LSTM_Autoencoder,Original,Current
+192,0.1726021915674209,LSTM_Autoencoder,Original,Current
+193,0.1725921332836151,LSTM_Autoencoder,Original,Current
+1,0.2631244957447052,LSTM_Autoencoder,Normal,Current
+2,0.2152182459831237,LSTM_Autoencoder,Normal,Current
+3,0.2100499272346496,LSTM_Autoencoder,Normal,Current
+4,0.2075372189283371,LSTM_Autoencoder,Normal,Current
+5,0.2059588581323623,LSTM_Autoencoder,Normal,Current
+6,0.2044165283441543,LSTM_Autoencoder,Normal,Current
+7,0.203642651438713,LSTM_Autoencoder,Normal,Current
+8,0.2028619945049286,LSTM_Autoencoder,Normal,Current
+9,0.2023362666368484,LSTM_Autoencoder,Normal,Current
+10,0.2018559724092483,LSTM_Autoencoder,Normal,Current
+11,0.2016589939594268,LSTM_Autoencoder,Normal,Current
+12,0.201434701681137,LSTM_Autoencoder,Normal,Current
+13,0.2012348175048828,LSTM_Autoencoder,Normal,Current
+14,0.2014812976121902,LSTM_Autoencoder,Normal,Current
+15,0.2005680352449417,LSTM_Autoencoder,Normal,Current
+16,0.2001204639673233,LSTM_Autoencoder,Normal,Current
+17,0.1999426931142807,LSTM_Autoencoder,Normal,Current
+18,0.2001307904720306,LSTM_Autoencoder,Normal,Current
+19,0.1998571902513504,LSTM_Autoencoder,Normal,Current
+20,0.1995194852352142,LSTM_Autoencoder,Normal,Current
+21,0.1991581469774246,LSTM_Autoencoder,Normal,Current
+22,0.1988940089941024,LSTM_Autoencoder,Normal,Current
+23,0.1986626535654068,LSTM_Autoencoder,Normal,Current
+24,0.1982566118240356,LSTM_Autoencoder,Normal,Current
+25,0.1981218755245208,LSTM_Autoencoder,Normal,Current
+26,0.1983305960893631,LSTM_Autoencoder,Normal,Current
+27,0.1980785876512527,LSTM_Autoencoder,Normal,Current
+28,0.1977460533380508,LSTM_Autoencoder,Normal,Current
+29,0.1976042538881302,LSTM_Autoencoder,Normal,Current
+30,0.1975069940090179,LSTM_Autoencoder,Normal,Current
+31,0.1974224597215652,LSTM_Autoencoder,Normal,Current
+32,0.1972477287054062,LSTM_Autoencoder,Normal,Current
+33,0.1969712972640991,LSTM_Autoencoder,Normal,Current
+34,0.1967693865299224,LSTM_Autoencoder,Normal,Current
+35,0.1965337991714477,LSTM_Autoencoder,Normal,Current
+36,0.1962994337081909,LSTM_Autoencoder,Normal,Current
+37,0.1963068544864654,LSTM_Autoencoder,Normal,Current
+38,0.1959040611982345,LSTM_Autoencoder,Normal,Current
+39,0.1959225237369537,LSTM_Autoencoder,Normal,Current
+40,0.1955143809318542,LSTM_Autoencoder,Normal,Current
+41,0.1954679638147354,LSTM_Autoencoder,Normal,Current
+42,0.1953249275684356,LSTM_Autoencoder,Normal,Current
+43,0.1952310651540756,LSTM_Autoencoder,Normal,Current
+44,0.1951040923595428,LSTM_Autoencoder,Normal,Current
+45,0.1949146836996078,LSTM_Autoencoder,Normal,Current
+46,0.194577157497406,LSTM_Autoencoder,Normal,Current
+47,0.1942711621522903,LSTM_Autoencoder,Normal,Current
+48,0.1941339075565338,LSTM_Autoencoder,Normal,Current
+49,0.1940048635005951,LSTM_Autoencoder,Normal,Current
+50,0.1937922239303589,LSTM_Autoencoder,Normal,Current
+51,0.1936116814613342,LSTM_Autoencoder,Normal,Current
+52,0.1934165507555008,LSTM_Autoencoder,Normal,Current
+53,0.1931756138801574,LSTM_Autoencoder,Normal,Current
+54,0.1929870098829269,LSTM_Autoencoder,Normal,Current
+55,0.192800760269165,LSTM_Autoencoder,Normal,Current
+56,0.1927025914192199,LSTM_Autoencoder,Normal,Current
+57,0.1926356852054596,LSTM_Autoencoder,Normal,Current
+58,0.1926807314157486,LSTM_Autoencoder,Normal,Current
+59,0.1925505250692367,LSTM_Autoencoder,Normal,Current
+60,0.1924491226673126,LSTM_Autoencoder,Normal,Current
+61,0.192439779639244,LSTM_Autoencoder,Normal,Current
+62,0.1922274082899093,LSTM_Autoencoder,Normal,Current
+63,0.1921106725931167,LSTM_Autoencoder,Normal,Current
+64,0.1920679062604904,LSTM_Autoencoder,Normal,Current
+65,0.1919680684804916,LSTM_Autoencoder,Normal,Current
+66,0.1918165534734726,LSTM_Autoencoder,Normal,Current
+67,0.191741481423378,LSTM_Autoencoder,Normal,Current
+68,0.1914931237697601,LSTM_Autoencoder,Normal,Current
+69,0.1914015710353851,LSTM_Autoencoder,Normal,Current
+70,0.1910930275917053,LSTM_Autoencoder,Normal,Current
+71,0.190874695777893,LSTM_Autoencoder,Normal,Current
+72,0.1908143311738968,LSTM_Autoencoder,Normal,Current
+73,0.1905349791049957,LSTM_Autoencoder,Normal,Current
+74,0.1906744688749313,LSTM_Autoencoder,Normal,Current
+75,0.1905996948480606,LSTM_Autoencoder,Normal,Current
+76,0.1901950538158416,LSTM_Autoencoder,Normal,Current
+77,0.1900954693555832,LSTM_Autoencoder,Normal,Current
+78,0.1899199187755584,LSTM_Autoencoder,Normal,Current
+79,0.1898276060819625,LSTM_Autoencoder,Normal,Current
+80,0.1897465586662292,LSTM_Autoencoder,Normal,Current
+81,0.189648300409317,LSTM_Autoencoder,Normal,Current
+82,0.1895622164011001,LSTM_Autoencoder,Normal,Current
+83,0.1895094662904739,LSTM_Autoencoder,Normal,Current
+84,0.1894320398569107,LSTM_Autoencoder,Normal,Current
+85,0.1893671452999115,LSTM_Autoencoder,Normal,Current
+86,0.1893092989921569,LSTM_Autoencoder,Normal,Current
+87,0.1892577707767486,LSTM_Autoencoder,Normal,Current
+88,0.1890981048345565,LSTM_Autoencoder,Normal,Current
+89,0.1889577060937881,LSTM_Autoencoder,Normal,Current
+90,0.1888411194086074,LSTM_Autoencoder,Normal,Current
+91,0.1886902302503585,LSTM_Autoencoder,Normal,Current
+92,0.1885535717010498,LSTM_Autoencoder,Normal,Current
+93,0.1889907568693161,LSTM_Autoencoder,Normal,Current
+94,0.1887968480587005,LSTM_Autoencoder,Normal,Current
+1,0.3020594716072082,LSTM_Autoencoder,Original,Temperature
+2,0.2347338646650314,LSTM_Autoencoder,Original,Temperature
+3,0.2293444871902465,LSTM_Autoencoder,Original,Temperature
+4,0.2281292080879211,LSTM_Autoencoder,Original,Temperature
+5,0.2245488911867141,LSTM_Autoencoder,Original,Temperature
+6,0.2233746349811554,LSTM_Autoencoder,Original,Temperature
+7,0.2219246327877044,LSTM_Autoencoder,Original,Temperature
+8,0.2211924791336059,LSTM_Autoencoder,Original,Temperature
+9,0.2204087227582931,LSTM_Autoencoder,Original,Temperature
+10,0.2194737643003463,LSTM_Autoencoder,Original,Temperature
+11,0.2191626727581024,LSTM_Autoencoder,Original,Temperature
+12,0.218664139509201,LSTM_Autoencoder,Original,Temperature
+13,0.2180084437131881,LSTM_Autoencoder,Original,Temperature
+14,0.2193801254034042,LSTM_Autoencoder,Original,Temperature
+15,0.2179342210292816,LSTM_Autoencoder,Original,Temperature
+16,0.2172978669404983,LSTM_Autoencoder,Original,Temperature
+17,0.2168318778276443,LSTM_Autoencoder,Original,Temperature
+18,0.2165653556585312,LSTM_Autoencoder,Original,Temperature
+19,0.2161992937326431,LSTM_Autoencoder,Original,Temperature
+20,0.2161706387996673,LSTM_Autoencoder,Original,Temperature
+21,0.2158212065696716,LSTM_Autoencoder,Original,Temperature
+22,0.2150545567274093,LSTM_Autoencoder,Original,Temperature
+23,0.214666411280632,LSTM_Autoencoder,Original,Temperature
+24,0.2146456837654113,LSTM_Autoencoder,Original,Temperature
+25,0.2152838408946991,LSTM_Autoencoder,Original,Temperature
+26,0.2149090766906738,LSTM_Autoencoder,Original,Temperature
+27,0.214066281914711,LSTM_Autoencoder,Original,Temperature
+28,0.2135535925626754,LSTM_Autoencoder,Original,Temperature
+29,0.2132604271173477,LSTM_Autoencoder,Original,Temperature
+30,0.2130081206560135,LSTM_Autoencoder,Original,Temperature
+31,0.2128034979104995,LSTM_Autoencoder,Original,Temperature
+32,0.2124204337596893,LSTM_Autoencoder,Original,Temperature
+33,0.2125971317291259,LSTM_Autoencoder,Original,Temperature
+34,0.2128486186265945,LSTM_Autoencoder,Original,Temperature
+35,0.2124445289373397,LSTM_Autoencoder,Original,Temperature
+36,0.2123211324214935,LSTM_Autoencoder,Original,Temperature
+37,0.2118836343288421,LSTM_Autoencoder,Original,Temperature
+38,0.211920753121376,LSTM_Autoencoder,Original,Temperature
+39,0.2121801376342773,LSTM_Autoencoder,Original,Temperature
+40,0.2109763920307159,LSTM_Autoencoder,Original,Temperature
+41,0.2104518413543701,LSTM_Autoencoder,Original,Temperature
+42,0.2102842926979065,LSTM_Autoencoder,Original,Temperature
+43,0.2107572704553604,LSTM_Autoencoder,Original,Temperature
+44,0.2099247723817825,LSTM_Autoencoder,Original,Temperature
+45,0.2096258252859115,LSTM_Autoencoder,Original,Temperature
+46,0.2096624821424484,LSTM_Autoencoder,Original,Temperature
+47,0.2093700766563415,LSTM_Autoencoder,Original,Temperature
+48,0.2093303948640823,LSTM_Autoencoder,Original,Temperature
+49,0.2093349397182464,LSTM_Autoencoder,Original,Temperature
+50,0.2089549154043197,LSTM_Autoencoder,Original,Temperature
+51,0.2097155451774597,LSTM_Autoencoder,Original,Temperature
+52,0.210030660033226,LSTM_Autoencoder,Original,Temperature
+53,0.2089361995458603,LSTM_Autoencoder,Original,Temperature
+54,0.2089818716049194,LSTM_Autoencoder,Original,Temperature
+55,0.2084122747182846,LSTM_Autoencoder,Original,Temperature
+56,0.2079062908887863,LSTM_Autoencoder,Original,Temperature
+57,0.2075269371271133,LSTM_Autoencoder,Original,Temperature
+58,0.2075786739587783,LSTM_Autoencoder,Original,Temperature
+59,0.2074283510446548,LSTM_Autoencoder,Original,Temperature
+60,0.207185685634613,LSTM_Autoencoder,Original,Temperature
+61,0.2069295644760131,LSTM_Autoencoder,Original,Temperature
+62,0.206117570400238,LSTM_Autoencoder,Original,Temperature
+63,0.2063828259706497,LSTM_Autoencoder,Original,Temperature
+64,0.2062151879072189,LSTM_Autoencoder,Original,Temperature
+65,0.2059966623783111,LSTM_Autoencoder,Original,Temperature
+66,0.2059963792562484,LSTM_Autoencoder,Original,Temperature
+67,0.2059807479381561,LSTM_Autoencoder,Original,Temperature
+68,0.2053958028554916,LSTM_Autoencoder,Original,Temperature
+69,0.2047871649265289,LSTM_Autoencoder,Original,Temperature
+70,0.2046622931957245,LSTM_Autoencoder,Original,Temperature
+71,0.2045592367649078,LSTM_Autoencoder,Original,Temperature
+72,0.2041551768779754,LSTM_Autoencoder,Original,Temperature
+73,0.2040489017963409,LSTM_Autoencoder,Original,Temperature
+74,0.2037137597799301,LSTM_Autoencoder,Original,Temperature
+75,0.2037202268838882,LSTM_Autoencoder,Original,Temperature
+76,0.2033619135618209,LSTM_Autoencoder,Original,Temperature
+77,0.203279435634613,LSTM_Autoencoder,Original,Temperature
+78,0.2030799239873886,LSTM_Autoencoder,Original,Temperature
+79,0.2028965801000595,LSTM_Autoencoder,Original,Temperature
+80,0.2026344835758209,LSTM_Autoencoder,Original,Temperature
+81,0.2024728655815124,LSTM_Autoencoder,Original,Temperature
+82,0.2022091299295425,LSTM_Autoencoder,Original,Temperature
+83,0.2022246122360229,LSTM_Autoencoder,Original,Temperature
+84,0.202197641134262,LSTM_Autoencoder,Original,Temperature
+85,0.2025277763605117,LSTM_Autoencoder,Original,Temperature
+86,0.202303260564804,LSTM_Autoencoder,Original,Temperature
+87,0.2019582092761993,LSTM_Autoencoder,Original,Temperature
+88,0.2022009044885635,LSTM_Autoencoder,Original,Temperature
+89,0.2023130655288696,LSTM_Autoencoder,Original,Temperature
+90,0.2017691731452942,LSTM_Autoencoder,Original,Temperature
+91,0.2013507336378097,LSTM_Autoencoder,Original,Temperature
+92,0.2014694213867187,LSTM_Autoencoder,Original,Temperature
+93,0.2013565301895141,LSTM_Autoencoder,Original,Temperature
+94,0.2006787359714508,LSTM_Autoencoder,Original,Temperature
+95,0.200985699892044,LSTM_Autoencoder,Original,Temperature
+96,0.2005048990249633,LSTM_Autoencoder,Original,Temperature
+97,0.200305089354515,LSTM_Autoencoder,Original,Temperature
+98,0.2002916634082794,LSTM_Autoencoder,Original,Temperature
+99,0.2003607153892517,LSTM_Autoencoder,Original,Temperature
+100,0.1998648792505264,LSTM_Autoencoder,Original,Temperature
+101,0.1998427957296371,LSTM_Autoencoder,Original,Temperature
+102,0.2000421285629272,LSTM_Autoencoder,Original,Temperature
+103,0.1997579485177993,LSTM_Autoencoder,Original,Temperature
+104,0.1995688676834106,LSTM_Autoencoder,Original,Temperature
+105,0.1994663625955581,LSTM_Autoencoder,Original,Temperature
+106,0.1992133557796478,LSTM_Autoencoder,Original,Temperature
+107,0.1989457458257675,LSTM_Autoencoder,Original,Temperature
+108,0.1987307965755462,LSTM_Autoencoder,Original,Temperature
+109,0.1985470205545425,LSTM_Autoencoder,Original,Temperature
+110,0.1994852423667907,LSTM_Autoencoder,Original,Temperature
+111,0.19917893409729,LSTM_Autoencoder,Original,Temperature
+112,0.1985282897949218,LSTM_Autoencoder,Original,Temperature
+113,0.1981438547372818,LSTM_Autoencoder,Original,Temperature
+114,0.1980800479650497,LSTM_Autoencoder,Original,Temperature
+115,0.1980278491973877,LSTM_Autoencoder,Original,Temperature
+116,0.19965860247612,LSTM_Autoencoder,Original,Temperature
+117,0.2010387480258941,LSTM_Autoencoder,Original,Temperature
+118,0.1995863020420074,LSTM_Autoencoder,Original,Temperature
+119,0.1986861377954483,LSTM_Autoencoder,Original,Temperature
+120,0.197824165225029,LSTM_Autoencoder,Original,Temperature
+121,0.197455421090126,LSTM_Autoencoder,Original,Temperature
+122,0.1976517587900161,LSTM_Autoencoder,Original,Temperature
+123,0.1975375562906265,LSTM_Autoencoder,Original,Temperature
+124,0.1970755010843277,LSTM_Autoencoder,Original,Temperature
+125,0.1969433426856994,LSTM_Autoencoder,Original,Temperature
+126,0.1970158368349075,LSTM_Autoencoder,Original,Temperature
+127,0.1968027353286743,LSTM_Autoencoder,Original,Temperature
+128,0.1966772079467773,LSTM_Autoencoder,Original,Temperature
+129,0.1963150799274444,LSTM_Autoencoder,Original,Temperature
+130,0.1960539668798446,LSTM_Autoencoder,Original,Temperature
+131,0.1958125084638595,LSTM_Autoencoder,Original,Temperature
+132,0.1956046670675277,LSTM_Autoencoder,Original,Temperature
+133,0.1956235617399215,LSTM_Autoencoder,Original,Temperature
+134,0.1956566274166107,LSTM_Autoencoder,Original,Temperature
+135,0.1954612582921981,LSTM_Autoencoder,Original,Temperature
+136,0.1953582465648651,LSTM_Autoencoder,Original,Temperature
+137,0.1953371614217758,LSTM_Autoencoder,Original,Temperature
+138,0.1951091885566711,LSTM_Autoencoder,Original,Temperature
+139,0.1952988803386688,LSTM_Autoencoder,Original,Temperature
+140,0.1952102780342102,LSTM_Autoencoder,Original,Temperature
+141,0.1950345784425735,LSTM_Autoencoder,Original,Temperature
+142,0.1947934329509735,LSTM_Autoencoder,Original,Temperature
+143,0.1950884610414505,LSTM_Autoencoder,Original,Temperature
+144,0.1945277154445648,LSTM_Autoencoder,Original,Temperature
+145,0.1944940984249115,LSTM_Autoencoder,Original,Temperature
+146,0.1941828429698944,LSTM_Autoencoder,Original,Temperature
+147,0.1943625509738922,LSTM_Autoencoder,Original,Temperature
+148,0.1943672597408294,LSTM_Autoencoder,Original,Temperature
+149,0.1940471976995468,LSTM_Autoencoder,Original,Temperature
+150,0.1940941959619522,LSTM_Autoencoder,Original,Temperature
+151,0.1940527409315109,LSTM_Autoencoder,Original,Temperature
+152,0.1939417719841003,LSTM_Autoencoder,Original,Temperature
+153,0.1936597526073455,LSTM_Autoencoder,Original,Temperature
+154,0.1937230676412582,LSTM_Autoencoder,Original,Temperature
+155,0.1954018622636795,LSTM_Autoencoder,Original,Temperature
+156,0.1944708079099655,LSTM_Autoencoder,Original,Temperature
+157,0.193882018327713,LSTM_Autoencoder,Original,Temperature
+158,0.1933042109012603,LSTM_Autoencoder,Original,Temperature
+159,0.1934100985527038,LSTM_Autoencoder,Original,Temperature
+160,0.1930913925170898,LSTM_Autoencoder,Original,Temperature
+161,0.19283427298069,LSTM_Autoencoder,Original,Temperature
+162,0.192861720919609,LSTM_Autoencoder,Original,Temperature
+163,0.1931517273187637,LSTM_Autoencoder,Original,Temperature
+164,0.1933338642120361,LSTM_Autoencoder,Original,Temperature
+165,0.1930723339319229,LSTM_Autoencoder,Original,Temperature
+166,0.1929564923048019,LSTM_Autoencoder,Original,Temperature
+167,0.1925159245729446,LSTM_Autoencoder,Original,Temperature
+168,0.1924732476472854,LSTM_Autoencoder,Original,Temperature
+169,0.1926246583461761,LSTM_Autoencoder,Original,Temperature
+170,0.1928548216819763,LSTM_Autoencoder,Original,Temperature
+171,0.1922411471605301,LSTM_Autoencoder,Original,Temperature
+172,0.192407950758934,LSTM_Autoencoder,Original,Temperature
+173,0.1925116032361984,LSTM_Autoencoder,Original,Temperature
+174,0.1920975893735885,LSTM_Autoencoder,Original,Temperature
+175,0.1919317692518234,LSTM_Autoencoder,Original,Temperature
+176,0.1919964551925659,LSTM_Autoencoder,Original,Temperature
+177,0.1921342015266418,LSTM_Autoencoder,Original,Temperature
+178,0.1917892396450042,LSTM_Autoencoder,Original,Temperature
+179,0.1918993890285492,LSTM_Autoencoder,Original,Temperature
+180,0.191846877336502,LSTM_Autoencoder,Original,Temperature
+181,0.1918935626745224,LSTM_Autoencoder,Original,Temperature
+182,0.191764622926712,LSTM_Autoencoder,Original,Temperature
+183,0.1912874430418014,LSTM_Autoencoder,Original,Temperature
+184,0.1915389001369476,LSTM_Autoencoder,Original,Temperature
+185,0.1912680864334106,LSTM_Autoencoder,Original,Temperature
+186,0.1916089355945587,LSTM_Autoencoder,Original,Temperature
+187,0.1912668645381927,LSTM_Autoencoder,Original,Temperature
+188,0.1916357725858688,LSTM_Autoencoder,Original,Temperature
+189,0.1911524385213852,LSTM_Autoencoder,Original,Temperature
+190,0.1909535676240921,LSTM_Autoencoder,Original,Temperature
+1,0.2819706201553345,LSTM_Autoencoder,Normal,Temperature
+2,0.2314219176769256,LSTM_Autoencoder,Normal,Temperature
+3,0.226888820528984,LSTM_Autoencoder,Normal,Temperature
+4,0.2248459905385971,LSTM_Autoencoder,Normal,Temperature
+5,0.2231061309576034,LSTM_Autoencoder,Normal,Temperature
+6,0.2219520658254623,LSTM_Autoencoder,Normal,Temperature
+7,0.2209432125091552,LSTM_Autoencoder,Normal,Temperature
+8,0.2203771919012069,LSTM_Autoencoder,Normal,Temperature
+9,0.2195597738027572,LSTM_Autoencoder,Normal,Temperature
+10,0.2190445512533188,LSTM_Autoencoder,Normal,Temperature
+11,0.2187674939632415,LSTM_Autoencoder,Normal,Temperature
+12,0.2184071391820907,LSTM_Autoencoder,Normal,Temperature
+13,0.218121126294136,LSTM_Autoencoder,Normal,Temperature
+14,0.2177466005086898,LSTM_Autoencoder,Normal,Temperature
+15,0.2175155580043792,LSTM_Autoencoder,Normal,Temperature
+16,0.2169674634933471,LSTM_Autoencoder,Normal,Temperature
+17,0.2165157794952392,LSTM_Autoencoder,Normal,Temperature
+18,0.2163068503141403,LSTM_Autoencoder,Normal,Temperature
+19,0.2160120606422424,LSTM_Autoencoder,Normal,Temperature
+20,0.2157883197069168,LSTM_Autoencoder,Normal,Temperature
+21,0.2156499028205871,LSTM_Autoencoder,Normal,Temperature
+22,0.2155374884605407,LSTM_Autoencoder,Normal,Temperature
+23,0.2154720276594162,LSTM_Autoencoder,Normal,Temperature
+24,0.2152297794818878,LSTM_Autoencoder,Normal,Temperature
+25,0.2152948528528213,LSTM_Autoencoder,Normal,Temperature
+26,0.2150861173868179,LSTM_Autoencoder,Normal,Temperature
+27,0.2147232294082641,LSTM_Autoencoder,Normal,Temperature
+28,0.2145231813192367,LSTM_Autoencoder,Normal,Temperature
+29,0.2143993228673935,LSTM_Autoencoder,Normal,Temperature
+30,0.2142301350831985,LSTM_Autoencoder,Normal,Temperature
+31,0.2140348851680755,LSTM_Autoencoder,Normal,Temperature
+32,0.2138457149267196,LSTM_Autoencoder,Normal,Temperature
+33,0.2136551290750503,LSTM_Autoencoder,Normal,Temperature
+34,0.2134112417697906,LSTM_Autoencoder,Normal,Temperature
+35,0.2131176888942718,LSTM_Autoencoder,Normal,Temperature
+36,0.2128190249204635,LSTM_Autoencoder,Normal,Temperature
+37,0.2126174867153167,LSTM_Autoencoder,Normal,Temperature
+38,0.2125271409749984,LSTM_Autoencoder,Normal,Temperature
+39,0.212453082203865,LSTM_Autoencoder,Normal,Temperature
+40,0.2123543918132782,LSTM_Autoencoder,Normal,Temperature
+41,0.2122938781976699,LSTM_Autoencoder,Normal,Temperature
+42,0.2121181488037109,LSTM_Autoencoder,Normal,Temperature
+43,0.2122297286987304,LSTM_Autoencoder,Normal,Temperature
+44,0.2120692431926727,LSTM_Autoencoder,Normal,Temperature
+45,0.2116203159093856,LSTM_Autoencoder,Normal,Temperature
+46,0.2114568650722503,LSTM_Autoencoder,Normal,Temperature
+47,0.2113374769687652,LSTM_Autoencoder,Normal,Temperature
+48,0.2109578549861908,LSTM_Autoencoder,Normal,Temperature
+49,0.2105392813682556,LSTM_Autoencoder,Normal,Temperature
+50,0.2102185189723968,LSTM_Autoencoder,Normal,Temperature
+51,0.2100155353546142,LSTM_Autoencoder,Normal,Temperature
+52,0.2098717391490936,LSTM_Autoencoder,Normal,Temperature
+53,0.2097069472074508,LSTM_Autoencoder,Normal,Temperature
+54,0.2095969468355178,LSTM_Autoencoder,Normal,Temperature
+55,0.209395483136177,LSTM_Autoencoder,Normal,Temperature
+56,0.2092067450284958,LSTM_Autoencoder,Normal,Temperature
+57,0.2089920789003372,LSTM_Autoencoder,Normal,Temperature
+58,0.2089333087205886,LSTM_Autoencoder,Normal,Temperature
+59,0.2087025344371795,LSTM_Autoencoder,Normal,Temperature
+60,0.208333820104599,LSTM_Autoencoder,Normal,Temperature
+61,0.2083373516798019,LSTM_Autoencoder,Normal,Temperature
+62,0.2082991749048233,LSTM_Autoencoder,Normal,Temperature
+63,0.2079397290945053,LSTM_Autoencoder,Normal,Temperature
+64,0.20787213742733,LSTM_Autoencoder,Normal,Temperature
+65,0.2075109779834747,LSTM_Autoencoder,Normal,Temperature
+66,0.2071699202060699,LSTM_Autoencoder,Normal,Temperature
+67,0.2068535536527633,LSTM_Autoencoder,Normal,Temperature
+68,0.206581637263298,LSTM_Autoencoder,Normal,Temperature
+69,0.206392765045166,LSTM_Autoencoder,Normal,Temperature
+70,0.20624640583992,LSTM_Autoencoder,Normal,Temperature
+71,0.2059972137212753,LSTM_Autoencoder,Normal,Temperature
+72,0.2058410942554474,LSTM_Autoencoder,Normal,Temperature
+73,0.2056404948234558,LSTM_Autoencoder,Normal,Temperature
+74,0.2052438706159591,LSTM_Autoencoder,Normal,Temperature
+75,0.2052246630191803,LSTM_Autoencoder,Normal,Temperature
+76,0.2054620385169983,LSTM_Autoencoder,Normal,Temperature
+77,0.2051262259483337,LSTM_Autoencoder,Normal,Temperature
+78,0.2044185250997543,LSTM_Autoencoder,Normal,Temperature
+79,0.2041500061750412,LSTM_Autoencoder,Normal,Temperature
+80,0.2039142847061157,LSTM_Autoencoder,Normal,Temperature
+81,0.20382821559906,LSTM_Autoencoder,Normal,Temperature
+82,0.2038804143667221,LSTM_Autoencoder,Normal,Temperature
+83,0.2038036882877349,LSTM_Autoencoder,Normal,Temperature
+84,0.203474536538124,LSTM_Autoencoder,Normal,Temperature
+85,0.203236237168312,LSTM_Autoencoder,Normal,Temperature
+86,0.2031430304050445,LSTM_Autoencoder,Normal,Temperature
+87,0.2029090672731399,LSTM_Autoencoder,Normal,Temperature
+88,0.2028017342090606,LSTM_Autoencoder,Normal,Temperature
+89,0.2027640342712402,LSTM_Autoencoder,Normal,Temperature
+90,0.2027816325426101,LSTM_Autoencoder,Normal,Temperature
+91,0.202515035867691,LSTM_Autoencoder,Normal,Temperature
+92,0.2023056000471115,LSTM_Autoencoder,Normal,Temperature
+93,0.202063500881195,LSTM_Autoencoder,Normal,Temperature
+94,0.2018698006868362,LSTM_Autoencoder,Normal,Temperature
+95,0.2016617208719253,LSTM_Autoencoder,Normal,Temperature
+96,0.2015435844659805,LSTM_Autoencoder,Normal,Temperature
+97,0.201421245932579,LSTM_Autoencoder,Normal,Temperature
+98,0.2012767940759658,LSTM_Autoencoder,Normal,Temperature
+99,0.2012251168489456,LSTM_Autoencoder,Normal,Temperature
+100,0.2008744329214096,LSTM_Autoencoder,Normal,Temperature
+101,0.200587123632431,LSTM_Autoencoder,Normal,Temperature
+102,0.2004228979349136,LSTM_Autoencoder,Normal,Temperature
+103,0.2003518939018249,LSTM_Autoencoder,Normal,Temperature
+104,0.2002065926790237,LSTM_Autoencoder,Normal,Temperature
+105,0.2000650465488433,LSTM_Autoencoder,Normal,Temperature
+106,0.2000176161527633,LSTM_Autoencoder,Normal,Temperature
+107,0.2000270038843155,LSTM_Autoencoder,Normal,Temperature
+108,0.1998500674962997,LSTM_Autoencoder,Normal,Temperature
+109,0.1997291594743728,LSTM_Autoencoder,Normal,Temperature
+110,0.199708804488182,LSTM_Autoencoder,Normal,Temperature
+111,0.1994661539793014,LSTM_Autoencoder,Normal,Temperature
+112,0.1993037313222885,LSTM_Autoencoder,Normal,Temperature
+113,0.1991424858570099,LSTM_Autoencoder,Normal,Temperature
+114,0.1990061998367309,LSTM_Autoencoder,Normal,Temperature
+115,0.1989219635725021,LSTM_Autoencoder,Normal,Temperature
+116,0.1988212168216705,LSTM_Autoencoder,Normal,Temperature
+117,0.1987029314041137,LSTM_Autoencoder,Normal,Temperature
+118,0.1985578387975692,LSTM_Autoencoder,Normal,Temperature
+119,0.1985212415456771,LSTM_Autoencoder,Normal,Temperature
+120,0.1985937356948852,LSTM_Autoencoder,Normal,Temperature
+121,0.1987567245960235,LSTM_Autoencoder,Normal,Temperature
+122,0.1988869905471801,LSTM_Autoencoder,Normal,Temperature
+123,0.198638767004013,LSTM_Autoencoder,Normal,Temperature
+124,0.1981291025876999,LSTM_Autoencoder,Normal,Temperature
+125,0.1978731900453567,LSTM_Autoencoder,Normal,Temperature
+126,0.1975793987512588,LSTM_Autoencoder,Normal,Temperature
+127,0.1973133683204651,LSTM_Autoencoder,Normal,Temperature
+128,0.197153240442276,LSTM_Autoencoder,Normal,Temperature
+129,0.1970172971487045,LSTM_Autoencoder,Normal,Temperature
+130,0.1968769878149032,LSTM_Autoencoder,Normal,Temperature
+131,0.1967735886573791,LSTM_Autoencoder,Normal,Temperature
+132,0.1967356353998184,LSTM_Autoencoder,Normal,Temperature
+133,0.1968478262424469,LSTM_Autoencoder,Normal,Temperature
+134,0.1970416605472564,LSTM_Autoencoder,Normal,Temperature
+135,0.1969835460186004,LSTM_Autoencoder,Normal,Temperature
+136,0.1970866173505783,LSTM_Autoencoder,Normal,Temperature
+137,0.1971616446971893,LSTM_Autoencoder,Normal,Temperature
+138,0.1971585154533386,LSTM_Autoencoder,Normal,Temperature
+139,0.1970514059066772,LSTM_Autoencoder,Normal,Temperature
+140,0.196829691529274,LSTM_Autoencoder,Normal,Temperature
+141,0.1967491507530212,LSTM_Autoencoder,Normal,Temperature
+142,0.1968661397695541,LSTM_Autoencoder,Normal,Temperature
+143,0.196731612086296,LSTM_Autoencoder,Normal,Temperature
+144,0.1964100003242492,LSTM_Autoencoder,Normal,Temperature
+145,0.1963168233633041,LSTM_Autoencoder,Normal,Temperature
+146,0.196216806769371,LSTM_Autoencoder,Normal,Temperature
+147,0.1961100548505783,LSTM_Autoencoder,Normal,Temperature
+148,0.1962791532278061,LSTM_Autoencoder,Normal,Temperature
+149,0.1961749196052551,LSTM_Autoencoder,Normal,Temperature
+150,0.1959168910980224,LSTM_Autoencoder,Normal,Temperature
+151,0.1959152668714523,LSTM_Autoencoder,Normal,Temperature
+152,0.1956988126039505,LSTM_Autoencoder,Normal,Temperature
+153,0.195666491985321,LSTM_Autoencoder,Normal,Temperature
+154,0.1957567483186721,LSTM_Autoencoder,Normal,Temperature
+155,0.1957674622535705,LSTM_Autoencoder,Normal,Temperature
+156,0.1956881135702133,LSTM_Autoencoder,Normal,Temperature
+157,0.1959089040756225,LSTM_Autoencoder,Normal,Temperature
+158,0.1959945410490036,LSTM_Autoencoder,Normal,Temperature
+159,0.1961266994476318,LSTM_Autoencoder,Normal,Temperature
+1,0.3048739433288574,LSTM_Autoencoder,Original,Thermocouple
+2,0.2351453602313995,LSTM_Autoencoder,Original,Thermocouple
+3,0.2290059775114059,LSTM_Autoencoder,Original,Thermocouple
+4,0.2262363880872726,LSTM_Autoencoder,Original,Thermocouple
+5,0.2248823195695877,LSTM_Autoencoder,Original,Thermocouple
+6,0.2227829694747924,LSTM_Autoencoder,Original,Thermocouple
+7,0.2215470969676971,LSTM_Autoencoder,Original,Thermocouple
+8,0.2209485322237014,LSTM_Autoencoder,Original,Thermocouple
+9,0.2203782498836517,LSTM_Autoencoder,Original,Thermocouple
+10,0.2195323705673217,LSTM_Autoencoder,Original,Thermocouple
+11,0.2189919799566269,LSTM_Autoencoder,Original,Thermocouple
+12,0.2185752540826797,LSTM_Autoencoder,Original,Thermocouple
+13,0.2178504019975662,LSTM_Autoencoder,Original,Thermocouple
+14,0.2176515907049179,LSTM_Autoencoder,Original,Thermocouple
+15,0.2174006253480911,LSTM_Autoencoder,Original,Thermocouple
+16,0.2183399051427841,LSTM_Autoencoder,Original,Thermocouple
+17,0.2186473309993744,LSTM_Autoencoder,Original,Thermocouple
+18,0.2171875834465026,LSTM_Autoencoder,Original,Thermocouple
+19,0.2167611569166183,LSTM_Autoencoder,Original,Thermocouple
+20,0.216325968503952,LSTM_Autoencoder,Original,Thermocouple
+21,0.215958833694458,LSTM_Autoencoder,Original,Thermocouple
+22,0.2160738259553909,LSTM_Autoencoder,Original,Thermocouple
+23,0.2165535688400268,LSTM_Autoencoder,Original,Thermocouple
+24,0.2156257927417755,LSTM_Autoencoder,Original,Thermocouple
+25,0.2153513729572296,LSTM_Autoencoder,Original,Thermocouple
+26,0.2153753638267517,LSTM_Autoencoder,Original,Thermocouple
+27,0.2146555334329605,LSTM_Autoencoder,Original,Thermocouple
+28,0.214275524020195,LSTM_Autoencoder,Original,Thermocouple
+29,0.2138687521219253,LSTM_Autoencoder,Original,Thermocouple
+30,0.2133658230304718,LSTM_Autoencoder,Original,Thermocouple
+31,0.2131153494119644,LSTM_Autoencoder,Original,Thermocouple
+32,0.2127442508935928,LSTM_Autoencoder,Original,Thermocouple
+33,0.2123978585004806,LSTM_Autoencoder,Original,Thermocouple
+34,0.2121945470571518,LSTM_Autoencoder,Original,Thermocouple
+35,0.212683230638504,LSTM_Autoencoder,Original,Thermocouple
+36,0.2126545757055282,LSTM_Autoencoder,Original,Thermocouple
+37,0.2120790332555771,LSTM_Autoencoder,Original,Thermocouple
+38,0.2117829322814941,LSTM_Autoencoder,Original,Thermocouple
+39,0.2112673819065094,LSTM_Autoencoder,Original,Thermocouple
+40,0.2114095836877823,LSTM_Autoencoder,Original,Thermocouple
+41,0.2125582545995712,LSTM_Autoencoder,Original,Thermocouple
+42,0.2117166668176651,LSTM_Autoencoder,Original,Thermocouple
+43,0.2111073583364486,LSTM_Autoencoder,Original,Thermocouple
+44,0.2105327695608139,LSTM_Autoencoder,Original,Thermocouple
+45,0.2099546045064926,LSTM_Autoencoder,Original,Thermocouple
+46,0.2099031805992126,LSTM_Autoencoder,Original,Thermocouple
+47,0.209661453962326,LSTM_Autoencoder,Original,Thermocouple
+48,0.2087279111146927,LSTM_Autoencoder,Original,Thermocouple
+49,0.2084999680519104,LSTM_Autoencoder,Original,Thermocouple
+50,0.2082716524600982,LSTM_Autoencoder,Original,Thermocouple
+51,0.2079331278800964,LSTM_Autoencoder,Original,Thermocouple
+52,0.208659678697586,LSTM_Autoencoder,Original,Thermocouple
+53,0.2089421302080154,LSTM_Autoencoder,Original,Thermocouple
+54,0.2080895751714706,LSTM_Autoencoder,Original,Thermocouple
+55,0.2074437290430069,LSTM_Autoencoder,Original,Thermocouple
+56,0.2076518535614013,LSTM_Autoencoder,Original,Thermocouple
+57,0.2072983980178833,LSTM_Autoencoder,Original,Thermocouple
+58,0.2071035504341125,LSTM_Autoencoder,Original,Thermocouple
+59,0.2067294418811798,LSTM_Autoencoder,Original,Thermocouple
+60,0.206296905875206,LSTM_Autoencoder,Original,Thermocouple
+61,0.206068143248558,LSTM_Autoencoder,Original,Thermocouple
+62,0.2056854963302612,LSTM_Autoencoder,Original,Thermocouple
+63,0.2057748287916183,LSTM_Autoencoder,Original,Thermocouple
+64,0.2052443325519561,LSTM_Autoencoder,Original,Thermocouple
+65,0.2048407196998596,LSTM_Autoencoder,Original,Thermocouple
+66,0.2043218165636062,LSTM_Autoencoder,Original,Thermocouple
+67,0.2046155929565429,LSTM_Autoencoder,Original,Thermocouple
+68,0.2044932693243026,LSTM_Autoencoder,Original,Thermocouple
+69,0.2039096504449844,LSTM_Autoencoder,Original,Thermocouple
+70,0.2037989348173141,LSTM_Autoencoder,Original,Thermocouple
+71,0.2037489861249923,LSTM_Autoencoder,Original,Thermocouple
+72,0.2033367455005645,LSTM_Autoencoder,Original,Thermocouple
+73,0.2030983418226242,LSTM_Autoencoder,Original,Thermocouple
+74,0.2028458714485168,LSTM_Autoencoder,Original,Thermocouple
+75,0.2027218341827392,LSTM_Autoencoder,Original,Thermocouple
+76,0.202464297413826,LSTM_Autoencoder,Original,Thermocouple
+77,0.2030488699674606,LSTM_Autoencoder,Original,Thermocouple
+78,0.2024904936552047,LSTM_Autoencoder,Original,Thermocouple
+79,0.2021382004022598,LSTM_Autoencoder,Original,Thermocouple
+80,0.2013793289661407,LSTM_Autoencoder,Original,Thermocouple
+81,0.2012832760810852,LSTM_Autoencoder,Original,Thermocouple
+82,0.2009915560483932,LSTM_Autoencoder,Original,Thermocouple
+83,0.2008185684680938,LSTM_Autoencoder,Original,Thermocouple
+84,0.2007451802492141,LSTM_Autoencoder,Original,Thermocouple
+85,0.2010608464479446,LSTM_Autoencoder,Original,Thermocouple
+86,0.2006002515554428,LSTM_Autoencoder,Original,Thermocouple
+87,0.2003898918628692,LSTM_Autoencoder,Original,Thermocouple
+88,0.2001454681158065,LSTM_Autoencoder,Original,Thermocouple
+89,0.2002770006656646,LSTM_Autoencoder,Original,Thermocouple
+90,0.199839249253273,LSTM_Autoencoder,Original,Thermocouple
+91,0.200188860297203,LSTM_Autoencoder,Original,Thermocouple
+92,0.2001614272594452,LSTM_Autoencoder,Original,Thermocouple
+93,0.1993142813444137,LSTM_Autoencoder,Original,Thermocouple
+94,0.1991206556558609,LSTM_Autoencoder,Original,Thermocouple
+95,0.1995906680822372,LSTM_Autoencoder,Original,Thermocouple
+96,0.1991343200206756,LSTM_Autoencoder,Original,Thermocouple
+97,0.1983857601881027,LSTM_Autoencoder,Original,Thermocouple
+98,0.1982066631317138,LSTM_Autoencoder,Original,Thermocouple
+99,0.1977635771036148,LSTM_Autoencoder,Original,Thermocouple
+100,0.1977314352989196,LSTM_Autoencoder,Original,Thermocouple
+101,0.1973681598901748,LSTM_Autoencoder,Original,Thermocouple
+102,0.1971617341041565,LSTM_Autoencoder,Original,Thermocouple
+103,0.1977338045835495,LSTM_Autoencoder,Original,Thermocouple
+104,0.1973906457424163,LSTM_Autoencoder,Original,Thermocouple
+105,0.1968719959259033,LSTM_Autoencoder,Original,Thermocouple
+106,0.1966487318277359,LSTM_Autoencoder,Original,Thermocouple
+107,0.1966689676046371,LSTM_Autoencoder,Original,Thermocouple
+108,0.1967212110757827,LSTM_Autoencoder,Original,Thermocouple
+109,0.1964764147996902,LSTM_Autoencoder,Original,Thermocouple
+110,0.1960723251104354,LSTM_Autoencoder,Original,Thermocouple
+111,0.1959231495857238,LSTM_Autoencoder,Original,Thermocouple
+112,0.1959880888462066,LSTM_Autoencoder,Original,Thermocouple
+113,0.1958677768707275,LSTM_Autoencoder,Original,Thermocouple
+114,0.1954074501991272,LSTM_Autoencoder,Original,Thermocouple
+115,0.1961940377950668,LSTM_Autoencoder,Original,Thermocouple
+116,0.1954327672719955,LSTM_Autoencoder,Original,Thermocouple
+117,0.1950704753398895,LSTM_Autoencoder,Original,Thermocouple
+118,0.1952169984579086,LSTM_Autoencoder,Original,Thermocouple
+119,0.1949600577354431,LSTM_Autoencoder,Original,Thermocouple
+120,0.1945122927427292,LSTM_Autoencoder,Original,Thermocouple
+121,0.1941239684820175,LSTM_Autoencoder,Original,Thermocouple
+122,0.1939592659473419,LSTM_Autoencoder,Original,Thermocouple
+123,0.1943510919809341,LSTM_Autoencoder,Original,Thermocouple
+124,0.1942251920700073,LSTM_Autoencoder,Original,Thermocouple
+125,0.1940254271030426,LSTM_Autoencoder,Original,Thermocouple
+126,0.1933385133743286,LSTM_Autoencoder,Original,Thermocouple
+127,0.1932502835988998,LSTM_Autoencoder,Original,Thermocouple
+128,0.1939596831798553,LSTM_Autoencoder,Original,Thermocouple
+129,0.193307414650917,LSTM_Autoencoder,Original,Thermocouple
+130,0.1928353160619735,LSTM_Autoencoder,Original,Thermocouple
+131,0.1927264034748077,LSTM_Autoencoder,Original,Thermocouple
+132,0.1926435977220535,LSTM_Autoencoder,Original,Thermocouple
+133,0.1923832893371582,LSTM_Autoencoder,Original,Thermocouple
+134,0.1922925561666488,LSTM_Autoencoder,Original,Thermocouple
+135,0.1920429617166519,LSTM_Autoencoder,Original,Thermocouple
+136,0.191819280385971,LSTM_Autoencoder,Original,Thermocouple
+137,0.1918645054101944,LSTM_Autoencoder,Original,Thermocouple
+138,0.1920097768306732,LSTM_Autoencoder,Original,Thermocouple
+139,0.1920793652534485,LSTM_Autoencoder,Original,Thermocouple
+140,0.1920883357524871,LSTM_Autoencoder,Original,Thermocouple
+141,0.1918619722127914,LSTM_Autoencoder,Original,Thermocouple
+142,0.1966769993305206,LSTM_Autoencoder,Original,Thermocouple
+143,0.1921688467264175,LSTM_Autoencoder,Original,Thermocouple
+144,0.1912907361984253,LSTM_Autoencoder,Original,Thermocouple
+145,0.1914453357458114,LSTM_Autoencoder,Original,Thermocouple
+146,0.1911027878522873,LSTM_Autoencoder,Original,Thermocouple
+147,0.1909491568803787,LSTM_Autoencoder,Original,Thermocouple
+148,0.1907713115215301,LSTM_Autoencoder,Original,Thermocouple
+149,0.190506249666214,LSTM_Autoencoder,Original,Thermocouple
+150,0.1904151886701584,LSTM_Autoencoder,Original,Thermocouple
+151,0.1904665678739547,LSTM_Autoencoder,Original,Thermocouple
+152,0.1903275251388549,LSTM_Autoencoder,Original,Thermocouple
+153,0.190338984131813,LSTM_Autoencoder,Original,Thermocouple
+154,0.1904811561107635,LSTM_Autoencoder,Original,Thermocouple
+155,0.1900556534528732,LSTM_Autoencoder,Original,Thermocouple
+156,0.1903693675994873,LSTM_Autoencoder,Original,Thermocouple
+157,0.1900848448276519,LSTM_Autoencoder,Original,Thermocouple
+158,0.1902985125780105,LSTM_Autoencoder,Original,Thermocouple
+159,0.1900968551635742,LSTM_Autoencoder,Original,Thermocouple
+160,0.1896151751279831,LSTM_Autoencoder,Original,Thermocouple
+161,0.1895493119955063,LSTM_Autoencoder,Original,Thermocouple
+162,0.1894298940896988,LSTM_Autoencoder,Original,Thermocouple
+163,0.1893583089113235,LSTM_Autoencoder,Original,Thermocouple
+164,0.1891758143901825,LSTM_Autoencoder,Original,Thermocouple
+165,0.1898267865180969,LSTM_Autoencoder,Original,Thermocouple
+166,0.1897953748703003,LSTM_Autoencoder,Original,Thermocouple
+167,0.189313605427742,LSTM_Autoencoder,Original,Thermocouple
+168,0.1890864968299865,LSTM_Autoencoder,Original,Thermocouple
+169,0.1891820579767227,LSTM_Autoencoder,Original,Thermocouple
+170,0.1892826408147812,LSTM_Autoencoder,Original,Thermocouple
+171,0.1889747679233551,LSTM_Autoencoder,Original,Thermocouple
+172,0.1887038797140121,LSTM_Autoencoder,Original,Thermocouple
+173,0.1889776289463043,LSTM_Autoencoder,Original,Thermocouple
+174,0.1889671087265014,LSTM_Autoencoder,Original,Thermocouple
+175,0.1892212480306625,LSTM_Autoencoder,Original,Thermocouple
+176,0.1889304220676422,LSTM_Autoencoder,Original,Thermocouple
+177,0.188878133893013,LSTM_Autoencoder,Original,Thermocouple
+178,0.1883846074342727,LSTM_Autoencoder,Original,Thermocouple
+179,0.1890382915735244,LSTM_Autoencoder,Original,Thermocouple
+180,0.1887968331575393,LSTM_Autoencoder,Original,Thermocouple
+181,0.1881263107061386,LSTM_Autoencoder,Original,Thermocouple
+182,0.1877792924642563,LSTM_Autoencoder,Original,Thermocouple
+183,0.1881779879331588,LSTM_Autoencoder,Original,Thermocouple
+184,0.1875233203172683,LSTM_Autoencoder,Original,Thermocouple
+185,0.1875197142362594,LSTM_Autoencoder,Original,Thermocouple
+186,0.187446728348732,LSTM_Autoencoder,Original,Thermocouple
+187,0.1875819265842437,LSTM_Autoencoder,Original,Thermocouple
+188,0.1883078515529632,LSTM_Autoencoder,Original,Thermocouple
+189,0.1878958642482757,LSTM_Autoencoder,Original,Thermocouple
+190,0.1873759776353836,LSTM_Autoencoder,Original,Thermocouple
+191,0.1870586276054382,LSTM_Autoencoder,Original,Thermocouple
+192,0.1875349432229995,LSTM_Autoencoder,Original,Thermocouple
+193,0.1871305853128433,LSTM_Autoencoder,Original,Thermocouple
+194,0.1870565116405487,LSTM_Autoencoder,Original,Thermocouple
+195,0.186967447400093,LSTM_Autoencoder,Original,Thermocouple
+196,0.1868332326412201,LSTM_Autoencoder,Original,Thermocouple
+1,0.2863378524780273,LSTM_Autoencoder,Normal,Thermocouple
+2,0.233023539185524,LSTM_Autoencoder,Normal,Thermocouple
+3,0.2275934368371963,LSTM_Autoencoder,Normal,Thermocouple
+4,0.2249612212181091,LSTM_Autoencoder,Normal,Thermocouple
+5,0.2232165485620498,LSTM_Autoencoder,Normal,Thermocouple
+6,0.2221878916025161,LSTM_Autoencoder,Normal,Thermocouple
+7,0.2215726524591446,LSTM_Autoencoder,Normal,Thermocouple
+8,0.2208314836025238,LSTM_Autoencoder,Normal,Thermocouple
+9,0.2203090786933899,LSTM_Autoencoder,Normal,Thermocouple
+10,0.2196890711784362,LSTM_Autoencoder,Normal,Thermocouple
+11,0.2193912267684936,LSTM_Autoencoder,Normal,Thermocouple
+12,0.2192050963640213,LSTM_Autoencoder,Normal,Thermocouple
+13,0.2184818238019943,LSTM_Autoencoder,Normal,Thermocouple
+14,0.218183696269989,LSTM_Autoencoder,Normal,Thermocouple
+15,0.2179436981678009,LSTM_Autoencoder,Normal,Thermocouple
+16,0.2174711227416992,LSTM_Autoencoder,Normal,Thermocouple
+17,0.2172999382019043,LSTM_Autoencoder,Normal,Thermocouple
+18,0.2170925140380859,LSTM_Autoencoder,Normal,Thermocouple
+19,0.2168489098548889,LSTM_Autoencoder,Normal,Thermocouple
+20,0.216736301779747,LSTM_Autoencoder,Normal,Thermocouple
+21,0.2165741324424743,LSTM_Autoencoder,Normal,Thermocouple
+22,0.216038316488266,LSTM_Autoencoder,Normal,Thermocouple
+23,0.21560899913311,LSTM_Autoencoder,Normal,Thermocouple
+24,0.2179357558488845,LSTM_Autoencoder,Normal,Thermocouple
+25,0.2174033969640731,LSTM_Autoencoder,Normal,Thermocouple
+26,0.21623095870018,LSTM_Autoencoder,Normal,Thermocouple
+27,0.2157113701105117,LSTM_Autoencoder,Normal,Thermocouple
+28,0.2155783772468567,LSTM_Autoencoder,Normal,Thermocouple
+29,0.2152315825223922,LSTM_Autoencoder,Normal,Thermocouple
+30,0.2150432616472244,LSTM_Autoencoder,Normal,Thermocouple
+31,0.214783102273941,LSTM_Autoencoder,Normal,Thermocouple
+32,0.214529886841774,LSTM_Autoencoder,Normal,Thermocouple
+33,0.2141632884740829,LSTM_Autoencoder,Normal,Thermocouple
+34,0.2137510776519775,LSTM_Autoencoder,Normal,Thermocouple
+35,0.2135446518659591,LSTM_Autoencoder,Normal,Thermocouple
+36,0.213408887386322,LSTM_Autoencoder,Normal,Thermocouple
+37,0.2132936120033264,LSTM_Autoencoder,Normal,Thermocouple
+38,0.2131675630807876,LSTM_Autoencoder,Normal,Thermocouple
+39,0.2130676954984665,LSTM_Autoencoder,Normal,Thermocouple
+40,0.2129863798618316,LSTM_Autoencoder,Normal,Thermocouple
+41,0.2129299193620681,LSTM_Autoencoder,Normal,Thermocouple
+42,0.2128935158252716,LSTM_Autoencoder,Normal,Thermocouple
+43,0.2128493785858154,LSTM_Autoencoder,Normal,Thermocouple
+44,0.212777554988861,LSTM_Autoencoder,Normal,Thermocouple
+45,0.2126792818307876,LSTM_Autoencoder,Normal,Thermocouple
+46,0.2125586867332458,LSTM_Autoencoder,Normal,Thermocouple
+47,0.2124836593866348,LSTM_Autoencoder,Normal,Thermocouple
+48,0.2122196108102798,LSTM_Autoencoder,Normal,Thermocouple
+49,0.2118829488754272,LSTM_Autoencoder,Normal,Thermocouple
+50,0.2116727530956268,LSTM_Autoencoder,Normal,Thermocouple
+51,0.2114506214857101,LSTM_Autoencoder,Normal,Thermocouple
+52,0.2113478928804397,LSTM_Autoencoder,Normal,Thermocouple
+53,0.2111741006374359,LSTM_Autoencoder,Normal,Thermocouple
+54,0.2110543698072433,LSTM_Autoencoder,Normal,Thermocouple
+55,0.2107261270284652,LSTM_Autoencoder,Normal,Thermocouple
+56,0.2104975283145904,LSTM_Autoencoder,Normal,Thermocouple
+57,0.2102187722921371,LSTM_Autoencoder,Normal,Thermocouple
+58,0.2101819664239883,LSTM_Autoencoder,Normal,Thermocouple
+59,0.2098027616739273,LSTM_Autoencoder,Normal,Thermocouple
+60,0.209468126296997,LSTM_Autoencoder,Normal,Thermocouple
+61,0.2093557268381118,LSTM_Autoencoder,Normal,Thermocouple
+62,0.2089235484600067,LSTM_Autoencoder,Normal,Thermocouple
+63,0.2086088061332702,LSTM_Autoencoder,Normal,Thermocouple
+64,0.2085696458816528,LSTM_Autoencoder,Normal,Thermocouple
+65,0.2084019482135772,LSTM_Autoencoder,Normal,Thermocouple
+66,0.2082412242889404,LSTM_Autoencoder,Normal,Thermocouple
+67,0.2082338184118271,LSTM_Autoencoder,Normal,Thermocouple
+68,0.2080980986356735,LSTM_Autoencoder,Normal,Thermocouple
+69,0.2078352570533752,LSTM_Autoencoder,Normal,Thermocouple
+70,0.2079485952854156,LSTM_Autoencoder,Normal,Thermocouple
+71,0.2077409774065017,LSTM_Autoencoder,Normal,Thermocouple
+72,0.2076093554496765,LSTM_Autoencoder,Normal,Thermocouple
+73,0.207606554031372,LSTM_Autoencoder,Normal,Thermocouple
+74,0.2074739784002304,LSTM_Autoencoder,Normal,Thermocouple
+75,0.2072858959436416,LSTM_Autoencoder,Normal,Thermocouple
+76,0.2071263939142227,LSTM_Autoencoder,Normal,Thermocouple
+77,0.207045167684555,LSTM_Autoencoder,Normal,Thermocouple
+78,0.2069205790758133,LSTM_Autoencoder,Normal,Thermocouple
+79,0.207011267542839,LSTM_Autoencoder,Normal,Thermocouple
+80,0.2066326439380645,LSTM_Autoencoder,Normal,Thermocouple
+81,0.206418752670288,LSTM_Autoencoder,Normal,Thermocouple
+82,0.2062504738569259,LSTM_Autoencoder,Normal,Thermocouple
+83,0.2062627971172332,LSTM_Autoencoder,Normal,Thermocouple
+84,0.2063528597354889,LSTM_Autoencoder,Normal,Thermocouple
+85,0.2059497386217117,LSTM_Autoencoder,Normal,Thermocouple
+86,0.2058654576539993,LSTM_Autoencoder,Normal,Thermocouple
+87,0.2062274366617202,LSTM_Autoencoder,Normal,Thermocouple
+88,0.2061814069747924,LSTM_Autoencoder,Normal,Thermocouple
+89,0.2060035914182663,LSTM_Autoencoder,Normal,Thermocouple
+90,0.2055199891328811,LSTM_Autoencoder,Normal,Thermocouple
+91,0.20510333776474,LSTM_Autoencoder,Normal,Thermocouple
+92,0.2049539238214492,LSTM_Autoencoder,Normal,Thermocouple
+93,0.2048589438199997,LSTM_Autoencoder,Normal,Thermocouple
+94,0.2048556506633758,LSTM_Autoencoder,Normal,Thermocouple
+95,0.2047613710165023,LSTM_Autoencoder,Normal,Thermocouple
+96,0.2046805918216705,LSTM_Autoencoder,Normal,Thermocouple
+97,0.2044856250286102,LSTM_Autoencoder,Normal,Thermocouple
+98,0.2043002247810363,LSTM_Autoencoder,Normal,Thermocouple
+99,0.2041563689708709,LSTM_Autoencoder,Normal,Thermocouple
+100,0.2040446996688842,LSTM_Autoencoder,Normal,Thermocouple
+101,0.2039880752563476,LSTM_Autoencoder,Normal,Thermocouple
+102,0.2039422988891601,LSTM_Autoencoder,Normal,Thermocouple
+103,0.2038607746362686,LSTM_Autoencoder,Normal,Thermocouple
+104,0.2037298083305359,LSTM_Autoencoder,Normal,Thermocouple
+105,0.203681081533432,LSTM_Autoencoder,Normal,Thermocouple
+106,0.2035616189241409,LSTM_Autoencoder,Normal,Thermocouple
+107,0.2034622132778167,LSTM_Autoencoder,Normal,Thermocouple
+108,0.2033000886440277,LSTM_Autoencoder,Normal,Thermocouple
+109,0.20320925116539,LSTM_Autoencoder,Normal,Thermocouple
+110,0.2032108455896377,LSTM_Autoencoder,Normal,Thermocouple
+111,0.203072190284729,LSTM_Autoencoder,Normal,Thermocouple
+112,0.202974647283554,LSTM_Autoencoder,Normal,Thermocouple
+113,0.2029353380203247,LSTM_Autoencoder,Normal,Thermocouple
+114,0.2027983367443084,LSTM_Autoencoder,Normal,Thermocouple
+115,0.2026831060647964,LSTM_Autoencoder,Normal,Thermocouple
+116,0.2025259584188461,LSTM_Autoencoder,Normal,Thermocouple
+117,0.2024208009243011,LSTM_Autoencoder,Normal,Thermocouple
+118,0.20224030315876,LSTM_Autoencoder,Normal,Thermocouple
+119,0.2021435648202896,LSTM_Autoencoder,Normal,Thermocouple
+120,0.2021853625774383,LSTM_Autoencoder,Normal,Thermocouple
+121,0.2023823410272598,LSTM_Autoencoder,Normal,Thermocouple
+122,0.2023800164461136,LSTM_Autoencoder,Normal,Thermocouple
+123,0.202374666929245,LSTM_Autoencoder,Normal,Thermocouple
+124,0.2021943926811218,LSTM_Autoencoder,Normal,Thermocouple
+125,0.2019051909446716,LSTM_Autoencoder,Normal,Thermocouple
+126,0.2016431987285614,LSTM_Autoencoder,Normal,Thermocouple
+127,0.2013960480690002,LSTM_Autoencoder,Normal,Thermocouple
+128,0.2012825161218643,LSTM_Autoencoder,Normal,Thermocouple
+129,0.2014850676059723,LSTM_Autoencoder,Normal,Thermocouple
+130,0.2014451473951339,LSTM_Autoencoder,Normal,Thermocouple
+131,0.2012715190649032,LSTM_Autoencoder,Normal,Thermocouple
+132,0.2012622505426406,LSTM_Autoencoder,Normal,Thermocouple
+133,0.2013255059719085,LSTM_Autoencoder,Normal,Thermocouple
+134,0.2012402266263961,LSTM_Autoencoder,Normal,Thermocouple
+135,0.2011376172304153,LSTM_Autoencoder,Normal,Thermocouple
+136,0.2007465213537216,LSTM_Autoencoder,Normal,Thermocouple
+137,0.2004525363445282,LSTM_Autoencoder,Normal,Thermocouple
+138,0.2001776993274688,LSTM_Autoencoder,Normal,Thermocouple
+139,0.1999139934778213,LSTM_Autoencoder,Normal,Thermocouple
+140,0.1997704803943634,LSTM_Autoencoder,Normal,Thermocouple
+141,0.1997229307889938,LSTM_Autoencoder,Normal,Thermocouple
+142,0.1994461417198181,LSTM_Autoencoder,Normal,Thermocouple
+143,0.1992593705654144,LSTM_Autoencoder,Normal,Thermocouple
+144,0.1993761360645294,LSTM_Autoencoder,Normal,Thermocouple
+145,0.1995108276605606,LSTM_Autoencoder,Normal,Thermocouple
+146,0.1995545923709869,LSTM_Autoencoder,Normal,Thermocouple
+147,0.1996757537126541,LSTM_Autoencoder,Normal,Thermocouple
+148,0.1993039846420288,LSTM_Autoencoder,Normal,Thermocouple
+149,0.1990357190370559,LSTM_Autoencoder,Normal,Thermocouple
+150,0.1989432126283645,LSTM_Autoencoder,Normal,Thermocouple
+151,0.1987612098455429,LSTM_Autoencoder,Normal,Thermocouple
+152,0.198528841137886,LSTM_Autoencoder,Normal,Thermocouple
+1,0.3100205659866333,LSTM_Autoencoder,Original,Volume Flow RateRMS
+2,0.2367482483386993,LSTM_Autoencoder,Original,Volume Flow RateRMS
+3,0.2311610430479049,LSTM_Autoencoder,Original,Volume Flow RateRMS
+4,0.2287182509899139,LSTM_Autoencoder,Original,Volume Flow RateRMS
+5,0.2256600856781005,LSTM_Autoencoder,Original,Volume Flow RateRMS
+6,0.2242408990859985,LSTM_Autoencoder,Original,Volume Flow RateRMS
+7,0.2236351370811462,LSTM_Autoencoder,Original,Volume Flow RateRMS
+8,0.224472239613533,LSTM_Autoencoder,Original,Volume Flow RateRMS
+9,0.2223154306411743,LSTM_Autoencoder,Original,Volume Flow RateRMS
+10,0.2216259390115738,LSTM_Autoencoder,Original,Volume Flow RateRMS
+11,0.2205343693494796,LSTM_Autoencoder,Original,Volume Flow RateRMS
+12,0.2199147045612335,LSTM_Autoencoder,Original,Volume Flow RateRMS
+13,0.2192625105381012,LSTM_Autoencoder,Original,Volume Flow RateRMS
+14,0.2185827940702438,LSTM_Autoencoder,Original,Volume Flow RateRMS
+15,0.2181273847818374,LSTM_Autoencoder,Original,Volume Flow RateRMS
+16,0.2176200598478317,LSTM_Autoencoder,Original,Volume Flow RateRMS
+17,0.2175329625606537,LSTM_Autoencoder,Original,Volume Flow RateRMS
+18,0.2169819325208664,LSTM_Autoencoder,Original,Volume Flow RateRMS
+19,0.2166896611452102,LSTM_Autoencoder,Original,Volume Flow RateRMS
+20,0.2164513021707534,LSTM_Autoencoder,Original,Volume Flow RateRMS
+21,0.2162423431873321,LSTM_Autoencoder,Original,Volume Flow RateRMS
+22,0.2160194814205169,LSTM_Autoencoder,Original,Volume Flow RateRMS
+23,0.2157133519649505,LSTM_Autoencoder,Original,Volume Flow RateRMS
+24,0.2153470367193222,LSTM_Autoencoder,Original,Volume Flow RateRMS
+25,0.2151305675506591,LSTM_Autoencoder,Original,Volume Flow RateRMS
+26,0.214689016342163,LSTM_Autoencoder,Original,Volume Flow RateRMS
+27,0.214397057890892,LSTM_Autoencoder,Original,Volume Flow RateRMS
+28,0.2150673568248748,LSTM_Autoencoder,Original,Volume Flow RateRMS
+29,0.2144700735807418,LSTM_Autoencoder,Original,Volume Flow RateRMS
+30,0.214147686958313,LSTM_Autoencoder,Original,Volume Flow RateRMS
+31,0.213730052113533,LSTM_Autoencoder,Original,Volume Flow RateRMS
+32,0.2131267935037613,LSTM_Autoencoder,Original,Volume Flow RateRMS
+33,0.2138746529817581,LSTM_Autoencoder,Original,Volume Flow RateRMS
+34,0.2134286165237426,LSTM_Autoencoder,Original,Volume Flow RateRMS
+35,0.2127132713794708,LSTM_Autoencoder,Original,Volume Flow RateRMS
+36,0.2133418768644333,LSTM_Autoencoder,Original,Volume Flow RateRMS
+37,0.2146613448858261,LSTM_Autoencoder,Original,Volume Flow RateRMS
+38,0.2125556468963623,LSTM_Autoencoder,Original,Volume Flow RateRMS
+39,0.212054818868637,LSTM_Autoencoder,Original,Volume Flow RateRMS
+40,0.2118002027273178,LSTM_Autoencoder,Original,Volume Flow RateRMS
+41,0.2115951627492904,LSTM_Autoencoder,Original,Volume Flow RateRMS
+42,0.2117642909288406,LSTM_Autoencoder,Original,Volume Flow RateRMS
+43,0.2118335664272308,LSTM_Autoencoder,Original,Volume Flow RateRMS
+44,0.2147198319435119,LSTM_Autoencoder,Original,Volume Flow RateRMS
+45,0.2123746871948242,LSTM_Autoencoder,Original,Volume Flow RateRMS
+46,0.2114486694335937,LSTM_Autoencoder,Original,Volume Flow RateRMS
+47,0.2110649943351745,LSTM_Autoencoder,Original,Volume Flow RateRMS
+48,0.2108903974294662,LSTM_Autoencoder,Original,Volume Flow RateRMS
+49,0.2107546180486679,LSTM_Autoencoder,Original,Volume Flow RateRMS
+50,0.2109044343233108,LSTM_Autoencoder,Original,Volume Flow RateRMS
+51,0.2107800543308258,LSTM_Autoencoder,Original,Volume Flow RateRMS
+52,0.210538774728775,LSTM_Autoencoder,Original,Volume Flow RateRMS
+53,0.2103111296892166,LSTM_Autoencoder,Original,Volume Flow RateRMS
+54,0.2099351584911346,LSTM_Autoencoder,Original,Volume Flow RateRMS
+55,0.2096520364284515,LSTM_Autoencoder,Original,Volume Flow RateRMS
+56,0.2094531953334808,LSTM_Autoencoder,Original,Volume Flow RateRMS
+57,0.2091837078332901,LSTM_Autoencoder,Original,Volume Flow RateRMS
+58,0.2086662799119949,LSTM_Autoencoder,Original,Volume Flow RateRMS
+59,0.2092150747776031,LSTM_Autoencoder,Original,Volume Flow RateRMS
+60,0.2087579667568206,LSTM_Autoencoder,Original,Volume Flow RateRMS
+61,0.2089986652135849,LSTM_Autoencoder,Original,Volume Flow RateRMS
+62,0.2081522345542907,LSTM_Autoencoder,Original,Volume Flow RateRMS
+63,0.2076223343610763,LSTM_Autoencoder,Original,Volume Flow RateRMS
+64,0.2075123935937881,LSTM_Autoencoder,Original,Volume Flow RateRMS
+65,0.2074331939220428,LSTM_Autoencoder,Original,Volume Flow RateRMS
+66,0.2071834653615951,LSTM_Autoencoder,Original,Volume Flow RateRMS
+67,0.2070860564708709,LSTM_Autoencoder,Original,Volume Flow RateRMS
+68,0.2067573070526123,LSTM_Autoencoder,Original,Volume Flow RateRMS
+69,0.2069057822227478,LSTM_Autoencoder,Original,Volume Flow RateRMS
+70,0.2066898643970489,LSTM_Autoencoder,Original,Volume Flow RateRMS
+71,0.2063011825084686,LSTM_Autoencoder,Original,Volume Flow RateRMS
+72,0.2059672176837921,LSTM_Autoencoder,Original,Volume Flow RateRMS
+73,0.2057725340127945,LSTM_Autoencoder,Original,Volume Flow RateRMS
+74,0.2053805440664291,LSTM_Autoencoder,Original,Volume Flow RateRMS
+75,0.2053516209125518,LSTM_Autoencoder,Original,Volume Flow RateRMS
+76,0.2052132189273834,LSTM_Autoencoder,Original,Volume Flow RateRMS
+77,0.2056009918451309,LSTM_Autoencoder,Original,Volume Flow RateRMS
+78,0.2050557881593704,LSTM_Autoencoder,Original,Volume Flow RateRMS
+79,0.2045634090900421,LSTM_Autoencoder,Original,Volume Flow RateRMS
+80,0.2041774094104766,LSTM_Autoencoder,Original,Volume Flow RateRMS
+81,0.2041476815938949,LSTM_Autoencoder,Original,Volume Flow RateRMS
+82,0.2039143592119217,LSTM_Autoencoder,Original,Volume Flow RateRMS
+83,0.2037914097309112,LSTM_Autoencoder,Original,Volume Flow RateRMS
+84,0.203514814376831,LSTM_Autoencoder,Original,Volume Flow RateRMS
+85,0.2035960704088211,LSTM_Autoencoder,Original,Volume Flow RateRMS
+86,0.2032295167446136,LSTM_Autoencoder,Original,Volume Flow RateRMS
+87,0.2033940255641937,LSTM_Autoencoder,Original,Volume Flow RateRMS
+88,0.2032704949378967,LSTM_Autoencoder,Original,Volume Flow RateRMS
+89,0.2032072991132736,LSTM_Autoencoder,Original,Volume Flow RateRMS
+90,0.2028801441192627,LSTM_Autoencoder,Original,Volume Flow RateRMS
+91,0.2024504244327545,LSTM_Autoencoder,Original,Volume Flow RateRMS
+92,0.2022829353809356,LSTM_Autoencoder,Original,Volume Flow RateRMS
+93,0.2020968943834304,LSTM_Autoencoder,Original,Volume Flow RateRMS
+94,0.2022920846939087,LSTM_Autoencoder,Original,Volume Flow RateRMS
+95,0.2022104859352111,LSTM_Autoencoder,Original,Volume Flow RateRMS
+96,0.2015440165996551,LSTM_Autoencoder,Original,Volume Flow RateRMS
+97,0.201692596077919,LSTM_Autoencoder,Original,Volume Flow RateRMS
+98,0.2014112919569015,LSTM_Autoencoder,Original,Volume Flow RateRMS
+99,0.2011925429105758,LSTM_Autoencoder,Original,Volume Flow RateRMS
+100,0.2006889134645462,LSTM_Autoencoder,Original,Volume Flow RateRMS
+101,0.2007783055305481,LSTM_Autoencoder,Original,Volume Flow RateRMS
+102,0.2005840241909027,LSTM_Autoencoder,Original,Volume Flow RateRMS
+103,0.2002325803041458,LSTM_Autoencoder,Original,Volume Flow RateRMS
+104,0.1998486667871475,LSTM_Autoencoder,Original,Volume Flow RateRMS
+105,0.1995301991701126,LSTM_Autoencoder,Original,Volume Flow RateRMS
+106,0.199822649359703,LSTM_Autoencoder,Original,Volume Flow RateRMS
+107,0.1994491219520568,LSTM_Autoencoder,Original,Volume Flow RateRMS
+108,0.1990648508071899,LSTM_Autoencoder,Original,Volume Flow RateRMS
+109,0.2003218680620193,LSTM_Autoencoder,Original,Volume Flow RateRMS
+110,0.1990967988967895,LSTM_Autoencoder,Original,Volume Flow RateRMS
+111,0.1987050920724868,LSTM_Autoencoder,Original,Volume Flow RateRMS
+112,0.1987229287624359,LSTM_Autoencoder,Original,Volume Flow RateRMS
+113,0.1984022110700607,LSTM_Autoencoder,Original,Volume Flow RateRMS
+114,0.1985783874988556,LSTM_Autoencoder,Original,Volume Flow RateRMS
+115,0.1979892551898956,LSTM_Autoencoder,Original,Volume Flow RateRMS
+116,0.1977767199277877,LSTM_Autoencoder,Original,Volume Flow RateRMS
+117,0.1975531131029129,LSTM_Autoencoder,Original,Volume Flow RateRMS
+118,0.1971502900123596,LSTM_Autoencoder,Original,Volume Flow RateRMS
+119,0.1972057521343231,LSTM_Autoencoder,Original,Volume Flow RateRMS
+120,0.1969893127679824,LSTM_Autoencoder,Original,Volume Flow RateRMS
+121,0.1971674263477325,LSTM_Autoencoder,Original,Volume Flow RateRMS
+122,0.1968887746334076,LSTM_Autoencoder,Original,Volume Flow RateRMS
+123,0.1968086808919906,LSTM_Autoencoder,Original,Volume Flow RateRMS
+124,0.1969934850931167,LSTM_Autoencoder,Original,Volume Flow RateRMS
+125,0.196597546339035,LSTM_Autoencoder,Original,Volume Flow RateRMS
+126,0.1964097917079925,LSTM_Autoencoder,Original,Volume Flow RateRMS
+127,0.196298599243164,LSTM_Autoencoder,Original,Volume Flow RateRMS
+128,0.1964432895183563,LSTM_Autoencoder,Original,Volume Flow RateRMS
+129,0.1964813470840454,LSTM_Autoencoder,Original,Volume Flow RateRMS
+130,0.1962587833404541,LSTM_Autoencoder,Original,Volume Flow RateRMS
+131,0.1960256993770599,LSTM_Autoencoder,Original,Volume Flow RateRMS
+132,0.1959952712059021,LSTM_Autoencoder,Original,Volume Flow RateRMS
+133,0.195879265666008,LSTM_Autoencoder,Original,Volume Flow RateRMS
+134,0.1958869695663452,LSTM_Autoencoder,Original,Volume Flow RateRMS
+135,0.1955131143331527,LSTM_Autoencoder,Original,Volume Flow RateRMS
+136,0.1952895671129226,LSTM_Autoencoder,Original,Volume Flow RateRMS
+137,0.1965063661336898,LSTM_Autoencoder,Original,Volume Flow RateRMS
+138,0.1966529190540313,LSTM_Autoencoder,Original,Volume Flow RateRMS
+139,0.1957325935363769,LSTM_Autoencoder,Original,Volume Flow RateRMS
+140,0.1953300982713699,LSTM_Autoencoder,Original,Volume Flow RateRMS
+141,0.1949303597211837,LSTM_Autoencoder,Original,Volume Flow RateRMS
+142,0.1947835087776184,LSTM_Autoencoder,Original,Volume Flow RateRMS
+143,0.1946223527193069,LSTM_Autoencoder,Original,Volume Flow RateRMS
+144,0.1949768364429474,LSTM_Autoencoder,Original,Volume Flow RateRMS
+145,0.1946096271276474,LSTM_Autoencoder,Original,Volume Flow RateRMS
+146,0.1943404674530029,LSTM_Autoencoder,Original,Volume Flow RateRMS
+147,0.1944782882928848,LSTM_Autoencoder,Original,Volume Flow RateRMS
+148,0.194071739912033,LSTM_Autoencoder,Original,Volume Flow RateRMS
+149,0.1940803229808807,LSTM_Autoencoder,Original,Volume Flow RateRMS
+150,0.194004401564598,LSTM_Autoencoder,Original,Volume Flow RateRMS
+151,0.1940457373857498,LSTM_Autoencoder,Original,Volume Flow RateRMS
+152,0.1939511448144912,LSTM_Autoencoder,Original,Volume Flow RateRMS
+153,0.1941529959440231,LSTM_Autoencoder,Original,Volume Flow RateRMS
+154,0.1935609877109527,LSTM_Autoencoder,Original,Volume Flow RateRMS
+155,0.193289965391159,LSTM_Autoencoder,Original,Volume Flow RateRMS
+156,0.1931080371141433,LSTM_Autoencoder,Original,Volume Flow RateRMS
+157,0.1928879618644714,LSTM_Autoencoder,Original,Volume Flow RateRMS
+158,0.1928737014532089,LSTM_Autoencoder,Original,Volume Flow RateRMS
+159,0.1929156333208084,LSTM_Autoencoder,Original,Volume Flow RateRMS
+160,0.19293874502182,LSTM_Autoencoder,Original,Volume Flow RateRMS
+161,0.1926039606332779,LSTM_Autoencoder,Original,Volume Flow RateRMS
+162,0.1924879550933838,LSTM_Autoencoder,Original,Volume Flow RateRMS
+163,0.1924153715372085,LSTM_Autoencoder,Original,Volume Flow RateRMS
+164,0.1922462731599807,LSTM_Autoencoder,Original,Volume Flow RateRMS
+165,0.1923644393682479,LSTM_Autoencoder,Original,Volume Flow RateRMS
+166,0.1922208219766616,LSTM_Autoencoder,Original,Volume Flow RateRMS
+167,0.1921865046024322,LSTM_Autoencoder,Original,Volume Flow RateRMS
+168,0.1924552619457245,LSTM_Autoencoder,Original,Volume Flow RateRMS
+169,0.1919695883989334,LSTM_Autoencoder,Original,Volume Flow RateRMS
+170,0.1917451173067093,LSTM_Autoencoder,Original,Volume Flow RateRMS
+171,0.1918165534734726,LSTM_Autoencoder,Original,Volume Flow RateRMS
+172,0.1918987035751342,LSTM_Autoencoder,Original,Volume Flow RateRMS
+173,0.1916059851646423,LSTM_Autoencoder,Original,Volume Flow RateRMS
+174,0.1913557946681976,LSTM_Autoencoder,Original,Volume Flow RateRMS
+175,0.1914351135492324,LSTM_Autoencoder,Original,Volume Flow RateRMS
+176,0.1912595182657241,LSTM_Autoencoder,Original,Volume Flow RateRMS
+177,0.19123475253582,LSTM_Autoencoder,Original,Volume Flow RateRMS
+178,0.1910110563039779,LSTM_Autoencoder,Original,Volume Flow RateRMS
+1,0.2920525968074798,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+2,0.2342104166746139,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+3,0.229092851281166,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+4,0.2266284525394439,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+5,0.2247395366430282,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+6,0.2233745753765106,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+7,0.2221645265817642,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+8,0.2213282585144043,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+9,0.2206262499094009,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+10,0.2201004475355148,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+11,0.2196505963802337,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+12,0.2192417085170745,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+13,0.2189926654100418,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+14,0.2186364978551864,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+15,0.2182439267635345,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+16,0.2177205830812454,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+17,0.21733158826828,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+18,0.21700519323349,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+19,0.2167991548776626,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+20,0.2166865468025207,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+21,0.2162767052650451,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+22,0.216057077050209,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+23,0.2160261571407318,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+24,0.2158239334821701,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+25,0.2154998481273651,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+26,0.2155368030071258,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+27,0.2150411754846573,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+28,0.2148249745368957,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+29,0.2147044688463211,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+30,0.2144123464822769,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+31,0.2139993160963058,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+32,0.2136304974555969,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+33,0.2134387195110321,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+34,0.213265374302864,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+35,0.2131255120038986,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+36,0.2130827605724334,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+37,0.2131348401308059,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+38,0.2126874923706054,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+39,0.2125391960144043,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+40,0.2124151140451431,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+41,0.2123548537492752,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+42,0.2122338414192199,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+43,0.211969792842865,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+44,0.2118173986673355,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+45,0.2116711437702179,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+46,0.2115043997764587,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+47,0.2115775942802429,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+48,0.2115000039339065,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+49,0.211267814040184,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+50,0.2110418677330017,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+51,0.2109243124723434,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+52,0.2107577472925186,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+53,0.2105043232440948,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+54,0.2104118168354034,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+55,0.2103054076433181,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+56,0.210146278142929,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+57,0.2100291550159454,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+58,0.2118577510118484,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+59,0.210961103439331,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+60,0.2100796699523925,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+61,0.2097674906253814,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+62,0.2095227688550949,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+63,0.2093701213598251,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+64,0.2092266678810119,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+65,0.209079623222351,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+66,0.2088876962661743,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+67,0.2087087482213974,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+68,0.2086139917373657,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+69,0.2084933370351791,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+70,0.2082569897174835,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+71,0.2078922092914581,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+72,0.2076407819986343,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+73,0.2074430733919143,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+74,0.2073507308959961,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+75,0.2074286192655563,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+76,0.2072276175022125,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+77,0.2070394605398178,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+78,0.2069536745548248,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+79,0.2070816308259964,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+80,0.207037553191185,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+81,0.2066426873207092,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+82,0.2066593915224075,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+83,0.2065295279026031,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+84,0.2061620503664016,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+85,0.2059401273727417,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+86,0.205790638923645,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+87,0.2057138532400131,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+88,0.2054230719804763,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+89,0.2055150419473648,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+90,0.2055880427360534,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+91,0.2051645517349243,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+92,0.2049919515848159,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+93,0.2050873935222625,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+94,0.2052412778139114,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+95,0.2048226743936538,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+96,0.2045200169086456,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+97,0.204263299703598,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+98,0.2041141092777252,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+99,0.2039274126291275,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+100,0.2038078755140304,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+101,0.2038074135780334,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+102,0.2038185596466064,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+103,0.203946828842163,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+104,0.2037560790777206,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+105,0.2034624367952346,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+106,0.2036259472370147,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+107,0.2034667432308197,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+108,0.2032937258481979,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+109,0.2032581716775894,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+110,0.2033756971359253,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+111,0.2032697051763534,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+112,0.2028700113296508,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+113,0.2025812715291977,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+114,0.2024207711219787,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+115,0.2023503333330154,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+116,0.2022493779659271,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+117,0.2021211832761764,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+118,0.2020235657691955,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+119,0.2019104212522506,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+120,0.2018080353736877,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+121,0.2016477584838867,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+122,0.2016988396644592,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+123,0.2015550434589386,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+124,0.2015935182571411,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+125,0.2015697062015533,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+126,0.2015822529792785,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+127,0.2014929503202438,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+128,0.2012016773223877,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+129,0.2009668499231338,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+130,0.201067566871643,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+131,0.2010676562786102,LSTM_Autoencoder,Normal,Volume Flow RateRMS
+132,0.201234221458435,LSTM_Autoencoder,Normal,Volume Flow RateRMS

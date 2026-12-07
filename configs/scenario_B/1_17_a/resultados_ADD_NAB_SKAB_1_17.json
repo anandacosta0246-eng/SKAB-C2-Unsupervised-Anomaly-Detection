@@ -1,0 +1,398 @@
+[
+    {
+        "Modelo": "Isolation_Forest",
+        "Categoria": "Referencia_original",
+        "Metodo_CP": "Transicoes_observadas",
+        "Changepoints_reais": 28,
+        "Changepoints_previstos": 56,
+        "Status": "OK",
+        "ADD_official": [
+            {
+                "duracao": "0 days 00:00:28",
+                "segundos": 28.0
+            },
+            20,
+            21,
+            28
+        ],
+        "NAB_official": {
+            "Standard": 17.26,
+            "LowFP": 12.42,
+            "LowFN": 21.03
+        }
+    },
+    {
+        "Modelo": "Isolation_Forest",
+        "Categoria": "Referencia_original",
+        "Metodo_CP": "Maximo_movel_30",
+        "Changepoints_reais": 28,
+        "Changepoints_previstos": 18,
+        "Status": "OK",
+        "ADD_official": [
+            {
+                "duracao": "0 days 00:00:23",
+                "segundos": 23.0
+            },
+            23,
+            13,
+            28
+        ],
+        "NAB_official": {
+            "Standard": 11.8,
+            "LowFP": 8.9,
+            "LowFN": 13.82
+        }
+    },
+    {
+        "Modelo": "PCA_T2",
+        "Categoria": "Referencia_original",
+        "Metodo_CP": "Transicoes_observadas",
+        "Changepoints_reais": 28,
+        "Changepoints_previstos": 82,
+        "Status": "OK",
+        "ADD_official": [
+            {
+                "duracao": "0 days 00:00:33.333333333",
+                "segundos": 33.333333
+            },
+            19,
+            54,
+            28
+        ],
+        "NAB_official": {
+            "Standard": 11.6,
+            "LowFP": 0.01,
+            "LowFN": 18.45
+        }
+    },
+    {
+        "Modelo": "PCA_T2",
+        "Categoria": "Referencia_original",
+        "Metodo_CP": "Maximo_movel_30",
+        "Changepoints_reais": 28,
+        "Changepoints_previstos": 54,
+        "Status": "OK",
+        "ADD_official": [
+            {
+                "duracao": "0 days 00:00:31.555555555",
+                "segundos": 31.555555
+            },
+            19,
+            45,
+            28
+        ],
+        "NAB_official": {
+            "Standard": 13.81,
+            "LowFP": 4.03,
+            "LowFN": 19.92
+        }
+    },
+    {
+        "Modelo": "PCA_SPE",
+        "Categoria": "Referencia_original",
+        "Metodo_CP": "Transicoes_observadas",
+        "Changepoints_reais": 28,
+        "Changepoints_previstos": 662,
+        "Status": "OK",
+        "ADD_official": [
+            {
+                "duracao": "0 days 00:00:10.928571428",
+                "segundos": 10.928571
+            },
+            14,
+            515,
+            28
+        ],
+        "NAB_official": {
+            "Standard": -55.56,
+            "LowFP": -157.16,
+            "LowFN": -20.37
+        }
+    },
+    {
+        "Modelo": "PCA_SPE",
+        "Categoria": "Referencia_original",
+        "Metodo_CP": "Maximo_movel_30",
+        "Changepoints_reais": 28,
+        "Changepoints_previstos": 54,
+        "Status": "OK",
+        "ADD_official": [
+            {
+                "duracao": "0 days 00:00:42",
+                "segundos": 42.0
+            },
+            23,
+            47,
+            28
+        ],
+        "NAB_official": {
+            "Standard": 1.16,
+            "LowFP": -8.81,
+            "LowFN": 6.73
+        }
+    },
+    {
+        "Modelo": "One_Class_SVM",
+        "Categoria": "Referencia_original",
+        "Metodo_CP": "Transicoes_observadas",
+        "Changepoints_reais": 28,
+        "Changepoints_previstos": 310,
+        "Status": "OK",
+        "ADD_official": [
+            {
+                "duracao": "0 days 00:00:28.785714285",
+                "segundos": 28.785714
+            },
+            14,
+            272,
+            28
+        ],
+        "NAB_official": {
+            "Standard": -16.79,
+            "LowFP": -71.54,
+            "LowFN": 5.48
+        }
+    },
+    {
+        "Modelo": "One_Class_SVM",
+        "Categoria": "Referencia_original",
+        "Metodo_CP": "Maximo_movel_30",
+        "Changepoints_reais": 28,
+        "Changepoints_previstos": 89,
+        "Status": "OK",
+        "ADD_official": [
+            {
+                "duracao": "0 days 00:00:20.100000",
+                "segundos": 20.1
+            },
+            18,
+            78,
+            28
+        ],
+        "NAB_official": {
+            "Standard": 13.9,
+            "LowFP": -2.06,
+            "LowFN": 21.17
+        }
+    },
+    {
+        "Modelo": "LSTM_Autoencoder",
+        "Categoria": "Referencia_original",
+        "Metodo_CP": "Transicoes_observadas",
+        "Changepoints_reais": 28,
+        "Changepoints_previstos": 112,
+        "Status": "OK",
+        "ADD_official": [
+            {
+                "duracao": "0 days 00:00:27.700000",
+                "segundos": 27.7
+            },
+            18,
+            82,
+            28
+        ],
+        "NAB_official": {
+            "Standard": 10.66,
+            "LowFP": -6.33,
+            "LowFN": 19.01
+        }
+    },
+    {
+        "Modelo": "LSTM_Autoencoder",
+        "Categoria": "Referencia_original",
+        "Metodo_CP": "Maximo_movel_30",
+        "Changepoints_reais": 28,
+        "Changepoints_previstos": 30,
+        "Status": "OK",
+        "ADD_official": [
+            {
+                "duracao": "0 days 00:00:32.800000",
+                "segundos": 32.8
+            },
+            23,
+            25,
+            28
+        ],
+        "NAB_official": {
+            "Standard": 7.72,
+            "LowFP": 2.29,
+            "LowFN": 11.1
+        }
+    },
+    {
+        "Modelo": "LSTM_MSE_ultimo_instante_P95",
+        "Categoria": "Alternativa_exploratoria",
+        "Metodo_CP": "Transicoes_observadas",
+        "Changepoints_reais": 28,
+        "Changepoints_previstos": 873,
+        "Status": "OK",
+        "ADD_official": [
+            {
+                "duracao": "0 days 00:00:12.692307692",
+                "segundos": 12.692307
+            },
+            2,
+            684,
+            28
+        ],
+        "NAB_official": {
+            "Standard": -51.69,
+            "LowFP": -187.05,
+            "LowFN": -3.51
+        }
+    },
+    {
+        "Modelo": "LSTM_MSE_ultimo_instante_P95",
+        "Categoria": "Alternativa_exploratoria",
+        "Metodo_CP": "Maximo_movel_30",
+        "Changepoints_reais": 28,
+        "Changepoints_previstos": 146,
+        "Status": "OK",
+        "ADD_official": [
+            {
+                "duracao": "0 days 00:00:21.923076923",
+                "segundos": 21.923076000000002
+            },
+            15,
+            126,
+            28
+        ],
+        "NAB_official": {
+            "Standard": 12.31,
+            "LowFP": -13.37,
+            "LowFN": 23.68
+        }
+    },
+    {
+        "Modelo": "LSTM_MSE_relativo_sensores_P95",
+        "Categoria": "Alternativa_exploratoria",
+        "Metodo_CP": "Transicoes_observadas",
+        "Changepoints_reais": 28,
+        "Changepoints_previstos": 54,
+        "Status": "OK",
+        "ADD_official": [
+            {
+                "duracao": "0 days 00:00:31.200000",
+                "segundos": 31.2
+            },
+            18,
+            41,
+            28
+        ],
+        "NAB_official": {
+            "Standard": 17.38,
+            "LowFP": 8.3,
+            "LowFN": 23.49
+        }
+    },
+    {
+        "Modelo": "LSTM_MSE_relativo_sensores_P95",
+        "Categoria": "Alternativa_exploratoria",
+        "Metodo_CP": "Maximo_movel_30",
+        "Changepoints_reais": 28,
+        "Changepoints_previstos": 26,
+        "Status": "OK",
+        "ADD_official": [
+            {
+                "duracao": "0 days 00:00:10.250000",
+                "segundos": 10.25
+            },
+            24,
+            22,
+            28
+        ],
+        "NAB_official": {
+            "Standard": 8.89,
+            "LowFP": 4.46,
+            "LowFN": 10.69
+        }
+    },
+    {
+        "Modelo": "LSTM_Percentil_medio_P95",
+        "Categoria": "Alternativa_exploratoria",
+        "Metodo_CP": "Transicoes_observadas",
+        "Changepoints_reais": 28,
+        "Changepoints_previstos": 182,
+        "Status": "OK",
+        "ADD_official": [
+            {
+                "duracao": "0 days 00:00:22.100000",
+                "segundos": 22.1
+            },
+            18,
+            138,
+            28
+        ],
+        "NAB_official": {
+            "Standard": 1.79,
+            "LowFP": -25.99,
+            "LowFN": 13.1
+        }
+    },
+    {
+        "Modelo": "LSTM_Percentil_medio_P95",
+        "Categoria": "Alternativa_exploratoria",
+        "Metodo_CP": "Maximo_movel_30",
+        "Changepoints_reais": 28,
+        "Changepoints_previstos": 41,
+        "Status": "OK",
+        "ADD_official": [
+            {
+                "duracao": "0 days 00:00:17.200000",
+                "segundos": 17.2
+            },
+            23,
+            36,
+            28
+        ],
+        "NAB_official": {
+            "Standard": 8.23,
+            "LowFP": 0.91,
+            "LowFN": 11.44
+        }
+    },
+    {
+        "Modelo": "LSTM_Percentil_maximo_P95",
+        "Categoria": "Alternativa_exploratoria",
+        "Metodo_CP": "Transicoes_observadas",
+        "Changepoints_reais": 28,
+        "Changepoints_previstos": 76,
+        "Status": "OK",
+        "ADD_official": [
+            {
+                "duracao": "0 days 00:00:21.727272727",
+                "segundos": 21.727272
+            },
+            17,
+            35,
+            28
+        ],
+        "NAB_official": {
+            "Standard": 24.95,
+            "LowFP": 17.33,
+            "LowFN": 29.73
+        }
+    },
+    {
+        "Modelo": "LSTM_Percentil_maximo_P95",
+        "Categoria": "Alternativa_exploratoria",
+        "Metodo_CP": "Maximo_movel_30",
+        "Changepoints_reais": 28,
+        "Changepoints_previstos": 24,
+        "Status": "OK",
+        "ADD_official": [
+            {
+                "duracao": "0 days 00:00:21.600000",
+                "segundos": 21.6
+            },
+            23,
+            19,
+            28
+        ],
+        "NAB_official": {
+            "Standard": 10.96,
+            "LowFP": 6.92,
+            "LowFN": 13.26
+        }
+    }
+]

@@ -1,0 +1,27 @@
+{
+  "etapa": "1.29.A",
+  "cenario": "B",
+  "particao": "validation",
+  "teste_utilizado": false,
+  "novos_treinamentos": false,
+  "recalibracao": false,
+  "aprovado": true,
+  "hashes_congelados_verificados": 47,
+  "sha256_politica_congelamento": "e4db1675898edaedcca749c59a4446552c59bd8fcedd3f9e7eb5f53bc7da5f06",
+  "sha256_script": "0d02e59cec6f8235944790eeec465b28c33006d963896038ac60f5e1f3cd133c",
+  "hashes_raw_validacao": {
+    "other/13.csv": "b3f1da02064d11234836a9fa1a2536bb0d3b6c6998ab60b0b71869b98e94d860",
+    "other/6.csv": "eb8f05622a62c855040ea358b87be35fb1a4a3720ba0610569bab384db4b6e04",
+    "other/9.csv": "11c4514b0bc706acff637fea6707ad9258ac878fe9dff3d0b11d2b618d94d8ea",
+    "valve1/15.csv": "75cc86ab25d7091eee024739fa06d048753480d5d7d1507077231cab4f1b7a7e",
+    "valve1/3.csv": "cb6afea108eddfd8447307e405f86bbb764b8d8e9130d7849a46e1303e19b8b2",
+    "valve1/5.csv": "78974991ec87b7f9b9b6b2944f4b525468a9beb36c59b06cd7650d9a15eca14a",
+    "valve2/3.csv": "86927555d5c523e587d41500bd5dee4e2468289ec1b988ac17755aeae697d7f8"
+  },
+  "versoes": {
+    "sklearn": "1.6.1",
+    "tensorflow": "2.21.0",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3"
+  }
+}

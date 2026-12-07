@@ -1,0 +1,7 @@
+Modelo,Regime,Limiar,Janelas_completas,Janelas_preenchidas,Erro_maximo_reproducao,Reproducao_confirmada
+Isolation_Forest,Original,0.528000535975172,6941,720,5.551115123125783e-17,True
+One_Class_SVM,Original,-6.01332509357436,6941,720,8.881784197001252e-16,True
+LSTM_Autoencoder,Original,0.21932543387941456,6941,720,6.567829757830879e-08,True
+Isolation_Forest,Normal,0.5400498327014109,6941,720,5.551115123125783e-17,True
+One_Class_SVM,Normal,-4.375419501687666,6941,720,8.881784197001252e-16,True
+LSTM_Autoencoder,Normal,0.22813198033330917,6941,720,9.115138233095621e-08,True

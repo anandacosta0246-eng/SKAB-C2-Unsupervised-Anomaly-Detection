@@ -1,0 +1,20 @@
+# Local data and training artifacts
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
+.env.*
+*.pem
+*.key
+*.keras
+*.h5
+*.joblib
+*.pkl
+*.npz
+*.npy
+*.zip
+00_pacote_original/
+01_pacote_extraido/
+02_resultados_C2/
+data/raw/
+data/local/

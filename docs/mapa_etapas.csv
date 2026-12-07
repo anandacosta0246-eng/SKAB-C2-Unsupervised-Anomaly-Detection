@@ -1,0 +1,53 @@
+notebook,etapa,origem_celula_1_based_ou_script,nota
+01_preparation.ipynb,1.1 — Recebimento e verificação,52,Código original preservado.
+01_preparation.ipynb,1.2 — Organização do pacote,55,Removida uma mensagem de impressão alheia ao escopo; cálculo intacto.
+01_preparation.ipynb,1.3 — Auditoria dos dados,56,Código original preservado.
+01_preparation.ipynb,1.4 — Preparação temporal,57,Código original preservado.
+01_preparation.ipynb,1.5 — Normalização,58,Código original preservado.
+01_preparation.ipynb,1.6 — Janelas de treinamento,59,Código original preservado.
+01_preparation.ipynb,1.7 — Cobertura integral da validação,60,Código original preservado.
+02_models_validation_B.ipynb,1.8 — Isolation Forest,61,Código original preservado.
+02_models_validation_B.ipynb,1.9 — Avaliação IF,62,Código original preservado.
+02_models_validation_B.ipynb,1.10 — PCA T² e SPE,63,Código original preservado.
+02_models_validation_B.ipynb,1.11.A — Auditoria PCA,64,Código original preservado.
+02_models_validation_B.ipynb,1.11.B — Avaliação PCA,65,Código original preservado.
+02_models_validation_B.ipynb,1.12.A — Auditoria SVM,69,Código original preservado.
+02_models_validation_B.ipynb,1.12.B — One-Class SVM,71,Código original preservado.
+02_models_validation_B.ipynb,1.13 — Avaliação SVM,73,Código original preservado.
+02_models_validation_B.ipynb,1.13.C — Transientes,75,Código original preservado.
+02_models_validation_B.ipynb,1.14.A — Auditoria LSTM,80,Código original preservado.
+02_models_validation_B.ipynb,1.14.B — Treinamento LSTM,82,Código original preservado.
+02_models_validation_B.ipynb,1.15 — Avaliação LSTM,83,Código mantido; a última execução registrada encontrou a pasta de saída existente. O bloqueio de sobrescrita é intencional.
+02_models_validation_B.ipynb,1.16 — Sensibilidade LSTM,90,Código original preservado.
+02_models_validation_B.ipynb,1.17 — Avaliação oficial,92,Código original preservado.
+02_models_validation_B.ipynb,1.18 — Persistência,94,Código original preservado.
+02_models_validation_B.ipynb,1.19.A — Auditoria clássicos,96,Código original preservado.
+02_models_validation_B.ipynb,1.19.B — Sensibilidade clássicos,98,Código original preservado.
+03_normal_training_B.ipynb,1.20.A — Auditoria,100,Código original preservado.
+03_normal_training_B.ipynb,1.20.B — Preparação,102,Código original preservado.
+03_normal_training_B.ipynb,1.20.C — Clássicos (versão corrigida),106,Código original preservado.
+03_normal_training_B.ipynb,1.20.D — LSTM,108,Código original preservado.
+03_normal_training_B.ipynb,1.20.E — Comparação dos regimes,110,"Conversão numérica no filtro de classes do último gráfico, equivalente à correção documentada na célula seguinte do original; sem mudar métricas."
+04_sensitivity_robustness_B.ipynb,1.21.A — Preenchimento,113,Código original preservado.
+04_sensitivity_robustness_B.ipynb,1.21.B.1 — Comprimentos: preparação,115,Código original preservado.
+04_sensitivity_robustness_B.ipynb,1.21.B.2 — Comprimentos: clássicos,119,Código original preservado.
+04_sensitivity_robustness_B.ipynb,1.21.B.3 — Comprimentos: LSTM,121,Código original preservado.
+04_sensitivity_robustness_B.ipynb,1.21.B.4 — Comparação,123,Código original preservado.
+04_sensitivity_robustness_B.ipynb,1.22.A — Robustez clássicos,125,Código original preservado.
+04_sensitivity_robustness_B.ipynb,1.22.B — Robustez LSTM,127,Código original preservado.
+04_sensitivity_robustness_B.ipynb,1.22.C — Comparação robustez,129,Código original preservado.
+04_sensitivity_robustness_B.ipynb,1.22.D.1 — Ablação clássicos,131,Código original preservado.
+04_sensitivity_robustness_B.ipynb,1.22.D.2 — Ablação LSTM,SKAB_1_22_D2_Ablacao_LSTM.py,Executar em lotes de até dois modelos novos; repetir somente até o script informar conclusão. Não avançar antes da consolidação.
+04_sensitivity_robustness_B.ipynb,1.22.D.3 — Comparação da ablação,SKAB_1_22_D3_Comparacao_Ablacao_Corrigido.py,"Executa o script verificado, sem alterar seus bytes."
+05_explainability_uncertainty_B.ipynb,1.23.A — SHAP IF,SKAB_1_23_A_SHAP_Isolation_Forest.py,"Executa o script verificado, sem alterar seus bytes."
+05_explainability_uncertainty_B.ipynb,1.23.B — Estabilidade SHAP,SKAB_1_23_B_Estabilidade_SHAP.py,"Executa o script verificado, sem alterar seus bytes."
+05_explainability_uncertainty_B.ipynb,1.24 — Explicabilidade LSTM,SKAB_1_24_Explicabilidade_LSTM.py,"Executa o script verificado, sem alterar seus bytes."
+05_explainability_uncertainty_B.ipynb,1.25 — Interpretação dos transientes,SKAB_1_25_Interpretacao_Transientes.py,"Executa o script verificado, sem alterar seus bytes."
+05_explainability_uncertainty_B.ipynb,1.26 — Incerteza,SKAB_1_26_Incerteza.py,"Executa o script verificado, sem alterar seus bytes."
+05_explainability_uncertainty_B.ipynb,1.26.B — Mapa de incerteza,SKAB_1_26_B_Mapa_Incerteza.py,"Executa o script verificado, sem alterar seus bytes."
+05_explainability_uncertainty_B.ipynb,1.27 — Exploração e agrupamento,SKAB_1_27_Exploracao_Agrupamento.py,"Executa o script verificado, sem alterar seus bytes."
+06_final_evaluation_A_B.ipynb,1.28 — Congelamento B,SKAB_1_28_Congelamento_Cenario_B.py,"Executa o script verificado, sem alterar seus bytes."
+06_final_evaluation_A_B.ipynb,1.29.A — Reprodução validação,SKAB_1_29_A_Reproducao_Validacao.py,"Executa o script verificado, sem alterar seus bytes."
+06_final_evaluation_A_B.ipynb,1.29.B — Teste independente B,SKAB_1_29_B_Teste_Independente.py,"Executa o script verificado, sem alterar seus bytes."
+06_final_evaluation_A_B.ipynb,1.30.A — Cenário A: preparação e clássicos,SKAB_1_30_A_Preparacao_Classicos_Cenario_A.py,"Executa o script verificado, sem alterar seus bytes."
+06_final_evaluation_A_B.ipynb,1.30.B — Cenário A: LSTM e avaliação,SKAB_1_30_B_LSTM_Avaliacao_Cenario_A.py,"Executa o script verificado, sem alterar seus bytes."

@@ -1,0 +1,60 @@
+{
+    "dataset": "SKAB V1",
+    "cenario": "B",
+    "particao": "validation",
+    "natureza": "sensibilidade exploratoria ao preenchimento",
+    "modelos": [
+        "Isolation_Forest",
+        "One_Class_SVM",
+        "LSTM_Autoencoder"
+    ],
+    "regimes": [
+        "Original",
+        "Normal"
+    ],
+    "preenchimentos": [
+        "Repetir_primeira",
+        "Zero_normalizado",
+        "Repetir_atual"
+    ],
+    "configuracoes": 18,
+    "janela_observacoes": 60,
+    "sensores": [
+        "Accelerometer1RMS",
+        "Accelerometer2RMS",
+        "Current",
+        "Pressure",
+        "Temperature",
+        "Thermocouple",
+        "Voltage",
+        "Volume Flow RateRMS"
+    ],
+    "percentil": 95,
+    "limiares_originais_preservados": true,
+    "normalizacoes_originais_preservadas": true,
+    "modelos_originais_preservados": true,
+    "observacoes_por_configuracao": 7661,
+    "janelas_completas_inalteradas": 6941,
+    "janelas_preenchidas": 720,
+    "observacoes_reais_inalteradas": true,
+    "scores_janelas_completas_inalterados": true,
+    "cobertura_pct": 100,
+    "informacao_futura_utilizada": false,
+    "zero_normalizado": "mediana robusta do respectivo treino",
+    "repetir_atual": "alternativa causal exploratoria, nao historico real",
+    "novo_treinamento": false,
+    "recalibracao_limiar": false,
+    "persistencia_temporal": false,
+    "rotulos_usados_somente_na_avaliacao": true,
+    "teste_utilizado": false,
+    "metodo_final_selecionado": false,
+    "metodo_CP": "Transicoes_observadas",
+    "janela_ADD_NAB": "60s",
+    "hashes_avaliador": {
+        "SKAB_V1_evaluation.py": "e45f6f6ce12ebce2dc33b28bdd643126675feb1d313cf7fc25ec6ca533b2711e",
+        "SKAB_V1_official_metrics.py": "9d08a1bc655a044d911c7bb8bf258c59d43949b81532c84f5754ca0bee6ac7e7",
+        "SKAB_V1_metric_config.json": "80a7c0ea00eecc3030c57425211d6a3901314fcc33111fad75d6d89f5fb77bc0"
+    },
+    "erros_temporais": [],
+    "tensorflow_version": "2.21.0"
+}

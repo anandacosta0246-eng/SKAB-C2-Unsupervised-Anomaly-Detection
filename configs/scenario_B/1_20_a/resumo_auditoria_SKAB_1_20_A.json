@@ -1,0 +1,216 @@
+{
+    "cenario": "B",
+    "particao_aberta": "train",
+    "experimentos": 20,
+    "observacoes": 21805,
+    "observacoes_normais": 14176,
+    "observacoes_anomalas": 7629,
+    "anomalas_pct": 34.98738821371245,
+    "segmentos_normais": 39,
+    "janela": 60,
+    "lacuna_maxima_s": 2,
+    "janelas_candidatas": {
+        "1": 11943,
+        "5": 2402,
+        "10": 1215,
+        "20": 611,
+        "30": 417,
+        "60": 211
+    },
+    "shape_npz_original": [
+        2054,
+        60,
+        8
+    ],
+    "chaves_npz_original": [
+        "X",
+        "sensores",
+        "experimentos",
+        "inicio",
+        "fim"
+    ],
+    "janelas_originais": 2054,
+    "janelas_conferidas": 2054,
+    "tipos_janelas_originais": {
+        "Exclusivamente_normal": 1204,
+        "Exclusivamente_anomala": 638,
+        "Mista": 212
+    },
+    "rotulos_usados_na_auditoria": true,
+    "treinamento_realizado": false,
+    "validacao_aberta": false,
+    "teste_aberto": false,
+    "anomaly_free_utilizado": false,
+    "protocolo_original": {
+        "dataset": "Skoltech Anomaly Benchmark",
+        "dataset_inventory": {
+            "anomalous_observations": 13067,
+            "labeled_experiments": 34,
+            "labeled_observations": 37401,
+            "normal_observations": 24334,
+            "reserved_observations": 9405,
+            "total_files": 35,
+            "total_observations": 46806
+        },
+        "dataset_version": "0.9",
+        "evaluation": {
+            "additional_metrics": [
+                "precision",
+                "recall",
+                "F1_macro",
+                "MCC",
+                "PR_AUC",
+                "ROC_AUC",
+                "confusion_matrix"
+            ],
+            "metric_implementation_status": "pending_task_08",
+            "official_metric_equivalence_requires_verification": true,
+            "official_reference_metrics": [
+                "F1",
+                "FAR",
+                "MAR"
+            ],
+            "primary_task": "binary_anomaly_detection",
+            "temporal_metrics": [
+                "ADD",
+                "NAB"
+            ]
+        },
+        "full_protocol_status": "pending_metric_standardization",
+        "git_commit": "b2c0d46c2971dcbfe71e26087b6d231998bb91c2",
+        "learning_paradigms": {
+            "C1": {
+                "name": "Supervised learning",
+                "test_labels_allowed_for_training": false,
+                "training_labels_allowed": true,
+                "validation_labels_allowed": true
+            },
+            "C2": {
+                "label_based_calibration_requires_separate_reporting": true,
+                "label_based_normal_sample_selection_requires_separate_reporting": true,
+                "name": "Unsupervised learning",
+                "test_labels_allowed_for_training": false,
+                "training_labels_allowed_for_fitting": false,
+                "validation_labels_allowed_for_strict_unsupervised_tuning": false
+            }
+        },
+        "methodological_rules": {
+            "absolute_timestamp_as_predictor": false,
+            "anomaly_free_reserved": true,
+            "augmentation_training_only": true,
+            "causal_detection_required_for_online_claims": true,
+            "changepoint_as_predictor": false,
+            "cross_scenario_tuning": false,
+            "experiment_id_as_predictor": false,
+            "feature_selection_without_test": true,
+            "future_context_requires_offline_reporting": true,
+            "global_EDA_used_for_model_selection": false,
+            "global_labels_inspected_during_EDA": true,
+            "initial_sensor_selection": "all_eight",
+            "labels_as_predictors": false,
+            "original_data_immutable": true,
+            "preprocessing_fit_on_allowed_training_data_only": true,
+            "resampling_training_only": true,
+            "scenario_B_models_frozen_before_scenario_A_test_analysis": true,
+            "temporal_gap_policy_requires_documentation": true,
+            "test_based_model_selection": false,
+            "test_based_threshold_selection": false,
+            "test_coverage_requires_reporting": true,
+            "test_is_pristine_blind_holdout": false,
+            "test_label_based_sample_exclusion": false,
+            "window_prediction_alignment_requires_documentation": true,
+            "windows_cross_experiment_boundaries": false,
+            "windows_cross_split_boundaries": false
+        },
+        "negative_class": 0,
+        "partition_status": "frozen",
+        "positive_class": 1,
+        "predictors": [
+            "Accelerometer1RMS",
+            "Accelerometer2RMS",
+            "Current",
+            "Pressure",
+            "Temperature",
+            "Thermocouple",
+            "Voltage",
+            "Volume Flow RateRMS"
+        ],
+        "primary_target": "anomaly",
+        "protocol_id": "SKAB_V1",
+        "repository": "https://github.com/waico/SKAB",
+        "scenario_A": {
+            "direct_comparison_requires_equivalent_evaluation": true,
+            "external_validation": null,
+            "name": "Official Benchmark",
+            "purpose": "Official benchmark reproduction",
+            "reference_seed": 0,
+            "shuffle": false,
+            "special_case": "other/2.csv",
+            "special_case_preserved": true,
+            "special_case_training_anomalies": 296,
+            "split_type": "chronological_per_experiment",
+            "supervised_adaptation_requires_separate_reporting": true,
+            "test_rows": 23801,
+            "training_rows": 13600,
+            "training_rows_per_experiment": 400
+        },
+        "scenario_B": {
+            "candidates_evaluated": 10000,
+            "direct_leaderboard_equivalence": false,
+            "experiment_overlap": false,
+            "name": "Grouped Experimental Benchmark",
+            "purpose": "Shared C1 and C2 evaluation",
+            "seed": 42,
+            "selection_objective": 0.24132504508422878,
+            "selection_uses_class_prevalence": true,
+            "selection_uses_model_performance": false,
+            "split_type": "experiment_grouped",
+            "test_experiments": [
+                "other/10.csv",
+                "other/12.csv",
+                "other/3.csv",
+                "valve1/1.csv",
+                "valve1/13.csv",
+                "valve1/2.csv",
+                "valve2/1.csv"
+            ],
+            "test_rows": 7935,
+            "train_experiments": [
+                "other/1.csv",
+                "other/11.csv",
+                "other/14.csv",
+                "other/2.csv",
+                "other/4.csv",
+                "other/5.csv",
+                "other/7.csv",
+                "other/8.csv",
+                "valve1/0.csv",
+                "valve1/10.csv",
+                "valve1/11.csv",
+                "valve1/12.csv",
+                "valve1/14.csv",
+                "valve1/4.csv",
+                "valve1/6.csv",
+                "valve1/7.csv",
+                "valve1/8.csv",
+                "valve1/9.csv",
+                "valve2/0.csv",
+                "valve2/2.csv"
+            ],
+            "train_rows": 21805,
+            "valid_candidates": 3188,
+            "validation_experiments": [
+                "other/13.csv",
+                "other/6.csv",
+                "other/9.csv",
+                "valve1/15.csv",
+                "valve1/3.csv",
+                "valve1/5.csv",
+                "valve2/3.csv"
+            ],
+            "validation_rows": 7661
+        },
+        "secondary_evaluation_target": "changepoint",
+        "session_id": "SKAB_01"
+    }
+}

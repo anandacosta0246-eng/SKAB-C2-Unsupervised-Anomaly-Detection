@@ -1,0 +1,42 @@
+{
+  "dataset": "SKAB V1",
+  "cenario": "B",
+  "particao": "validation",
+  "etapa": "1.23.B",
+  "modelo": "Isolation_Forest",
+  "regimes": [
+    "Original",
+    "Normal"
+  ],
+  "amostra_por_regime": 28,
+  "observacoes_por_experimento": 4,
+  "background_por_regime": 16,
+  "background_alternativo_disjunto": true,
+  "permutacoes_A": 3,
+  "permutacoes_novas": 6,
+  "max_evals_novo": 582,
+  "seed_amostra": 123,
+  "seed_background": 271,
+  "seed_shap": 137,
+  "versao_shap": "0.54.1",
+  "hashes_modelos": {
+    "Original": "5fdc6c879e76d6e44fdb1be66d634cdd054e9bcf34c3c63805796afd58e8242d",
+    "Normal": "eee21591b6732e0b6dc1df26669461390c98e285be34bad44e52d0cd4a883dfc"
+  },
+  "hashes_avaliador": {
+    "SKAB_V1_evaluation.py": "e45f6f6ce12ebce2dc33b28bdd643126675feb1d313cf7fc25ec6ca533b2711e",
+    "SKAB_V1_official_metrics.py": "9d08a1bc655a044d911c7bb8bf258c59d43949b81532c84f5754ca0bee6ac7e7",
+    "SKAB_V1_metric_config.json": "80a7c0ea00eecc3030c57425211d6a3901314fcc33111fad75d6d89f5fb77bc0"
+  },
+  "novo_treinamento": false,
+  "recalibracao_limiar": false,
+  "teste_utilizado": false,
+  "modelo_final_selecionado": false,
+  "limitacoes": [
+    "Subamostra de A, nao amostra independente",
+    "Comparacao de 3 e 6 permutacoes altera tambem a seed; efeitos nao isolados",
+    "Background alternativo tem mesmo tamanho mas muda a referencia e as atribuicoes; estimacao finita",
+    "Nao demonstra convergencia exata nem causalidade",
+    "Importancia agregada nao equivale a Shapley de grupos"
+  ]
+}

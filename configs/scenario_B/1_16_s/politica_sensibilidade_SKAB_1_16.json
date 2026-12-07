@@ -1,0 +1,35 @@
+{
+    "dataset": "SKAB V1",
+    "cenario": "B",
+    "particao_avaliada": "validation",
+    "natureza": "analise exploratoria de desenvolvimento",
+    "motivacao_informada_pela_validacao": true,
+    "novo_treinamento": false,
+    "modelo_original_preservado": true,
+    "modelo_alternativo_selecionado": false,
+    "scores": [
+        "MSE_original",
+        "MSE_ultimo_instante",
+        "MSE_relativo_sensores",
+        "Percentil_medio",
+        "Percentil_maximo"
+    ],
+    "percentis": [
+        90,
+        95,
+        97.5,
+        99
+    ],
+    "epsilon": 1e-12,
+    "percentil_empirico": "fracao de erros de treino menores ou iguais",
+    "normalizacao_dos_erros": "media dos erros por sensor no treino",
+    "regra_predicao": "score > limiar",
+    "calibracao_somente_no_treino": true,
+    "rotulos_usados_no_calculo_dos_scores": false,
+    "rotulos_usados_na_avaliacao": true,
+    "selecao_por_rotulos_autorizada_como_estrita": false,
+    "teste_utilizado": false,
+    "avaliacao_ADD_NAB_oficial": false,
+    "exposicao_normal_equivalente": "numero de observacoes normais vezes 1 segundo",
+    "cobertura_pct": 100
+}

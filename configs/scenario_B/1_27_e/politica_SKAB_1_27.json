@@ -1,0 +1,30 @@
+{
+  "etapa": "1.27",
+  "cenario": "B",
+  "teste_utilizado": false,
+  "selecao_normal_assistida_por_rotulos": true,
+  "escopo": "EDA complementar de pontos instantaneos; treino normal e validacao B; nao constitui detector novo",
+  "stats": "escala original reconstruida da normalizacao salva; DP populacional",
+  "correlacoes": [
+    "Pearson",
+    "Spearman"
+  ],
+  "padronizacao": "StandardScaler ajustado exclusivamente em treino normal",
+  "PCA": "8 componentes ajustados em treino normal; 2 para visualizacao",
+  "KMeans": "8 atributos padronizados; k=2..6; maior silhouette em amostra fixa de 2000 pontos normais do treino; n_init=10",
+  "k_selecionado": 2,
+  "seed": 42,
+  "rotulos_validacao": "somente descricao apos ajuste; sem selecao por rotulos",
+  "limitacoes": [
+    "PCA 2D nao representa toda variancia",
+    "K-means favorece grupos aproximadamente esfericos",
+    "observacoes temporais dependentes",
+    "agrupamento nao identifica falhas nem classes fisicas automaticamente",
+    "treinamento normal selecionado por rotulos"
+  ],
+  "sklearn": "1.6.1",
+  "hashes": {
+    "dados_pontuais_normal_SKAB_1_20_B.npz": "47ef248dbde4957a3826b7c6772bed909db24cf5c94f2826ab328666851d77e3",
+    "previsoes_avaliadas_SKAB_1_20_E.csv": "ab2a2a4901085e1d67b047e1326e211d6052dbf0ad58b71127b7f387fe891f68"
+  }
+}

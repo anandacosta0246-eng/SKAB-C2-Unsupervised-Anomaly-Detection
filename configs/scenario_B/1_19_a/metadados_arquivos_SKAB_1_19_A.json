@@ -1,0 +1,451 @@
+[
+  {
+    "Arquivo": "06_modelos_nao_supervisionados/isolation_forest_1_8/politica_IF_SKAB_1_8.json",
+    "Tipo": "JSON",
+    "Conteudo": {
+      "dataset": "SKAB",
+      "cenario": "B",
+      "modelo": "IsolationForest",
+      "arvores": 300,
+      "max_samples": 256,
+      "random_state": 42,
+      "caracteristicas_por_sensor": [
+        "media",
+        "mediana",
+        "desvio_padrao",
+        "ultima_medicao",
+        "diferenca_fim_inicio",
+        "variacao_media"
+      ],
+      "quantidade_atributos": 48,
+      "limiar": 0.528000535975172,
+      "limiar_calculado_em": "treinamento",
+      "percentil": 95,
+      "rotulos_para_treinamento": false,
+      "rotulos_para_limiar": false,
+      "rotulos_para_selecao": false,
+      "validacao_causal": true,
+      "validacao_cobertura_integral": true,
+      "teste_utilizado": false
+    }
+  },
+  {
+    "Arquivo": "06_modelos_nao_supervisionados/one_class_svm_1_12/politica_OCSVM_SKAB_1_12.json",
+    "Tipo": "JSON",
+    "Conteudo": {
+      "dataset": "SKAB V1",
+      "cenario": "B",
+      "modelo": "OneClassSVM",
+      "kernel": "rbf",
+      "gamma": "scale",
+      "nu": 0.05,
+      "sensores": [
+        "Accelerometer1RMS",
+        "Accelerometer2RMS",
+        "Current",
+        "Pressure",
+        "Temperature",
+        "Thermocouple",
+        "Voltage",
+        "Volume Flow RateRMS"
+      ],
+      "estatisticas": [
+        "media",
+        "mediana",
+        "desvio_padrao",
+        "ultimo_valor",
+        "diferenca_fim_inicio",
+        "variacao_media_absoluta"
+      ],
+      "atributos": [
+        "Accelerometer1RMS__media",
+        "Accelerometer1RMS__mediana",
+        "Accelerometer1RMS__desvio_padrao",
+        "Accelerometer1RMS__ultimo_valor",
+        "Accelerometer1RMS__diferenca_fim_inicio",
+        "Accelerometer1RMS__variacao_media_absoluta",
+        "Accelerometer2RMS__media",
+        "Accelerometer2RMS__mediana",
+        "Accelerometer2RMS__desvio_padrao",
+        "Accelerometer2RMS__ultimo_valor",
+        "Accelerometer2RMS__diferenca_fim_inicio",
+        "Accelerometer2RMS__variacao_media_absoluta",
+        "Current__media",
+        "Current__mediana",
+        "Current__desvio_padrao",
+        "Current__ultimo_valor",
+        "Current__diferenca_fim_inicio",
+        "Current__variacao_media_absoluta",
+        "Pressure__media",
+        "Pressure__mediana",
+        "Pressure__desvio_padrao",
+        "Pressure__ultimo_valor",
+        "Pressure__diferenca_fim_inicio",
+        "Pressure__variacao_media_absoluta",
+        "Temperature__media",
+        "Temperature__mediana",
+        "Temperature__desvio_padrao",
+        "Temperature__ultimo_valor",
+        "Temperature__diferenca_fim_inicio",
+        "Temperature__variacao_media_absoluta",
+        "Thermocouple__media",
+        "Thermocouple__mediana",
+        "Thermocouple__desvio_padrao",
+        "Thermocouple__ultimo_valor",
+        "Thermocouple__diferenca_fim_inicio",
+        "Thermocouple__variacao_media_absoluta",
+        "Voltage__media",
+        "Voltage__mediana",
+        "Voltage__desvio_padrao",
+        "Voltage__ultimo_valor",
+        "Voltage__diferenca_fim_inicio",
+        "Voltage__variacao_media_absoluta",
+        "Volume Flow RateRMS__media",
+        "Volume Flow RateRMS__mediana",
+        "Volume Flow RateRMS__desvio_padrao",
+        "Volume Flow RateRMS__ultimo_valor",
+        "Volume Flow RateRMS__diferenca_fim_inicio",
+        "Volume Flow RateRMS__variacao_media_absoluta"
+      ],
+      "numero_atributos": 48,
+      "desvio_padrao_ddof": 0,
+      "tamanho_janela": 60,
+      "janelas_treinamento": 2054,
+      "janelas_validacao": 7661,
+      "experimentos_treino": [
+        "other/1.csv",
+        "other/11.csv",
+        "other/14.csv",
+        "other/2.csv",
+        "other/4.csv",
+        "other/5.csv",
+        "other/7.csv",
+        "other/8.csv",
+        "valve1/0.csv",
+        "valve1/10.csv",
+        "valve1/11.csv",
+        "valve1/12.csv",
+        "valve1/14.csv",
+        "valve1/4.csv",
+        "valve1/6.csv",
+        "valve1/7.csv",
+        "valve1/8.csv",
+        "valve1/9.csv",
+        "valve2/0.csv",
+        "valve2/2.csv"
+      ],
+      "experimentos_validacao": [
+        "other/13.csv",
+        "other/6.csv",
+        "other/9.csv",
+        "valve1/15.csv",
+        "valve1/3.csv",
+        "valve1/5.csv",
+        "valve2/3.csv"
+      ],
+      "normalizacao": "StandardScaler ajustado no treino",
+      "regra_score": "-score_samples",
+      "regra_previsao": "score > limiar",
+      "limiar_percentil": 95,
+      "limiar": -6.01332509357436,
+      "vetores_suporte": 133,
+      "uso_de_rotulos": false,
+      "uso_de_janelas_temporais": true,
+      "preenchimento_validacao": "herdado da etapa 1.7",
+      "novo_preenchimento": false,
+      "teste_utilizado": false,
+      "cobertura_validacao_pct": 100.0,
+      "sklearn_version": "1.6.1",
+      "arquivo_treino": "02_resultados_C2/04_janelas_normalizadas/janelas_treino_SKAB_1_6.npz",
+      "arquivo_validacao": "02_resultados_C2/05_cobertura_integral/janelas_validacao_integral_SKAB_1_7.npz"
+    }
+  },
+  {
+    "Arquivo": "06_modelos_nao_supervisionados/pca_t2_spe_1_10/politica_PCA_SKAB_1_10.json",
+    "Tipo": "JSON",
+    "Conteudo": {
+      "dataset": "SKAB",
+      "cenario": "B",
+      "modelos": [
+        "PCA_T2",
+        "PCA_SPE"
+      ],
+      "variaveis": [
+        "Accelerometer1RMS",
+        "Accelerometer2RMS",
+        "Current",
+        "Pressure",
+        "Temperature",
+        "Thermocouple",
+        "Voltage",
+        "Volume Flow RateRMS"
+      ],
+      "unidade_de_predicao": "observacao_original",
+      "uso_de_janelas_temporais": false,
+      "retencao_variancia": 0.95,
+      "componentes_retidos": 5,
+      "limiar_percentil": 95,
+      "limiar_t2": 12.239999137045693,
+      "limiar_spe": 0.699955101465306,
+      "uso_de_rotulos": false,
+      "teste_utilizado": false
+    }
+  },
+  {
+    "Arquivo": "06_modelos_nao_supervisionados/isolation_forest_1_8/scores_treinamento_IF_SKAB_1_8.npz",
+    "Tipo": ".npz",
+    "Arrays": [
+      {
+        "Chave": "scores",
+        "Shape": [
+          2054
+        ],
+        "Dtype": "float64"
+      },
+      {
+        "Chave": "limiar",
+        "Shape": [],
+        "Dtype": "float64"
+      }
+    ]
+  },
+  {
+    "Arquivo": "06_modelos_nao_supervisionados/one_class_svm_1_12/scores_treinamento_OCSVM_SKAB_1_12.npz",
+    "Tipo": ".npz",
+    "Arrays": [
+      {
+        "Chave": "scores",
+        "Shape": [
+          2054
+        ],
+        "Dtype": "float64"
+      },
+      {
+        "Chave": "y_pred",
+        "Shape": [
+          2054
+        ],
+        "Dtype": "int64"
+      },
+      {
+        "Chave": "limiar",
+        "Shape": [],
+        "Dtype": "float64"
+      }
+    ]
+  },
+  {
+    "Arquivo": "06_modelos_nao_supervisionados/pca_t2_spe_1_10/scores_treinamento_PCA_SKAB_1_10.npz",
+    "Tipo": ".npz",
+    "Arrays": [
+      {
+        "Chave": "t2",
+        "Shape": [
+          21805
+        ],
+        "Dtype": "float64"
+      },
+      {
+        "Chave": "spe",
+        "Shape": [
+          21805
+        ],
+        "Dtype": "float64"
+      }
+    ]
+  },
+  {
+    "Arquivo": "06_modelos_nao_supervisionados/isolation_forest_1_8/diagnostico_experimentos_IF_SKAB_1_8.csv",
+    "Tipo": "CSV",
+    "Colunas": [
+      "experiment",
+      "Observacoes",
+      "Sinalizadas",
+      "Score_mediano",
+      "Score_maximo",
+      "Sinalizadas_pct"
+    ]
+  },
+  {
+    "Arquivo": "06_modelos_nao_supervisionados/isolation_forest_1_8/diagnostico_preenchimento_IF_SKAB_1_8.csv",
+    "Tipo": "CSV",
+    "Colunas": [
+      "Tipo_janela",
+      "Observacoes",
+      "Sinalizadas",
+      "Score_mediano",
+      "Sinalizadas_pct"
+    ]
+  },
+  {
+    "Arquivo": "06_modelos_nao_supervisionados/isolation_forest_1_8/previsoes_validacao_IF_SKAB_1_8.csv",
+    "Tipo": "CSV",
+    "Colunas": [
+      "experiment",
+      "row_id",
+      "y_pred",
+      "y_score"
+    ]
+  },
+  {
+    "Arquivo": "06_modelos_nao_supervisionados/one_class_svm_1_12/diagnostico_experimentos_OCSVM_SKAB_1_12.csv",
+    "Tipo": "CSV",
+    "Colunas": [
+      "experiment",
+      "Familia",
+      "Observacoes",
+      "Sinalizadas",
+      "Score_mediano",
+      "Sinalizadas_pct"
+    ]
+  },
+  {
+    "Arquivo": "06_modelos_nao_supervisionados/one_class_svm_1_12/diagnostico_familias_OCSVM_SKAB_1_12.csv",
+    "Tipo": "CSV",
+    "Colunas": [
+      "Familia",
+      "Observacoes",
+      "Sinalizadas",
+      "Score_mediano",
+      "Sinalizadas_pct"
+    ]
+  },
+  {
+    "Arquivo": "06_modelos_nao_supervisionados/one_class_svm_1_12/previsoes_validacao_OCSVM_SKAB_1_12.csv",
+    "Tipo": "CSV",
+    "Colunas": [
+      "experiment",
+      "row_id",
+      "y_pred",
+      "y_score"
+    ]
+  },
+  {
+    "Arquivo": "06_modelos_nao_supervisionados/pca_t2_spe_1_10/diagnostico_experimentos_PCA_SKAB_1_10.csv",
+    "Tipo": "CSV",
+    "Colunas": [
+      "Modelo",
+      "experiment",
+      "Observacoes",
+      "Sinalizadas",
+      "Score_mediano",
+      "Sinalizadas_pct",
+      "Familia"
+    ]
+  },
+  {
+    "Arquivo": "06_modelos_nao_supervisionados/pca_t2_spe_1_10/diagnostico_familias_PCA_SKAB_1_10.csv",
+    "Tipo": "CSV",
+    "Colunas": [
+      "Modelo",
+      "Familia",
+      "Observacoes",
+      "Sinalizadas",
+      "Sinalizadas_pct"
+    ]
+  },
+  {
+    "Arquivo": "06_modelos_nao_supervisionados/pca_t2_spe_1_10/previsoes_validacao_PCA_SPE_SKAB_1_10.csv",
+    "Tipo": "CSV",
+    "Colunas": [
+      "experiment",
+      "row_id",
+      "y_pred",
+      "y_score"
+    ]
+  },
+  {
+    "Arquivo": "06_modelos_nao_supervisionados/pca_t2_spe_1_10/previsoes_validacao_PCA_T2_SKAB_1_10.csv",
+    "Tipo": "CSV",
+    "Colunas": [
+      "experiment",
+      "row_id",
+      "y_pred",
+      "y_score"
+    ]
+  },
+  {
+    "Arquivo": "07_avaliacao_validacao/lstm_autoencoder_1_15/metricas_comparativas_SKAB_1_15.csv",
+    "Tipo": "CSV",
+    "Colunas": [
+      "Modelo",
+      "Observacoes",
+      "Normais",
+      "Anomalias",
+      "Sinalizadas",
+      "TP",
+      "TN",
+      "FP",
+      "FN",
+      "Precision",
+      "Recall",
+      "F1",
+      "Accuracy",
+      "FAR_pct",
+      "MAR_pct",
+      "AP",
+      "AUC_PR_trapezoidal",
+      "Cobertura_pct"
+    ]
+  },
+  {
+    "Arquivo": "07_avaliacao_validacao/one_class_svm_1_13/previsoes_avaliadas_OCSVM_SKAB_1_13.csv",
+    "Tipo": "CSV",
+    "Colunas": [
+      "experiment",
+      "row_id",
+      "y_pred",
+      "y_score",
+      "datetime",
+      "y_true",
+      "changepoint",
+      "Familia",
+      "historico_completo",
+      "linhas_preenchidas",
+      "Tipo_janela",
+      "Uso_janela_temporal"
+    ]
+  },
+  {
+    "Arquivo": "07_avaliacao_validacao/pca_t2_spe_1_11/previsoes_avaliadas_PCA_SPE_SKAB_1_11.csv",
+    "Tipo": "CSV",
+    "Colunas": [
+      "experiment",
+      "row_id",
+      "y_pred",
+      "y_score",
+      "y_true",
+      "Familia"
+    ]
+  },
+  {
+    "Arquivo": "07_avaliacao_validacao/pca_t2_spe_1_11/previsoes_avaliadas_PCA_T2_SKAB_1_11.csv",
+    "Tipo": "CSV",
+    "Colunas": [
+      "experiment",
+      "row_id",
+      "y_pred",
+      "y_score",
+      "y_true",
+      "Familia"
+    ]
+  },
+  {
+    "Arquivo": "07_avaliacao_validacao/previsoes_avaliadas_IF_SKAB_1_9.csv",
+    "Tipo": "CSV",
+    "Colunas": [
+      "experiment",
+      "row_id",
+      "datetime",
+      "y_true",
+      "changepoint",
+      "y_pred",
+      "y_score",
+      "_merge",
+      "Familia",
+      "historico_completo",
+      "linhas_preenchidas",
+      "Tipo_janela"
+    ]
+  }
+]

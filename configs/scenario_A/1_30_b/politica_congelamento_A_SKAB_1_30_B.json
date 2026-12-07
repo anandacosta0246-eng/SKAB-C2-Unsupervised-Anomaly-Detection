@@ -1,0 +1,76 @@
+{
+  "etapa": "1.30.B",
+  "cenario": "A",
+  "identidade": {
+    "sha256_politica_A": "cf156e56a6c920449a9f45a9207ab7f8f4925f8faeb0b6f5139771196ca62476",
+    "sha256_script": "19e6836993b95191e0aca446c351730d9639b372277a7fdee933b9f7cd350cf5",
+    "versoes": {
+      "sklearn": "1.6.1",
+      "tensorflow": "2.21.0",
+      "numpy": "2.4.6",
+      "pandas": "2.2.3"
+    },
+    "ajuste": [
+      "other/1.csv",
+      "other/10.csv",
+      "other/11.csv",
+      "other/12.csv",
+      "other/13.csv",
+      "other/14.csv",
+      "other/2.csv",
+      "other/3.csv",
+      "other/5.csv",
+      "other/6.csv",
+      "other/7.csv",
+      "other/8.csv",
+      "other/9.csv",
+      "valve1/0.csv",
+      "valve1/10.csv",
+      "valve1/11.csv",
+      "valve1/12.csv",
+      "valve1/14.csv",
+      "valve1/2.csv",
+      "valve1/3.csv",
+      "valve1/5.csv",
+      "valve1/8.csv",
+      "valve1/9.csv",
+      "valve2/0.csv",
+      "valve2/1.csv",
+      "valve2/2.csv",
+      "valve2/3.csv"
+    ],
+    "monitoramento": [
+      "other/4.csv",
+      "valve1/1.csv",
+      "valve1/13.csv",
+      "valve1/15.csv",
+      "valve1/4.csv",
+      "valve1/6.csv",
+      "valve1/7.csv"
+    ],
+    "n_ajuste": 922,
+    "n_monitoramento": 245
+  },
+  "melhor_epoca": 199,
+  "epocas_internas": 200,
+  "menor_val_loss": 0.10557781904935837,
+  "limiares": {
+    "PCA_T2": 10.0886454448461,
+    "PCA_SPE": 0.9014839197172972,
+    "Isolation_Forest": 0.5273277927530763,
+    "One_Class_SVM": -5.410706023555825,
+    "LSTM_Autoencoder": 0.13864490501239515
+  },
+  "percentil": 95,
+  "regra": "score > limiar",
+  "treino_sem_selecao_rotulos": true,
+  "teste_A_avaliado": false,
+  "normalizacao_monitoramento": "preprocessamento ajustado em todo treino A, monitoramento interno apenas para epocas; nao estimativa independente",
+  "hashes": {
+    "historico_interno_SKAB_1_30_B.csv": "ed52fa48e1874d10bb1f1899662ca0bd061efa4f307e124ab1205fc11fb6bd1d",
+    "historico_final_SKAB_1_30_B.csv": "736084276cf32dbad6b6b530c1e63ca28d100ad3268f4059f53a650fef99bb5f",
+    "modelo_LSTM_SKAB_1_30_B.keras": "c78417ef3a20f7c000a6d8515fcc97df8d0d0fa0355aa0756f0875028fd72315",
+    "scores_treino_LSTM_SKAB_1_30_B.npz": "6c0c994fcc8616d0f561c22561e53547370f35e972363ddf17c26b317d6d4f77",
+    "interno_concluido.json": "e33ae06783fae2abb63ce2fce6a3f3a3c34aab4f4c76a82d785767ba7db807df"
+  }
+}

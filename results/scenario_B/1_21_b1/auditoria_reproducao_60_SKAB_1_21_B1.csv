@@ -1,0 +1,5 @@
+Regime,Particao,Comprimento,Janelas,Erro_maximo,Reproducao_confirmada
+Original,treino,60,2054,0.0,True
+Original,validacao,60,7661,0.0,True
+Normal,treino,60,1204,0.0,True
+Normal,validacao,60,7661,0.0,True
