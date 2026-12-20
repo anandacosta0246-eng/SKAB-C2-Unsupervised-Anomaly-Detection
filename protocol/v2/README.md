@@ -40,7 +40,7 @@ A auditoria local utiliza três arquivos, obtidos por acesso autorizado ao pacot
 - `SKAB_V2_internal_cv_manifest.csv` — manifesto dos folds.
 - `SKAB_V2_protocol_lock.json` — registro de congelamento.
 
-Não confundir esses arquivos com os manifestos do cenário histórico V1. Não redistribuir dados brutos, rótulos, previsões, tabelas derivadas ou arquivos de referência sem a autorização descrita em [dados de entrada](../../data/README.md). O manifesto completo não integra esta atualização. O [mapa público mínimo](../../V2/protocol/experiment_split.csv) contém somente o nome do experimento, sua partição e o fold de validação; foi extraído dos manifestos congelados, não sorteado novamente. As [métricas agregadas](../../V2/results/) e [figuras originais agregadas](../../V2/figures/) da V2 foram autorizadas pela autora.
+Não confundir esses arquivos com os manifestos do cenário histórico V1. O [mapa mínimo público](../../V2/protocol/experiment_split.csv) foi extraído dos manifestos congelados e inclui somente nomes de experimentos, partição e fold de validação. Os manifestos completos, lock, dados brutos, rótulos e previsões por observação da V2 não são publicados. As [métricas e figuras agregadas](../../V2/results/README.md) foram autorizadas pela autora.
 
 Execute, a partir da raiz do repositório:
 
@@ -50,4 +50,4 @@ python tools/audit_partition_v2.py /caminho/00_protocolo_compartilhado_C1_C2
 
 O script verifica os SHA-256 esperados dos manifestos, a unidade de partição, as contagens, a consistência dos metadados, a disjunção entre desenvolvimento e teste, a cobertura dos três folds e a correspondência com o registro de congelamento. A conferência foi executada nos manifestos de referência; também foi testada a rejeição de um manifesto modificado. Não reexecuta o treinamento nem comprova, sozinho, ausência de vazamento em todas as etapas da modelagem.
 
-Os resultados publicados anteriormente no README da raiz correspondem à V1 e não devem ser reportados como resultados da V2.
+Os resultados históricos no README da raiz correspondem à V1; os resultados V2 estão em [V2/results](../../V2/results/README.md).

@@ -13,7 +13,12 @@ Investigação da detecção de eventos anômalos em dados multissensoriais, com
 - **V2 (protocolo dos resultados finais):** 27 experimentos de desenvolvimento, com validação cruzada interna de três folds, e 7 experimentos de teste reservado. Consulte o [protocolo V2](protocol/v2/README.md) e o [comparativo de particionamentos](protocol/README.md). O teste foi anteriormente avaliado na V1 e não é um teste externo cego.
 - **V1 (distribuição histórica V4):** os notebooks, scripts, resultados e gráficos já incluídos neste repositório referem-se ao pipeline histórico. As métricas abaixo são da V1; não devem ser confundidas com os resultados finais da V2.
 
-A atualização V2 inclui o [mapa mínimo de partição](V2/protocol/experiment_split.csv), as [métricas agregadas](V2/results/) e as [figuras agregadas originais](V2/figures/), com autorização da autora. Os manifestos completos, dados brutos e previsões por observação da V2 não são redistribuídos. Os diretórios históricos da V1 permanecem em seus caminhos originais.
+A **[pasta V2](V2/README.md)** reúne o mapa mínimo de particionamento, notebook comentado, 23 scripts, métricas e figuras agregadas autorizadas pela autora. Os manifestos completos, dados brutos e previsões por observação da V2 não integram essa distribuição. Os diretórios históricos da V1 permanecem em seus caminhos originais para preservar referências e compatibilidade.
+
+- [Mapa dos 34 experimentos](V2/protocol/experiment_split.csv)
+- [Resultados finais V2](V2/results/README.md)
+- [Notebook V2](V2/notebooks/SKAB_C2_V2_Colab.ipynb)
+- [Como reproduzir a V2](V2/docs/REPRODUCAO.md)
 
 ## Objetivo e metodologia — V1 (histórico)
 
@@ -45,7 +50,7 @@ O One-Class SVM detectou 7/7 eventos com atraso médio de 23,86 s, mas FAR de 18
 
 Os resultados dos dois cenários não constituem comparação pareada, pois as partições são distintas.
 
-## Organização
+## Organização histórica da V1
 
 | Pasta | Conteúdo |
 |---|---|
