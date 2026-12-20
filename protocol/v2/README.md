@@ -40,7 +40,7 @@ A auditoria local utiliza três arquivos, obtidos por acesso autorizado ao pacot
 - `SKAB_V2_internal_cv_manifest.csv` — manifesto dos folds.
 - `SKAB_V2_protocol_lock.json` — registro de congelamento.
 
-Não confundir esses arquivos com os manifestos do cenário histórico V1. Não redistribuir dados brutos, rótulos, previsões, tabelas derivadas ou arquivos de referência sem a autorização descrita em [dados de entrada](../../data/README.md). O manifesto completo não integra esta atualização documental.
+Não confundir esses arquivos com os manifestos do cenário histórico V1. Não redistribuir dados brutos, rótulos, previsões, tabelas derivadas ou arquivos de referência sem a autorização descrita em [dados de entrada](../../data/README.md). O manifesto completo não integra esta atualização. O [mapa público mínimo](../../V2/protocol/experiment_split.csv) contém somente o nome do experimento, sua partição e o fold de validação; foi extraído dos manifestos congelados, não sorteado novamente. As [métricas agregadas](../../V2/results/) e [figuras originais agregadas](../../V2/figures/) da V2 foram autorizadas pela autora.
 
 Execute, a partir da raiz do repositório:
 

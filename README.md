@@ -13,7 +13,7 @@ Investigação da detecção de eventos anômalos em dados multissensoriais, com
 - **V2 (protocolo dos resultados finais):** 27 experimentos de desenvolvimento, com validação cruzada interna de três folds, e 7 experimentos de teste reservado. Consulte o [protocolo V2](protocol/v2/README.md) e o [comparativo de particionamentos](protocol/README.md). O teste foi anteriormente avaliado na V1 e não é um teste externo cego.
 - **V1 (distribuição histórica V4):** os notebooks, scripts, resultados e gráficos já incluídos neste repositório referem-se ao pipeline histórico. As métricas abaixo são da V1; não devem ser confundidas com os resultados finais da V2.
 
-A organização da V2 nesta atualização é documental. A publicação de manifestos completos, resultados e demais materiais derivados permanece condicionada à autorização de redistribuição.
+A atualização V2 inclui o [mapa mínimo de partição](V2/protocol/experiment_split.csv), as [métricas agregadas](V2/results/) e as [figuras agregadas originais](V2/figures/), com autorização da autora. Os manifestos completos, dados brutos e previsões por observação da V2 não são redistribuídos. Os diretórios históricos da V1 permanecem em seus caminhos originais.
 
 ## Objetivo e metodologia — V1 (histórico)
 
