@@ -1,6 +1,17 @@
-# Protocolo experimental
+# Protocolo experimental — SKAB
 
-Este resumo descreve os particionamentos utilizados no pipeline, não substitui os manifestos oficiais. Os manifestos e o avaliador fazem parte do pacote de entrada autorizado.
+## V2 — protocolo dos resultados finais
+
+O cenário B_V2 mantém a separação por experimento completo. O desenvolvimento integra os antigos conjuntos de treino e validação, totalizando 27 experimentos. A seleção é realizada mediante três folds internos (18 experimentos de treino e 9 de validação por fold). Os 7 experimentos reservados para teste continuam fora da validação cruzada.
+
+O teste reservado da V2 já havia sido avaliado na V1 e, portanto, não é uma avaliação externa cega. Não é permitido ajustar configurações ou limiares a partir do teste.
+
+- [Descrição e auditoria do protocolo V2](v2/README.md)
+- [Script de auditoria local](../tools/audit_partition_v2.py)
+
+## V1 — particionamento histórico
+
+Este resumo preserva os particionamentos do pipeline histórico V1, não substitui os manifestos oficiais. Os manifestos e o avaliador fazem parte do pacote de entrada autorizado.
 
 | Cenário | Treino | Validação | Teste |
 |---|---:|---:|---:|
