@@ -2,6 +2,10 @@
 
 Detecção de anomalias multissensoriais com modelos ajustados ao comportamento normal. Protocolo B_V2: partição por experimento completo, três folds internos (27 experimentos de desenvolvimento), 7 experimentos reservados. Política principal P95 dos escores normais de ajuste.
 
+## Comece pelo relatório individual
+
+[Relatório individual SKAB C2 V2](SKAB_C2_Individual_Report.ipynb) — tabelas agregadas incorporadas e figuras originais do repositório. [Sete notebooks computacionais](notebooks/README.md) — códigos originais separados por etapas, sem saídas de execução individuais na nova distribuição pública. O notebook integral anterior e os scripts V2 são preservados. A organização não envolveu novo treinamento.
+
 ## Navegação
 
 | Pasta | Conteúdo |

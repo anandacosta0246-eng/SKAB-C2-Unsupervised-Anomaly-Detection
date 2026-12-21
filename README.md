@@ -17,7 +17,9 @@ A **[pasta V2](V2/README.md)** reúne o mapa mínimo de particionamento, noteboo
 
 - [Mapa dos 34 experimentos](V2/protocol/experiment_split.csv)
 - [Resultados finais V2](V2/results/README.md)
-- [Notebook V2](V2/notebooks/SKAB_C2_V2_Colab.ipynb)
+- [Relatório individual C2 V2](V2/SKAB_C2_Individual_Report.ipynb)
+- [Sete notebooks computacionais V2](V2/notebooks/README.md)
+- [Notebook integral V2](V2/notebooks/SKAB_C2_V2_Colab.ipynb)
 - [Como reproduzir a V2](V2/docs/REPRODUCAO.md)
 
 ## Objetivo e metodologia — V1 (histórico)
