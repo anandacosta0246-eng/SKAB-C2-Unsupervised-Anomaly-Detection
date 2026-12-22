@@ -1,6 +1,6 @@
 # SKAB — Detecção de anomalias em séries temporais
 
-**Programa: CPGF**
+**CPGF - Programa de Pós-Graduação em Geofísica**
 
 **Disciplina: Tópicos Especiais em processamento com IA**
 

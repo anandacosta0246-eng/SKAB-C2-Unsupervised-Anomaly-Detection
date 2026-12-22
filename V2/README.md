@@ -1,5 +1,7 @@
 # SKAB C2 — V2
 
+**CPGF - Programa de Pós-Graduação em Geofísica (UFPA)**
+
 Detecção de anomalias multissensoriais com modelos ajustados ao comportamento normal. Protocolo B_V2: partição por experimento completo, três folds internos (27 experimentos de desenvolvimento), 7 experimentos reservados. Política principal P95 dos escores normais de ajuste.
 
 ## Comece pelo relatório individual
